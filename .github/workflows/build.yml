@@ -1,0 +1,71 @@
+# Builds YouTube Explorer (PyInstaller) and its NSIS installer on Windows.
+# Pushing a tag like v1.1.1 also publishes a GitHub release with the installer attached.
+# Free code signing by SignPath Foundation (see SIGNING.md): skipped until the repository
+# variable SIGNPATH_ORGANIZATION_ID exists; until then the unsigned installer is used.
+name: Build
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install NSIS if missing
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\NSIS\makensis.exe")) {
+            choco install nsis -y --no-progress
+          }
+
+      - name: Program and installer
+        shell: cmd
+        run: build_installer.cmd nopause
+
+      - name: Upload the unsigned installer
+        id: upload-unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: YouTubeExplorer-Setup-unsigned
+          path: installer/output/YouTubeExplorer-Setup-*.exe
+          if-no-files-found: error
+
+      - name: Sign the installer (SignPath Foundation)
+        if: ${{ vars.SIGNPATH_ORGANIZATION_ID != '' && github.event_name != 'pull_request' }}
+        uses: signpath/github-action-submit-signing-request@v1
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: youtube-explorer
+          signing-policy-slug: release-signing
+          artifact-configuration-slug: installer
+          github-artifact-id: ${{ steps.upload-unsigned.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: signed
+
+      - name: Upload the signed installer
+        if: ${{ vars.SIGNPATH_ORGANIZATION_ID != '' && github.event_name != 'pull_request' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: YouTubeExplorer-Setup-signed
+          path: signed/*.exe
+          if-no-files-found: error
+
+      - name: Publish the release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ vars.SIGNPATH_ORGANIZATION_ID != '' && 'signed/*.exe' || 'installer/output/*.exe' }}
