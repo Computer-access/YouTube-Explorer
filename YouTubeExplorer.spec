@@ -22,7 +22,7 @@ except Exception:
 # Version information of YouTubeExplorer.exe: the same product name and version as the installer (code signing
 # requires it). The version comes from ytx\__init__.py.
 import re
-with open(os.path.join(root, ", "__init__.py"), encoding="utf-8") as f:
+with open(os.path.join(root, "ytx", "__init__.py"), encoding="utf-8") as f:
     VERSION = re.search(r'VERSION\s*=\s*"([^"]+)"', f.read()).group(1)
 numbers = tuple(([int(p) for p in VERSION.split(".") if p.isdigit()] + [0, 0, 0, 0])[:4])
 versionFile = os.path.join(root, "build", "version_info.txt")
