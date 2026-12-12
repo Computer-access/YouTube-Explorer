@@ -34,6 +34,15 @@ Google says the app is not verified: choose Continue, it is your own client.
 
 10,000 units a day: a list costs 1, a change 50, captions 400, a search 100, a video upload 1600.
 
+## Language
+
+The program speaks English or Kannada (ಕನ್ನಡ): Tools, Settings, Program language, then start the program
+again. "Windows language" picks Kannada when Windows itself is in Kannada.
+
+To change or add a translation, edit `locale/<language code>/LC_MESSAGES/ytexplorer.po` (start from
+`locale/ytexplorer.pot`) and run `python tools/translations.py`: it updates the template, adds new texts to
+every translation and makes the `.mo` files the program reads. Keep every `{name}` of a text as it is.
+
 ## Run and build
 
 - From source: `run_from_source.bat` (Python 3.10 or later with `pip install -r requirements.txt`).

@@ -3,5 +3,5 @@
 
 """YouTube Explorer: manage a YouTube channel from menus and lists."""
 
-VERSION = "1.1.2"
+VERSION = "1.2.0"
 APP_NAME = "YouTube Explorer"

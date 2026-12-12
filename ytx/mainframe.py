@@ -14,7 +14,7 @@ from . import APP_NAME, VERSION, appstate, describe, signin
 from .browser import SEPARATOR, Action, BrowserFrame, View, openPages
 from .common import afterWork, copyAndSay, openInBrowser, requireApi, runAsync
 from .flows import UploadQueue, VIDEO_FILES, askBroadcast, askUpload, editPlaylist, jobState, privacyNames
-from .forms import FormDialog, askText, choosePaths, confirm, pickOne, showError, showInfo
+from .forms import FormDialog, askText, confirm, pickOne, showError, showInfo, whenActive
 from .itemframes import (addToPlaylist, askAndOpenChannel, askAndOpenPlaylist, askAndOpenVideo, commentActions,
                          openChannel, openPlaylist, openThread, openVideo, paged, videoActions, _api)
 from .youtubeApi import PRIVACY, watchUrl
@@ -143,9 +143,10 @@ class MainFrame(BrowserFrame):
         self._setTitle()
         self.Bind(wx.EVT_CLOSE, self._onClose)
         if any(j["state"] in ("waiting", "stopped") for j in self.queue.jobs):
-            wx.CallLater(1500, self._offerResume)
+            # whenActive: a question asked while another program is in front would stay hidden behind it
+            wx.CallLater(1500, whenActive, self._offerResume, "resume")
         if not appstate.activeAccount():
-            wx.CallLater(800, self._firstStart)
+            wx.CallLater(800, whenActive, self._firstStart, "firstStart")
 
     # ----- setup -----
 

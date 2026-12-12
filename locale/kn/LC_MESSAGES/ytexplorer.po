@@ -1,0 +1,2479 @@
+# YouTube Explorer translation (kn)
+msgid ""
+msgstr ""
+"Project-Id-Version: YouTube Explorer\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: kn\n"
+
+#: ytx/appstate.py:151
+msgid "Google sent no refresh key. Remove YouTube Explorer from your Google account's third-party access and sign in again."
+msgstr "Google ರಿಫ್ರೆಶ್ ಕೀಲಿಯನ್ನು ಕಳುಹಿಸಲಿಲ್ಲ. ನಿಮ್ಮ Google ಖಾತೆಯ ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಪ್ರವೇಶದಿಂದ YouTube Explorer ಅನ್ನು ತೆಗೆದುಹಾಕಿ, ನಂತರ ಹೊಸದಾಗಿ ಸೈನ್ ಇನ್ ಆಗಿ."
+
+#: ytx/browser.py:166 ytx/textwin.py:25
+msgid "&Close\tCtrl+W"
+msgstr "ಮುಚ್ಚು (&C)\tCtrl+W"
+
+#: ytx/browser.py:181 ytx/itemframes.py:365
+msgid "Details"
+msgstr "ವಿವರಗಳು"
+
+#: ytx/browser.py:249
+msgid "Only this window is open."
+msgstr "ಈ ಒಂದೇ ಕಿಟಕಿ ತೆರೆದಿದೆ."
+
+#: ytx/browser.py:255
+msgid "Next window (Ctrl+Tab)"
+msgstr "ಮುಂದಿನ ಕಿಟಕಿ (Ctrl+Tab)"
+
+#: ytx/browser.py:256
+msgid "Previous window (Ctrl+Shift+Tab)"
+msgstr "ಹಿಂದಿನ ಕಿಟಕಿ (Ctrl+Shift+Tab)"
+
+#: ytx/browser.py:257
+msgid "The main window"
+msgstr "ಮುಖ್ಯ ಕಿಟಕಿ"
+
+#: ytx/browser.py:312 ytx/textwin.py:24
+msgid "&File"
+msgstr "ಫೈಲ್ (&F)"
+
+#: ytx/browser.py:314
+msgid "Filter the list..."
+msgstr "ಪಟ್ಟಿಯನ್ನು ಸೋಸು..."
+
+#: ytx/browser.py:315
+msgid "Clear the filter"
+msgstr "ಸೋಸುವಿಕೆಯನ್ನು ತೆರವುಗೊಳಿಸು"
+
+#: ytx/browser.py:317 ytx/browser.py:411
+msgid "Copy the selected line"
+msgstr "ಆಯ್ದ ಸಾಲನ್ನು ನಕಲಿಸು"
+
+#: ytx/browser.py:318 ytx/browser.py:412
+msgid "Copy the details"
+msgstr "ವಿವರಗಳನ್ನು ನಕಲಿಸು"
+
+#: ytx/browser.py:320 ytx/browser.py:413
+msgid "Read the details in a window"
+msgstr "ವಿವರಗಳನ್ನು ಕಿಟಕಿಯಲ್ಲಿ ಓದು"
+
+#: ytx/browser.py:321 ytx/textwin.py:26
+msgid "&Edit"
+msgstr "ತಿದ್ದು (&E)"
+
+#: ytx/browser.py:334
+msgid "Next part (Ctrl+Page Down)"
+msgstr "ಮುಂದಿನ ಭಾಗ (Ctrl+Page Down)"
+
+#: ytx/browser.py:336
+msgid "Previous part (Ctrl+Page Up)"
+msgstr "ಹಿಂದಿನ ಭಾಗ (Ctrl+Page Up)"
+
+#: ytx/browser.py:338 ytx/browser.py:414
+msgid "Refresh"
+msgstr "ರಿಫ್ರೆಶ್"
+
+#: ytx/browser.py:339
+msgid "Load more"
+msgstr "ಇನ್ನಷ್ಟು ತರು"
+
+#: ytx/browser.py:342
+msgid "&View"
+msgstr "ನೋಟ (&V)"
+
+#: ytx/browser.py:344
+msgid "&Item"
+msgstr "ಐಟಂ (&I)"
+
+#: ytx/browser.py:348
+msgid "&Window"
+msgstr "ಕಿಟಕಿ (&W)"
+
+#: ytx/browser.py:350
+msgid "&Help"
+msgstr "ಸಹಾಯ (&H)"
+
+#: ytx/browser.py:382 ytx/browser.py:462
+msgid "Select an item first."
+msgstr "ಮೊದಲು ಒಂದು ಐಟಂ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/browser.py:385 ytx/browser.py:552
+msgid "Not available here."
+msgstr "ಇಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ."
+
+#: ytx/browser.py:395 ytx/common.py:47
+msgid "Unexpected error: {err}"
+msgstr "ಅನಿರೀಕ್ಷಿತ ದೋಷ: {err}"
+
+#: ytx/browser.py:401
+msgid "Open (Enter)"
+msgstr "ತೆರೆ (Enter)"
+
+#: ytx/browser.py:517
+msgid "loading..."
+msgstr "ತರಲಾಗುತ್ತಿದೆ..."
+
+#: ytx/browser.py:518 ytx/browser.py:555 ytx/browser.py:633
+msgid "Loading..."
+msgstr "ತರಲಾಗುತ್ತಿದೆ..."
+
+#: ytx/browser.py:563
+msgid "No more items."
+msgstr "ಇನ್ನು ಐಟಂಗಳಿಲ್ಲ."
+
+#: ytx/browser.py:574
+msgid "{count} more loaded."
+msgstr "ಇನ್ನೂ {count} ತರಲಾಗಿದೆ."
+
+#: ytx/browser.py:612
+msgid "{count} item(s)"
+msgstr "{count} ಐಟಂ(ಗಳು)"
+
+#: ytx/browser.py:614
+msgid "Nothing to show."
+msgstr "ತೋರಿಸಲು ಏನೂ ಇಲ್ಲ."
+
+#: ytx/browser.py:616
+msgid "(filter {words}: {count} shown)"
+msgstr "(ಸೋಸುವಿಕೆ {words}: {count} ತೋರಿಸಲಾಗಿದೆ)"
+
+#: ytx/browser.py:644
+msgid "Show only lines that contain all these words"
+msgstr "ಈ ಎಲ್ಲಾ ಪದಗಳಿರುವ ಸಾಲುಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸು"
+
+#: ytx/browser.py:644
+msgid "Filter the list"
+msgstr "ಪಟ್ಟಿಯನ್ನು ಸೋಸು"
+
+#: ytx/browser.py:654
+msgid "{count} shown."
+msgstr "{count} ತೋರಿಸಲಾಗಿದೆ."
+
+#: ytx/browser.py:654
+msgid "Filter cleared."
+msgstr "ಸೋಸುವಿಕೆ ತೆರವಾಗಿದೆ."
+
+#: ytx/common.py:77
+msgid "No web address is known for this item."
+msgstr "ಈ ಐಟಂಗೆ ಯಾವ ವೆಬ್ ವಿಳಾಸವೂ ತಿಳಿದಿಲ್ಲ."
+
+#: ytx/common.py:92
+msgid "Copied."
+msgstr "ನಕಲಿಸಲಾಗಿದೆ."
+
+#: ytx/common.py:112
+msgid "Sign in to YouTube first: Account menu, Sign in."
+msgstr "ಮೊದಲು YouTube ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ: ಖಾತೆ ಮೆನು, ಸೈನ್ ಇನ್."
+
+#: ytx/describe.py:21
+msgid "until {time}"
+msgstr "{time} ವರೆಗೆ"
+
+#: ytx/describe.py:24
+msgid "upload {state}"
+msgstr "ಅಪ್‌ಲೋಡ್ {state}"
+
+#: ytx/describe.py:26
+msgid "{n} views"
+msgstr "{n} ವೀಕ್ಷಣೆಗಳು"
+
+#: ytx/describe.py:38 ytx/describe.py:80 ytx/describe.py:170 ytx/mainframe.py:315
+msgid "Title: {v}"
+msgstr "ಶೀರ್ಷಿಕೆ: {v}"
+
+#: ytx/describe.py:39 ytx/describe.py:81
+msgid "Channel: {v}"
+msgstr "ಚಾನೆಲ್: {v}"
+
+#: ytx/describe.py:40 ytx/describe.py:82 ytx/describe.py:172 ytx/mainframe.py:316
+msgid "Visibility: {v}"
+msgstr "ಗೋಚರತೆ: {v}"
+
+#: ytx/describe.py:43
+msgid "Publishes at: {v}"
+msgstr "ಪ್ರಕಟವಾಗುವುದು: {v}"
+
+#: ytx/describe.py:45
+msgid "Published: {v}"
+msgstr "ಪ್ರಕಟಿಸಿದ್ದು: {v}"
+
+#: ytx/describe.py:46
+msgid "Length: {v}"
+msgstr "ಅವಧಿ: {v}"
+
+#: ytx/describe.py:47
+msgid "Views: {v}, likes: {l}, comments: {c}"
+msgstr "ವೀಕ್ಷಣೆಗಳು: {v}, ಮೆಚ್ಚುಗೆಗಳು: {l}, ಕಾಮೆಂಟ್‌ಗಳು: {c}"
+
+#: ytx/describe.py:50
+msgid "Category: {v}"
+msgstr "ವರ್ಗ: {v}"
+
+#: ytx/describe.py:51
+msgid "Tags: {v}"
+msgstr "ಟ್ಯಾಗ್‌ಗಳು: {v}"
+
+#: ytx/describe.py:51 ytx/describe.py:58 ytx/describe.py:86 ytx/itemframes.py:414 ytx/itemframes.py:421
+msgid "none"
+msgstr "ಇಲ್ಲ"
+
+#: ytx/describe.py:52
+msgid "Made for kids: {v}"
+msgstr "ಮಕ್ಕಳಿಗಾಗಿ ಮಾಡಿದ್ದು: {v}"
+
+#: ytx/describe.py:52 ytx/describe.py:53 ytx/describe.py:176 ytx/itemframes.py:415 ytx/itemframes.py:417
+msgid "yes"
+msgstr "ಹೌದು"
+
+#: ytx/describe.py:52 ytx/describe.py:53 ytx/describe.py:176 ytx/itemframes.py:415 ytx/itemframes.py:417
+msgid "no"
+msgstr "ಇಲ್ಲ"
+
+#: ytx/describe.py:53
+msgid "Captions: {v}"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು: {v}"
+
+#: ytx/describe.py:54
+msgid "Quality: {v}"
+msgstr "ಗುಣಮಟ್ಟ: {v}"
+
+#: ytx/describe.py:55 ytx/describe.py:85 ytx/describe.py:177 ytx/mainframe.py:318
+msgid "Link: {v}"
+msgstr "ಕೊಂಡಿ: {v}"
+
+#: ytx/describe.py:57 ytx/describe.py:86
+msgid "Description:"
+msgstr "ವಿವರಣೆ:"
+
+#: ytx/describe.py:62
+msgid "Processing: {v}"
+msgstr "ಸಂಸ್ಕರಣೆ: {v}"
+
+#: ytx/describe.py:73
+msgid "{n} videos"
+msgstr "{n} ವೀಡಿಯೊಗಳು"
+
+#: ytx/describe.py:83
+msgid "Videos: {v}"
+msgstr "ವೀಡಿಯೊಗಳು: {v}"
+
+#: ytx/describe.py:84
+msgid "Made: {v}"
+msgstr "ರಚಿಸಿದ್ದು: {v}"
+
+#: ytx/describe.py:97
+msgid "{n} replies"
+msgstr "{n} ಉತ್ತರಗಳು"
+
+#: ytx/describe.py:99
+msgid "{n} likes"
+msgstr "{n} ಮೆಚ್ಚುಗೆಗಳು"
+
+#: ytx/describe.py:109
+msgid "From: {v}"
+msgstr "ಬರೆದವರು: {v}"
+
+#: ytx/describe.py:110
+msgid "Written: {v}"
+msgstr "ಬರೆದದ್ದು: {v}"
+
+#: ytx/describe.py:112
+msgid "Edited: {v}"
+msgstr "ತಿದ್ದಿದ್ದು: {v}"
+
+#: ytx/describe.py:115
+msgid "Video: {v}"
+msgstr "ವೀಡಿಯೊ: {v}"
+
+#: ytx/describe.py:116
+msgid "Likes: {v}"
+msgstr "ಮೆಚ್ಚುಗೆಗಳು: {v}"
+
+#: ytx/describe.py:119
+msgid "Reply from {who}:"
+msgstr "{who} ಅವರ ಉತ್ತರ:"
+
+#: ytx/describe.py:130
+msgid "{n} subscribers"
+msgstr "{n} ಚಂದಾದಾರರು"
+
+#: ytx/describe.py:132
+msgid "{n} new"
+msgstr "{n} ಹೊಸದು"
+
+#: ytx/describe.py:139
+msgid "Name: {v}"
+msgstr "ಹೆಸರು: {v}"
+
+#: ytx/describe.py:141
+msgid "Handle: {v}"
+msgstr "ಹ್ಯಾಂಡಲ್: {v}"
+
+#: ytx/describe.py:143
+msgid "Subscribers: {s}, videos: {v}, views: {w}"
+msgstr "ಚಂದಾದಾರರು: {s}, ವೀಡಿಯೊಗಳು: {v}, ವೀಕ್ಷಣೆಗಳು: {w}"
+
+#: ytx/describe.py:144
+msgid "hidden"
+msgstr "ಮರೆಮಾಡಲಾಗಿದೆ"
+
+#: ytx/describe.py:147
+msgid "Country: {v}"
+msgstr "ದೇಶ: {v}"
+
+#: ytx/describe.py:149
+msgid "Since: {v}"
+msgstr "ಇಂದಿನಿಂದ: {v}"
+
+#: ytx/describe.py:152
+msgid "Keywords: {v}"
+msgstr "ಕೀವರ್ಡ್‌ಗಳು: {v}"
+
+#: ytx/describe.py:153
+msgid "No description."
+msgstr "ವಿವರಣೆ ಇಲ್ಲ."
+
+#: ytx/describe.py:159
+msgid "scheduled"
+msgstr "ನಿಗದಿಯಾಗಿದೆ"
+
+#: ytx/describe.py:159
+msgid "ready"
+msgstr "ಸಿದ್ಧ"
+
+#: ytx/describe.py:159
+msgid "testing"
+msgstr "ಪರೀಕ್ಷೆಯಲ್ಲಿದೆ"
+
+#: ytx/describe.py:159
+msgid "LIVE"
+msgstr "ನೇರಪ್ರಸಾರ"
+
+#: ytx/describe.py:160
+msgid "finished"
+msgstr "ಮುಗಿದಿದೆ"
+
+#: ytx/describe.py:160
+msgid "removed"
+msgstr "ತೆಗೆದುಹಾಕಲಾಗಿದೆ"
+
+#: ytx/describe.py:160
+msgid "test starting"
+msgstr "ಪರೀಕ್ಷೆ ಆರಂಭವಾಗುತ್ತಿದೆ"
+
+#: ytx/describe.py:161
+msgid "starting"
+msgstr "ಆರಂಭವಾಗುತ್ತಿದೆ"
+
+#: ytx/describe.py:171 ytx/mainframe.py:314
+msgid "State: {v}"
+msgstr "ಸ್ಥಿತಿ: {v}"
+
+#: ytx/describe.py:173
+msgid "Scheduled start: {v}"
+msgstr "ನಿಗದಿತ ಆರಂಭ: {v}"
+
+#: ytx/describe.py:174
+msgid "Started: {v}"
+msgstr "ಆರಂಭವಾದದ್ದು: {v}"
+
+#: ytx/describe.py:174 ytx/describe.py:175
+msgid "not yet"
+msgstr "ಇನ್ನೂ ಇಲ್ಲ"
+
+#: ytx/describe.py:175
+msgid "Ended: {v}"
+msgstr "ಮುಗಿದದ್ದು: {v}"
+
+#: ytx/describe.py:176
+msgid "Stream connected: {v}"
+msgstr "ಸ್ಟ್ರೀಮ್ ಸಂಪರ್ಕ: {v}"
+
+#: ytx/describe.py:184
+msgid "(no name)"
+msgstr "(ಹೆಸರಿಲ್ಲ)"
+
+#: ytx/describe.py:186
+msgid "automatic"
+msgstr "ಸ್ವಯಂಚಾಲಿತ"
+
+#: ytx/describe.py:188
+msgid "draft"
+msgstr "ಕರಡು"
+
+#: ytx/flows.py:24
+msgid "Video files|*.mp4;*.mov;*.mkv;*.avi;*.wmv;*.flv;*.webm;*.mpg;*.mpeg;*.m4v;*.3gp;*.ts|All files|*.*"
+msgstr "ವೀಡಿಯೊ ಫೈಲ್‌ಗಳು|*.mp4;*.mov;*.mkv;*.avi;*.wmv;*.flv;*.webm;*.mpg;*.mpeg;*.m4v;*.3gp;*.ts|ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು|*.*"
+
+#: ytx/flows.py:25
+msgid "Caption files|*.srt;*.vtt;*.sbv;*.sub;*.ttml;*.scc;*.txt|All files|*.*"
+msgstr "ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್‌ಗಳು|*.srt;*.vtt;*.sbv;*.sub;*.ttml;*.scc;*.txt|ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು|*.*"
+
+#: ytx/flows.py:26
+msgid "Images (JPEG, PNG)|*.jpg;*.jpeg;*.png|All files|*.*"
+msgstr "ಚಿತ್ರಗಳು (JPEG, PNG)|*.jpg;*.jpeg;*.png|ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು|*.*"
+
+#: ytx/flows.py:30
+msgid "Public"
+msgstr "ಸಾರ್ವಜನಿಕ"
+
+#: ytx/flows.py:30
+msgid "Unlisted"
+msgstr "ಪಟ್ಟಿ ಮಾಡದ"
+
+#: ytx/flows.py:30
+msgid "Private"
+msgstr "ಖಾಸಗಿ"
+
+#: ytx/flows.py:38
+msgid "Standard YouTube licence"
+msgstr "ಸಾಮಾನ್ಯ YouTube ಪರವಾನಗಿ"
+
+#: ytx/flows.py:38
+msgid "Creative Commons (Attribution)"
+msgstr "ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ (ಶ್ರೇಯ ನೀಡಿ)"
+
+#: ytx/flows.py:88
+msgid "Write the time as year-month-day hours:minutes, for example 2026-12-31 18:30."
+msgstr "ಸಮಯವನ್ನು ವರ್ಷ-ತಿಂಗಳು-ದಿನ ಗಂಟೆ:ನಿಮಿಷ ಎಂದು ಬರೆಯಿರಿ, ಉದಾಹರಣೆಗೆ 2026-12-31 18:30."
+
+#: ytx/flows.py:114
+msgid "&Title (up to 100 characters)"
+msgstr "ಶೀರ್ಷಿಕೆ (100 ಅಕ್ಷರಗಳವರೆಗೆ) (&T)"
+
+#: ytx/flows.py:115
+msgid "&Description (up to 5000 characters)"
+msgstr "ವಿವರಣೆ (5000 ಅಕ್ಷರಗಳವರೆಗೆ) (&D)"
+
+#: ytx/flows.py:116
+msgid "Ta&gs, separated by commas"
+msgstr "ಟ್ಯಾಗ್‌ಗಳು, ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿ (&G)"
+
+#: ytx/flows.py:117
+msgid "&Category"
+msgstr "ವರ್ಗ (&C)"
+
+#: ytx/flows.py:119 ytx/flows.py:265 ytx/flows.py:298
+msgid "&Visibility"
+msgstr "ಗೋಚರತೆ (&V)"
+
+#: ytx/flows.py:121
+msgid "&Publish at (local time, for example 2026-12-31 18:30; needs Private; empty: no schedule)"
+msgstr "ಪ್ರಕಟಿಸುವ ಸಮಯ (ಸ್ಥಳೀಯ ಸಮಯ, ಉದಾಹರಣೆಗೆ 2026-12-31 18:30; ಖಾಸಗಿ ಆಗಿರಬೇಕು; ಖಾಲಿ: ನಿಗದಿ ಇಲ್ಲ) (&P)"
+
+#: ytx/flows.py:123 ytx/flows.py:299
+msgid "Made for &kids"
+msgstr "ಮಕ್ಕಳಿಗಾಗಿ ಮಾಡಿದ್ದು (&K)"
+
+#: ytx/flows.py:124
+msgid "Contains realistic altered or s&ynthetic content"
+msgstr "ನೈಜವಾಗಿ ಕಾಣುವ ಬದಲಿಸಿದ ಅಥವಾ ಕೃತಕ ವಿಷಯವಿದೆ (&Y)"
+
+#: ytx/flows.py:126
+msgid "Allow &embedding on other sites"
+msgstr "ಇತರ ಸೈಟ್‌ಗಳಲ್ಲಿ ಎಂಬೆಡ್ ಮಾಡಲು ಅನುಮತಿಸು (&E)"
+
+#: ytx/flows.py:127
+msgid "Show the number of &likes publicly"
+msgstr "ಮೆಚ್ಚುಗೆಗಳ ಸಂಖ್ಯೆಯನ್ನು ಎಲ್ಲರಿಗೂ ತೋರಿಸು (&L)"
+
+#: ytx/flows.py:128
+msgid "&Licence"
+msgstr "ಪರವಾನಗಿ (&L)"
+
+#: ytx/flows.py:130
+msgid "Video lan&guage (code, for example kn or en)"
+msgstr "ವೀಡಿಯೊ ಭಾಷೆ (ಕೋಡ್, ಉದಾಹರಣೆಗೆ kn ಅಥವಾ en) (&G)"
+
+#: ytx/flows.py:132
+msgid "&Audio language (code)"
+msgstr "ಧ್ವನಿಯ ಭಾಷೆ (ಕೋಡ್) (&A)"
+
+#: ytx/flows.py:136
+msgid "&Notify subscribers"
+msgstr "ಚಂದಾದಾರರಿಗೆ ತಿಳಿಸು (&N)"
+
+#: ytx/flows.py:142 ytx/flows.py:268 ytx/flows.py:305
+msgid "The title cannot be empty."
+msgstr "ಶೀರ್ಷಿಕೆ ಖಾಲಿ ಇರಬಾರದು."
+
+#: ytx/flows.py:144
+msgid "The title is {n} characters long; YouTube allows 100."
+msgstr "ಶೀರ್ಷಿಕೆ {n} ಅಕ್ಷರಗಳಷ್ಟು ಉದ್ದವಿದೆ; YouTube 100 ರವರೆಗೆ ಮಾತ್ರ ಒಪ್ಪುತ್ತದೆ."
+
+#: ytx/flows.py:146
+msgid "YouTube does not allow < or > in the title."
+msgstr "YouTube ಶೀರ್ಷಿಕೆಯಲ್ಲಿ < ಅಥವಾ > ಒಪ್ಪುವುದಿಲ್ಲ."
+
+#: ytx/flows.py:148
+msgid "The description is {n} characters long; YouTube allows 5000."
+msgstr "ವಿವರಣೆ {n} ಅಕ್ಷರಗಳಷ್ಟು ಉದ್ದವಿದೆ; YouTube 5000 ರವರೆಗೆ ಮಾತ್ರ ಒಪ್ಪುತ್ತದೆ."
+
+#: ytx/flows.py:154
+msgid "A publish time works only with Private visibility: YouTube makes the video public at that time."
+msgstr "ಪ್ರಕಟಿಸುವ ಸಮಯ ಖಾಸಗಿ ಗೋಚರತೆಯೊಂದಿಗೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ: ಆ ಸಮಯಕ್ಕೆ YouTube ವೀಡಿಯೊವನ್ನು ಸಾರ್ವಜನಿಕಗೊಳಿಸುತ್ತದೆ."
+
+#: ytx/flows.py:157
+msgid "The tags are longer than YouTube's 500 characters."
+msgstr "ಟ್ಯಾಗ್‌ಗಳು YouTube ನ 500 ಅಕ್ಷರಗಳ ಮಿತಿಗಿಂತ ಉದ್ದವಾಗಿವೆ."
+
+#: ytx/flows.py:190
+msgid "Edit video: {title}"
+msgstr "ವೀಡಿಯೊ ತಿದ್ದು: {title}"
+
+#: ytx/flows.py:191 ytx/mainframe.py:672
+msgid "&Save"
+msgstr "ಉಳಿಸು (&S)"
+
+#: ytx/flows.py:203
+msgid "&Title ({name} is replaced by each file's name)"
+msgstr "ಶೀರ್ಷಿಕೆ ({name} ಬದಲಿಗೆ ಪ್ರತಿ ಫೈಲ್‌ನ ಹೆಸರು ಬರುತ್ತದೆ) (&T)"
+
+#: ytx/flows.py:205
+msgid "T&humbnail image (optional, JPEG or PNG up to 2 MB; Ctrl+O in this field to choose)"
+msgstr "ಥಂಬ್‌ನೇಲ್ ಚಿತ್ರ (ಐಚ್ಛಿಕ, 2 MB ವರೆಗಿನ JPEG ಅಥವಾ PNG; ಆಯ್ಕೆಮಾಡಲು ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ Ctrl+O) (&H)"
+
+#: ytx/flows.py:207
+msgid "Caption fi&le (optional, .srt or .vtt; Ctrl+O to choose)"
+msgstr "ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ (ಐಚ್ಛಿಕ, .srt ಅಥವಾ .vtt; ಆಯ್ಕೆಮಾಡಲು Ctrl+O) (&L)"
+
+#: ytx/flows.py:208
+msgid "Add to playlist (optional; its link or ID)"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸು (ಐಚ್ಛಿಕ; ಅದರ ಕೊಂಡಿ ಅಥವಾ ID)"
+
+#: ytx/flows.py:210
+msgid "Upload {name}"
+msgstr "{name} ಅಪ್‌ಲೋಡ್ ಮಾಡು"
+
+#: ytx/flows.py:211
+msgid "Upload {count} videos"
+msgstr "{count} ವೀಡಿಯೊಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡು"
+
+#: ytx/flows.py:221
+msgid "File not found: {path}"
+msgstr "ಫೈಲ್ ಸಿಗಲಿಲ್ಲ: {path}"
+
+#: ytx/flows.py:224 ytx/mainframe.py:62
+msgid "&Upload"
+msgstr "ಅಪ್‌ಲೋಡ್ (&U)"
+
+#: ytx/flows.py:250
+msgid "Choose a file"
+msgstr "ಒಂದು ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/flows.py:263 ytx/flows.py:295
+msgid "&Title"
+msgstr "ಶೀರ್ಷಿಕೆ (&T)"
+
+#: ytx/flows.py:264 ytx/flows.py:296
+msgid "&Description"
+msgstr "ವಿವರಣೆ (&D)"
+
+#: ytx/flows.py:267
+msgid "Edit playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ತಿದ್ದು"
+
+#: ytx/flows.py:267
+msgid "New playlist"
+msgstr "ಹೊಸ ಪ್ಲೇಲಿಸ್ಟ್"
+
+#: ytx/flows.py:276
+msgid "Choose the caption file"
+msgstr "ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/flows.py:281
+msgid "&Language (code, for example kn, en, hi)"
+msgstr "ಭಾಷೆ (ಕೋಡ್, ಉದಾಹರಣೆಗೆ kn, en, hi) (&L)"
+
+#: ytx/flows.py:283
+msgid "&Name of the track (optional)"
+msgstr "ಟ್ರ್ಯಾಕ್‌ನ ಹೆಸರು (ಐಚ್ಛಿಕ) (&N)"
+
+#: ytx/flows.py:284
+msgid "Keep as &draft (not shown to viewers)"
+msgstr "ಕರಡಾಗಿ ಇಡು (ವೀಕ್ಷಕರಿಗೆ ತೋರುವುದಿಲ್ಲ) (&D)"
+
+#: ytx/flows.py:285
+msgid "Add captions"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಸೇರಿಸು"
+
+#: ytx/flows.py:286
+msgid "Give the language code."
+msgstr "ಭಾಷೆಯ ಕೋಡ್ ನೀಡಿ."
+
+#: ytx/flows.py:297
+msgid "&Start time (local, for example 2026-12-31 18:30)"
+msgstr "ಆರಂಭದ ಸಮಯ (ಸ್ಥಳೀಯ, ಉದಾಹರಣೆಗೆ 2026-12-31 18:30) (&S)"
+
+#: ytx/flows.py:300
+msgid "Start &automatically when the stream begins"
+msgstr "ಸ್ಟ್ರೀಮ್ ಆರಂಭವಾದಾಗ ತಾನಾಗಿ ಶುರುಮಾಡು (&A)"
+
+#: ytx/flows.py:301
+msgid "Stop automatically when the stream &ends"
+msgstr "ಸ್ಟ್ರೀಮ್ ಮುಗಿದಾಗ ತಾನಾಗಿ ನಿಲ್ಲಿಸು (&E)"
+
+#: ytx/flows.py:308
+msgid "Give the start time."
+msgstr "ಆರಂಭದ ಸಮಯ ನೀಡಿ."
+
+#: ytx/flows.py:313
+msgid "Schedule a live stream"
+msgstr "ನೇರಪ್ರಸಾರವನ್ನು ನಿಗದಿಪಡಿಸು"
+
+#: ytx/flows.py:420 ytx/mainframe.py:690
+msgid "Not signed in."
+msgstr "ಸೈನ್ ಇನ್ ಆಗಿಲ್ಲ."
+
+#: ytx/flows.py:430
+msgid "Uploaded: {title}"
+msgstr "ಅಪ್‌ಲೋಡ್ ಆಯಿತು: {title}"
+
+#: ytx/flows.py:434 ytx/flows.py:437 ytx/flows.py:441
+msgid "Upload of {title}: {err}"
+msgstr "{title} ಅಪ್‌ಲೋಡ್: {err}"
+
+#: ytx/flows.py:449
+msgid "The file is no longer there: {path}"
+msgstr "ಫೈಲ್ ಈಗ ಅಲ್ಲಿಲ್ಲ: {path}"
+
+#: ytx/flows.py:469
+msgid "Upload {percent} percent"
+msgstr "ಅಪ್‌ಲೋಡ್ ಶೇಕಡಾ {percent}"
+
+#: ytx/flows.py:479
+msgid "thumbnail: {err}"
+msgstr "ಥಂಬ್‌ನೇಲ್: {err}"
+
+#: ytx/flows.py:484
+msgid "captions: {err}"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು: {err}"
+
+#: ytx/flows.py:490
+msgid "playlist: {err}"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್: {err}"
+
+#: ytx/flows.py:496
+msgid "waiting"
+msgstr "ಕಾಯುತ್ತಿದೆ"
+
+#: ytx/flows.py:496
+msgid "uploading"
+msgstr "ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ"
+
+#: ytx/flows.py:496
+msgid "done"
+msgstr "ಮುಗಿದಿದೆ"
+
+#: ytx/flows.py:496
+msgid "failed"
+msgstr "ವಿಫಲವಾಗಿದೆ"
+
+#: ytx/flows.py:497
+msgid "stopped, can be continued"
+msgstr "ನಿಲ್ಲಿಸಲಾಗಿದೆ, ಮುಂದುವರಿಸಬಹುದು"
+
+#. Translators: the words that end the messages asking to sign in again; must be the same words as there
+#: ytx/forms.py:98
+msgid "Sign in again"
+msgstr "ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: ytx/forms.py:107
+msgid "Google asks you to sign in again (this happens every 7 days while your Google app is in Testing). Sign in now? It takes a few seconds in the browser."
+msgstr "Google ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಕೇಳುತ್ತಿದೆ (ನಿಮ್ಮ Google ಆ್ಯಪ್ Testing ಹಂತದಲ್ಲಿರುವವರೆಗೆ ಇದು 7 ದಿನಕ್ಕೊಮ್ಮೆ ಆಗುತ್ತದೆ). ಈಗ ಸೈನ್ ಇನ್ ಮಾಡುವುದೇ? ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಕೆಲವು ಸೆಕೆಂಡುಗಳು ಸಾಕು."
+
+#: ytx/forms.py:107 ytx/forms.py:125 ytx/forms.py:130 ytx/forms.py:135 ytx/forms.py:174
+msgid "YouTube Explorer"
+msgstr "YouTube Explorer"
+
+#: ytx/forms.py:197
+msgid "Choose the folder to save into"
+msgstr "ಉಳಿಸಬೇಕಾದ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/forms.py:215
+msgid "Ctrl+O adds files, Ctrl+Shift+O adds folders, Delete removes the selected one, Enter starts. The Applications key opens the same choices."
+msgstr "Ctrl+O ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ, Ctrl+Shift+O ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ, Delete ಆಯ್ದದ್ದನ್ನು ತೆಗೆಯುತ್ತದೆ, Enter ಆರಂಭಿಸುತ್ತದೆ. Applications ಕೀ ಇದೇ ಆಯ್ಕೆಗಳನ್ನು ತೆರೆಯುತ್ತದೆ."
+
+#: ytx/forms.py:217
+msgid "Ctrl+O adds files, Delete removes the selected one, Enter starts."
+msgstr "Ctrl+O ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ, Delete ಆಯ್ದದ್ದನ್ನು ತೆಗೆಯುತ್ತದೆ, Enter ಆರಂಭಿಸುತ್ತದೆ."
+
+#: ytx/forms.py:219 ytx/forms.py:278
+msgid "&Chosen files and folders: none yet"
+msgstr "ಆಯ್ದ ಫೈಲ್‌ಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳು: ಇನ್ನೂ ಯಾವುದೂ ಇಲ್ಲ (&C)"
+
+#: ytx/forms.py:226 ytx/forms.py:408 ytx/forms.py:483 ytx/signin.py:110 ytx/signin.py:262
+msgid "Cancel"
+msgstr "ರದ್ದುಮಾಡು"
+
+#: ytx/forms.py:255
+msgid "Add files...\tCtrl+O"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸು...\tCtrl+O"
+
+#: ytx/forms.py:257
+msgid "Add folders...\tCtrl+Shift+O"
+msgstr "ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಸೇರಿಸು...\tCtrl+Shift+O"
+
+#: ytx/forms.py:258
+msgid "Remove the selected entry\tDel"
+msgstr "ಆಯ್ದ ನಮೂದನ್ನು ತೆಗೆದುಹಾಕು\tDel"
+
+#: ytx/forms.py:271
+msgid "{n} added, {total} chosen."
+msgstr "{n} ಸೇರಿಸಲಾಗಿದೆ, ಒಟ್ಟು {total} ಆಯ್ಕೆಯಾಗಿದೆ."
+
+#: ytx/forms.py:275
+msgid "Folder: {path}"
+msgstr "ಫೋಲ್ಡರ್: {path}"
+
+#: ytx/forms.py:275
+msgid "File: {path}"
+msgstr "ಫೈಲ್: {path}"
+
+#: ytx/forms.py:277
+msgid "&Chosen files and folders: {n}"
+msgstr "ಆಯ್ದ ಫೈಲ್‌ಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳು: {n} (&C)"
+
+#: ytx/forms.py:281
+msgid "Choose files"
+msgstr "ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/forms.py:287
+msgid "Choose folders (several can be selected)"
+msgstr "ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ (ಹಲವನ್ನು ಆಯ್ಕೆಮಾಡಬಹುದು)"
+
+#: ytx/forms.py:300
+msgid "Removed."
+msgstr "ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: ytx/forms.py:304
+msgid "Add files or folders first."
+msgstr "ಮೊದಲು ಫೈಲ್‌ಗಳನ್ನು ಅಥವಾ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: ytx/forms.py:339
+msgid "{what} {percent} percent"
+msgstr "{what} ಶೇಕಡಾ {percent}"
+
+#: ytx/forms.py:405
+msgid "OK"
+msgstr "ಸರಿ"
+
+#: ytx/forms.py:472
+msgid "Warning"
+msgstr "ಎಚ್ಚರಿಕೆ"
+
+#: ytx/forms.py:475
+msgid "&Type {text} to confirm"
+msgstr "ಖಚಿತಪಡಿಸಲು {text} ಎಂದು ಟೈಪ್ ಮಾಡಿ (&T)"
+
+#: ytx/itemframes.py:50
+msgid "Not signed in. Account menu, Sign in."
+msgstr "ಸೈನ್ ಇನ್ ಆಗಿಲ್ಲ. ಖಾತೆ ಮೆನು, ಸೈನ್ ಇನ್."
+
+#: ytx/itemframes.py:75
+msgid "Video saved."
+msgstr "ವೀಡಿಯೊ ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:81
+msgid "Choose the thumbnail image (JPEG or PNG, up to 2 MB, 1280 by 720 is best)"
+msgstr "ಥಂಬ್‌ನೇಲ್ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ (JPEG ಅಥವಾ PNG, 2 MB ವರೆಗೆ, 1280 x 720 ಉತ್ತಮ)"
+
+#: ytx/itemframes.py:86
+msgid "Sending the thumbnail..."
+msgstr "ಥಂಬ್‌ನೇಲ್ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ..."
+
+#: ytx/itemframes.py:87
+msgid "Thumbnail set."
+msgstr "ಥಂಬ್‌ನೇಲ್ ಹೊಂದಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:94
+msgid "This video is scheduled. Make it public now and drop the schedule?"
+msgstr "ಈ ವೀಡಿಯೊ ನಿಗದಿಯಾಗಿದೆ. ಈಗಲೇ ಸಾರ್ವಜನಿಕಗೊಳಿಸಿ ನಿಗದಿಯನ್ನು ಕೈಬಿಡುವುದೇ?"
+
+#: ytx/itemframes.py:101
+msgid "Visibility changed."
+msgstr "ಗೋಚರತೆ ಬದಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:106
+msgid "Liked."
+msgstr "ಮೆಚ್ಚಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:106
+msgid "Disliked."
+msgstr "ಮೆಚ್ಚಿಲ್ಲ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:106
+msgid "Rating removed."
+msgstr "ರೇಟಿಂಗ್ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:114
+msgid "Delete the video {title} from YouTube for ever? Its views and comments are lost. This cannot be undone."
+msgstr "{title} ವೀಡಿಯೊವನ್ನು YouTube ನಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವುದೇ? ಅದರ ವೀಕ್ಷಣೆಗಳು ಮತ್ತು ಕಾಮೆಂಟ್‌ಗಳು ಹೋಗುತ್ತವೆ. ಇದನ್ನು ಹಿಂಪಡೆಯಲಾಗದು."
+
+#: ytx/itemframes.py:123
+msgid "Video deleted."
+msgstr "ವೀಡಿಯೊ ಅಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:126
+msgid "Edit details..."
+msgstr "ವಿವರಗಳನ್ನು ತಿದ್ದು..."
+
+#: ytx/itemframes.py:127
+msgid "Set the thumbnail..."
+msgstr "ಥಂಬ್‌ನೇಲ್ ಹೊಂದಿಸು..."
+
+#: ytx/itemframes.py:128 ytx/mainframe.py:229
+msgid "Add to a playlist..."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸು..."
+
+#: ytx/itemframes.py:129 ytx/itemframes.py:407
+msgid "Visibility"
+msgstr "ಗೋಚರತೆ"
+
+#: ytx/itemframes.py:130
+msgid "Make public"
+msgstr "ಸಾರ್ವಜನಿಕಗೊಳಿಸು"
+
+#: ytx/itemframes.py:131
+msgid "Make unlisted"
+msgstr "ಪಟ್ಟಿ ಮಾಡದಂತೆ ಮಾಡು"
+
+#: ytx/itemframes.py:132
+msgid "Make private"
+msgstr "ಖಾಸಗಿಗೊಳಿಸು"
+
+#: ytx/itemframes.py:134
+msgid "Rating"
+msgstr "ರೇಟಿಂಗ್"
+
+#: ytx/itemframes.py:135
+msgid "Like"
+msgstr "ಮೆಚ್ಚು"
+
+#: ytx/itemframes.py:136
+msgid "Dislike"
+msgstr "ಮೆಚ್ಚಿಲ್ಲ"
+
+#: ytx/itemframes.py:137
+msgid "Remove my rating"
+msgstr "ನನ್ನ ರೇಟಿಂಗ್ ತೆಗೆದುಹಾಕು"
+
+#: ytx/itemframes.py:142 ytx/itemframes.py:370
+msgid "Captions"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು"
+
+#: ytx/itemframes.py:143 ytx/itemframes.py:375 ytx/itemframes.py:411 ytx/mainframe.py:68 ytx/mainframe.py:616
+msgid "Comments"
+msgstr "ಕಾಮೆಂಟ್‌ಗಳು"
+
+#: ytx/itemframes.py:147 ytx/itemframes.py:706 ytx/mainframe.py:196 ytx/mainframe.py:233
+msgid "Open in the browser"
+msgstr "ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆ"
+
+#: ytx/itemframes.py:148
+msgid "Open in YouTube Studio"
+msgstr "YouTube Studio ದಲ್ಲಿ ತೆರೆ"
+
+#: ytx/itemframes.py:149 ytx/itemframes.py:708 ytx/mainframe.py:198 ytx/mainframe.py:234
+msgid "Copy the link"
+msgstr "ಕೊಂಡಿಯನ್ನು ನಕಲಿಸು"
+
+#: ytx/itemframes.py:150
+msgid "Copy the short link"
+msgstr "ಚಿಕ್ಕ ಕೊಂಡಿಯನ್ನು ನಕಲಿಸು"
+
+#: ytx/itemframes.py:151
+msgid "Copy the embed code"
+msgstr "ಎಂಬೆಡ್ ಕೋಡ್ ನಕಲಿಸು"
+
+#: ytx/itemframes.py:156
+msgid "Copy the video ID"
+msgstr "ವೀಡಿಯೊ ID ನಕಲಿಸು"
+
+#: ytx/itemframes.py:158
+msgid "Delete the video..."
+msgstr "ವೀಡಿಯೊ ಅಳಿಸು..."
+
+#: ytx/itemframes.py:173 ytx/mainframe.py:194
+msgid "New playlist..."
+msgstr "ಹೊಸ ಪ್ಲೇಲಿಸ್ಟ್..."
+
+#: ytx/itemframes.py:174
+msgid "Add to which playlist?"
+msgstr "ಯಾವ ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸಬೇಕು?"
+
+#: ytx/itemframes.py:194
+msgid "Added to {name}."
+msgstr "{name} ಗೆ ಸೇರಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:212
+msgid "No channel is known for this item."
+msgstr "ಈ ಐಟಂಗೆ ಯಾವ ಚಾನೆಲ್ ತಿಳಿದಿಲ್ಲ."
+
+#: ytx/itemframes.py:228
+msgid "Link or ID of the video"
+msgstr "ವೀಡಿಯೊದ ಕೊಂಡಿ ಅಥವಾ ID"
+
+#: ytx/itemframes.py:228
+msgid "Open a video"
+msgstr "ವೀಡಿಯೊ ತೆರೆ"
+
+#: ytx/itemframes.py:233
+msgid "No video was found in this text."
+msgstr "ಈ ಪಠ್ಯದಲ್ಲಿ ಯಾವ ವೀಡಿಯೊ ಸಿಗಲಿಲ್ಲ."
+
+#: ytx/itemframes.py:239
+msgid "Link or ID of the playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ನ ಕೊಂಡಿ ಅಥವಾ ID"
+
+#: ytx/itemframes.py:239
+msgid "Open a playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ತೆರೆ"
+
+#: ytx/itemframes.py:248 ytx/mainframe.py:423
+msgid "Channel link, handle (@name) or channel ID"
+msgstr "ಚಾನೆಲ್ ಕೊಂಡಿ, ಹ್ಯಾಂಡಲ್ (@ಹೆಸರು) ಅಥವಾ ಚಾನೆಲ್ ID"
+
+#: ytx/itemframes.py:248
+msgid "Open a channel"
+msgstr "ಚಾನೆಲ್ ತೆರೆ"
+
+#: ytx/itemframes.py:272
+msgid "No channel was found for {text}."
+msgstr "{text} ಗೆ ಯಾವ ಚಾನೆಲ್ ಸಿಗಲಿಲ್ಲ."
+
+#: ytx/itemframes.py:294
+msgid "Your reply to {who}"
+msgstr "{who} ಅವರಿಗೆ ನಿಮ್ಮ ಉತ್ತರ"
+
+#: ytx/itemframes.py:295
+msgid "Reply"
+msgstr "ಉತ್ತರಿಸು"
+
+#: ytx/itemframes.py:297
+msgid "Reply sent."
+msgstr "ಉತ್ತರ ಕಳುಹಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:304
+msgid "Comment text"
+msgstr "ಕಾಮೆಂಟ್ ಪಠ್ಯ"
+
+#: ytx/itemframes.py:304
+msgid "Edit comment"
+msgstr "ಕಾಮೆಂಟ್ ತಿದ್ದು"
+
+#: ytx/itemframes.py:308
+msgid "Comment changed."
+msgstr "ಕಾಮೆಂಟ್ ಬದಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:314
+msgid "Hide this comment and ban its author from commenting on your channel?"
+msgstr "ಈ ಕಾಮೆಂಟ್ ಮರೆಮಾಡಿ, ಅದರ ಲೇಖಕರು ನಿಮ್ಮ ಚಾನೆಲ್‌ನಲ್ಲಿ ಕಾಮೆಂಟ್ ಮಾಡದಂತೆ ನಿಷೇಧಿಸುವುದೇ?"
+
+#: ytx/itemframes.py:316
+msgid "Comment published."
+msgstr "ಕಾಮೆಂಟ್ ಪ್ರಕಟವಾಗಿದೆ."
+
+#: ytx/itemframes.py:316
+msgid "Comment held for review."
+msgstr "ಕಾಮೆಂಟ್ ಪರಿಶೀಲನೆಗೆ ತಡೆಹಿಡಿಯಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:317
+msgid "Comment hidden."
+msgstr "ಕಾಮೆಂಟ್ ಮರೆಮಾಡಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:322
+msgid "Delete this comment for ever?"
+msgstr "ಈ ಕಾಮೆಂಟ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವುದೇ?"
+
+#: ytx/itemframes.py:323
+msgid "Comment deleted."
+msgstr "ಕಾಮೆಂಟ್ ಅಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:334
+msgid "Reply..."
+msgstr "ಉತ್ತರಿಸು..."
+
+#: ytx/itemframes.py:335
+msgid "Edit my comment..."
+msgstr "ನನ್ನ ಕಾಮೆಂಟ್ ತಿದ್ದು..."
+
+#: ytx/itemframes.py:338
+msgid "Moderation"
+msgstr "ಮಾಡರೇಶನ್"
+
+#: ytx/itemframes.py:339
+msgid "Publish (approve)"
+msgstr "ಪ್ರಕಟಿಸು (ಅನುಮೋದಿಸು)"
+
+#: ytx/itemframes.py:340
+msgid "Hold for review"
+msgstr "ಪರಿಶೀಲನೆಗೆ ತಡೆಹಿಡಿ"
+
+#: ytx/itemframes.py:341
+msgid "Hide (reject)"
+msgstr "ಮರೆಮಾಡು (ತಿರಸ್ಕರಿಸು)"
+
+#: ytx/itemframes.py:342
+msgid "Hide and ban the author..."
+msgstr "ಮರೆಮಾಡಿ ಲೇಖಕರನ್ನು ನಿಷೇಧಿಸು..."
+
+#: ytx/itemframes.py:345 ytx/mainframe.py:253
+msgid "Open the video"
+msgstr "ವೀಡಿಯೊ ತೆರೆ"
+
+#: ytx/itemframes.py:346
+msgid "This comment is about the channel, not a video."
+msgstr "ಈ ಕಾಮೆಂಟ್ ಚಾನೆಲ್ ಕುರಿತದ್ದು, ವೀಡಿಯೊ ಕುರಿತದ್ದಲ್ಲ."
+
+#: ytx/itemframes.py:347
+msgid "Open the author's channel"
+msgstr "ಲೇಖಕರ ಚಾನೆಲ್ ತೆರೆ"
+
+#: ytx/itemframes.py:349
+msgid "Copy the comment text"
+msgstr "ಕಾಮೆಂಟ್ ಪಠ್ಯ ನಕಲಿಸು"
+
+#: ytx/itemframes.py:352
+msgid "Delete my comment..."
+msgstr "ನನ್ನ ಕಾಮೆಂಟ್ ಅಳಿಸು..."
+
+#: ytx/itemframes.py:365 ytx/itemframes.py:539 ytx/itemframes.py:702 ytx/mainframe.py:59
+msgid "Vi&deo"
+msgstr "ವೀಡಿಯೊ (&D)"
+
+#: ytx/itemframes.py:370
+msgid "&Captions"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು (&C)"
+
+#: ytx/itemframes.py:371
+msgid "Last changed: {v}"
+msgstr "ಕೊನೆಯ ಬದಲಾವಣೆ: {v}"
+
+#: ytx/itemframes.py:373
+msgid "No captions. Ctrl+N adds a caption file."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳಿಲ್ಲ. Ctrl+N ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ ಸೇರಿಸುತ್ತದೆ."
+
+#: ytx/itemframes.py:375
+msgid "Co&mments"
+msgstr "ಕಾಮೆಂಟ್‌ಗಳು (&M)"
+
+#: ytx/itemframes.py:376
+msgid "Add a comment..."
+msgstr "ಕಾಮೆಂಟ್ ಸೇರಿಸು..."
+
+#: ytx/itemframes.py:379
+msgid "No comments, or comments are turned off."
+msgstr "ಕಾಮೆಂಟ್‌ಗಳಿಲ್ಲ, ಅಥವಾ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:382
+msgid "Video {id}"
+msgstr "ವೀಡಿಯೊ {id}"
+
+#: ytx/itemframes.py:406
+msgid "Title"
+msgstr "ಶೀರ್ಷಿಕೆ"
+
+#: ytx/itemframes.py:408
+msgid "Publish at"
+msgstr "ಪ್ರಕಟಿಸುವ ಸಮಯ"
+
+#: ytx/itemframes.py:408
+msgid "not scheduled"
+msgstr "ನಿಗದಿಯಾಗಿಲ್ಲ"
+
+#: ytx/itemframes.py:409 ytx/mainframe.py:614
+msgid "Views"
+msgstr "ವೀಕ್ಷಣೆಗಳು"
+
+#: ytx/itemframes.py:410 ytx/mainframe.py:615
+msgid "Likes"
+msgstr "ಮೆಚ್ಚುಗೆಗಳು"
+
+#: ytx/itemframes.py:412
+msgid "Length"
+msgstr "ಅವಧಿ"
+
+#: ytx/itemframes.py:413
+msgid "Category"
+msgstr "ವರ್ಗ"
+
+#: ytx/itemframes.py:414
+msgid "Tags"
+msgstr "ಟ್ಯಾಗ್‌ಗಳು"
+
+#: ytx/itemframes.py:415
+msgid "Made for kids"
+msgstr "ಮಕ್ಕಳಿಗಾಗಿ ಮಾಡಿದ್ದು"
+
+#: ytx/itemframes.py:416
+msgid "Licence"
+msgstr "ಪರವಾನಗಿ"
+
+#: ytx/itemframes.py:417
+msgid "Embedding allowed"
+msgstr "ಎಂಬೆಡ್ ಮಾಡಲು ಅನುಮತಿ"
+
+#: ytx/itemframes.py:418
+msgid "Language"
+msgstr "ಭಾಷೆ"
+
+#: ytx/itemframes.py:418
+msgid "not set"
+msgstr "ಹೊಂದಿಸಿಲ್ಲ"
+
+#: ytx/itemframes.py:419
+msgid "Published"
+msgstr "ಪ್ರಕಟಿಸಿದ್ದು"
+
+#: ytx/itemframes.py:420 ytx/mainframe.py:502
+msgid "Channel"
+msgstr "ಚಾನೆಲ್"
+
+#: ytx/itemframes.py:421
+msgid "Description"
+msgstr "ವಿವರಣೆ"
+
+#: ytx/itemframes.py:422
+msgid "Link"
+msgstr "ಕೊಂಡಿ"
+
+#: ytx/itemframes.py:427
+msgid "Video: {title}"
+msgstr "ವೀಡಿಯೊ: {title}"
+
+#: ytx/itemframes.py:449
+msgid "Add a caption file..."
+msgstr "ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ ಸೇರಿಸು..."
+
+#: ytx/itemframes.py:451
+msgid "Download as SRT..."
+msgstr "SRT ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡು..."
+
+#: ytx/itemframes.py:452
+msgid "Download as WebVTT..."
+msgstr "WebVTT ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡು..."
+
+#: ytx/itemframes.py:453
+msgid "Download as plain text (SBV)..."
+msgstr "ಸಾದಾ ಪಠ್ಯವಾಗಿ (SBV) ಡೌನ್‌ಲೋಡ್ ಮಾಡು..."
+
+#: ytx/itemframes.py:455
+msgid "Replace the file..."
+msgstr "ಫೈಲ್ ಬದಲಿಸು..."
+
+#: ytx/itemframes.py:456
+msgid "Publish (no longer a draft)"
+msgstr "ಪ್ರಕಟಿಸು (ಇನ್ನು ಕರಡು ಅಲ್ಲ)"
+
+#: ytx/itemframes.py:457
+msgid "Make a draft (hide from viewers)"
+msgstr "ಕರಡಾಗಿಸು (ವೀಕ್ಷಕರಿಂದ ಮರೆಮಾಡು)"
+
+#: ytx/itemframes.py:459
+msgid "Delete the captions..."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಅಳಿಸು..."
+
+#: ytx/itemframes.py:470
+msgid "Sending the captions..."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ..."
+
+#: ytx/itemframes.py:472
+msgid "Captions added. YouTube may need a few minutes to process them."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ. ಅವನ್ನು ಸಂಸ್ಕರಿಸಲು YouTube ಗೆ ಕೆಲವು ನಿಮಿಷ ಬೇಕಾಗಬಹುದು."
+
+#: ytx/itemframes.py:481
+msgid "Save the captions as"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಹೀಗೆ ಉಳಿಸು"
+
+#: ytx/itemframes.py:482
+msgid "All files"
+msgstr "ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು"
+
+#: ytx/itemframes.py:494
+msgid "Saved {name}."
+msgstr "{name} ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:500
+msgid "Choose the new caption file"
+msgstr "ಹೊಸ ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/itemframes.py:505
+msgid "Caption file replaced."
+msgstr "ಉಪಶೀರ್ಷಿಕೆ ಫೈಲ್ ಬದಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:513
+msgid "Captions are a draft now."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು ಈಗ ಕರಡು."
+
+#: ytx/itemframes.py:513
+msgid "Captions are published."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳು ಪ್ರಕಟವಾಗಿವೆ."
+
+#: ytx/itemframes.py:518
+msgid "Delete the captions {name}?"
+msgstr "{name} ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಅಳಿಸುವುದೇ?"
+
+#: ytx/itemframes.py:520
+msgid "Captions deleted."
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:526
+msgid "Your comment"
+msgstr "ನಿಮ್ಮ ಕಾಮೆಂಟ್"
+
+#: ytx/itemframes.py:526
+msgid "Add a comment"
+msgstr "ಕಾಮೆಂಟ್ ಸೇರಿಸು"
+
+#: ytx/itemframes.py:529
+msgid "Comment sent."
+msgstr "ಕಾಮೆಂಟ್ ಕಳುಹಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:539 ytx/itemframes.py:702 ytx/mainframe.py:447
+msgid "Videos"
+msgstr "ವೀಡಿಯೊಗಳು"
+
+#: ytx/itemframes.py:541
+msgid "This playlist is empty. Ctrl+N adds a video."
+msgstr "ಈ ಪ್ಲೇಲಿಸ್ಟ್ ಖಾಲಿಯಾಗಿದೆ. Ctrl+N ವೀಡಿಯೊ ಸೇರಿಸುತ್ತದೆ."
+
+#: ytx/itemframes.py:542
+msgid "Playlist {id}"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ {id}"
+
+#: ytx/itemframes.py:543 ytx/itemframes.py:704 ytx/mainframe.py:65
+msgid "&Playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ (&P)"
+
+#: ytx/itemframes.py:544
+msgid "Edit the playlist..."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ತಿದ್ದು..."
+
+#: ytx/itemframes.py:546
+msgid "Play all in the browser"
+msgstr "ಎಲ್ಲವನ್ನೂ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಪ್ಲೇ ಮಾಡು"
+
+#: ytx/itemframes.py:548
+msgid "Copy the playlist link"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ಕೊಂಡಿ ನಕಲಿಸು"
+
+#: ytx/itemframes.py:550 ytx/mainframe.py:232
+msgid "Open the channel"
+msgstr "ಚಾನೆಲ್ ತೆರೆ"
+
+#: ytx/itemframes.py:553 ytx/mainframe.py:201
+msgid "Delete the playlist..."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸು..."
+
+#: ytx/itemframes.py:556
+msgid "Add a video by link..."
+msgstr "ಕೊಂಡಿಯಿಂದ ವೀಡಿಯೊ ಸೇರಿಸು..."
+
+#: ytx/itemframes.py:558
+msgid "Add from my videos..."
+msgstr "ನನ್ನ ವೀಡಿಯೊಗಳಿಂದ ಸೇರಿಸು..."
+
+#: ytx/itemframes.py:560
+msgid "Move up"
+msgstr "ಮೇಲಕ್ಕೆ ಸರಿಸು"
+
+#: ytx/itemframes.py:561
+msgid "Move down"
+msgstr "ಕೆಳಕ್ಕೆ ಸರಿಸು"
+
+#: ytx/itemframes.py:562
+msgid "Move to position..."
+msgstr "ಸ್ಥಾನಕ್ಕೆ ಸರಿಸು..."
+
+#: ytx/itemframes.py:563
+msgid "Remove from the playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ನಿಂದ ತೆಗೆದುಹಾಕು"
+
+#: ytx/itemframes.py:578
+msgid "Playlist: {title}"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್: {title}"
+
+#: ytx/itemframes.py:595 ytx/mainframe.py:388
+msgid "Playlist saved."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:599
+msgid "Delete this playlist? The videos themselves are not deleted."
+msgstr "ಈ ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸುವುದೇ? ವೀಡಿಯೊಗಳನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: ytx/itemframes.py:601 ytx/mainframe.py:395
+msgid "Playlist deleted."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:607
+msgid "Links or IDs of the videos (one per line)"
+msgstr "ವೀಡಿಯೊಗಳ ಕೊಂಡಿಗಳು ಅಥವಾ ID ಗಳು (ಸಾಲಿಗೊಂದು)"
+
+#: ytx/itemframes.py:607
+msgid "Add videos"
+msgstr "ವೀಡಿಯೊಗಳನ್ನು ಸೇರಿಸು"
+
+#: ytx/itemframes.py:617 ytx/itemframes.py:641
+msgid "{n} added."
+msgstr "{n} ಸೇರಿಸಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:629
+msgid "Tick the videos to add (Space ticks)"
+msgstr "ಸೇರಿಸಬೇಕಾದ ವೀಡಿಯೊಗಳನ್ನು ಗುರುತಿಸಿ (Space ಗುರುತಿಸುತ್ತದೆ)"
+
+#: ytx/itemframes.py:629
+msgid "Add from my videos"
+msgstr "ನನ್ನ ವೀಡಿಯೊಗಳಿಂದ ಸೇರಿಸು"
+
+#: ytx/itemframes.py:656
+msgid "Already at the top."
+msgstr "ಈಗಾಗಲೇ ಮೇಲಿದೆ."
+
+#: ytx/itemframes.py:656
+msgid "Already at the bottom."
+msgstr "ಈಗಾಗಲೇ ಕೆಳಗಿದೆ."
+
+#: ytx/itemframes.py:661
+msgid "New position (1 to {n})"
+msgstr "ಹೊಸ ಸ್ಥಾನ (1 ರಿಂದ {n})"
+
+#: ytx/itemframes.py:661
+msgid "Move to position"
+msgstr "ಸ್ಥಾನಕ್ಕೆ ಸರಿಸು"
+
+#: ytx/itemframes.py:677
+msgid "Position {n}."
+msgstr "ಸ್ಥಾನ {n}."
+
+#: ytx/itemframes.py:691
+msgid "Removed from the playlist."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ನಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: ytx/itemframes.py:704 ytx/mainframe.py:65 ytx/mainframe.py:447
+msgid "Playlists"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು"
+
+#: ytx/itemframes.py:710 ytx/mainframe.py:451
+msgid "About"
+msgstr "ಕುರಿತು"
+
+#: ytx/itemframes.py:710
+msgid "&About"
+msgstr "ಕುರಿತು (&A)"
+
+#: ytx/itemframes.py:712
+msgid "Channel {id}"
+msgstr "ಚಾನೆಲ್ {id}"
+
+#: ytx/itemframes.py:713 ytx/mainframe.py:104
+msgid "&Channel"
+msgstr "ಚಾನೆಲ್ (&C)"
+
+#: ytx/itemframes.py:714
+msgid "Subscribe"
+msgstr "ಚಂದಾದಾರರಾಗು"
+
+#: ytx/itemframes.py:715 ytx/mainframe.py:218
+msgid "Unsubscribe..."
+msgstr "ಚಂದಾದಾರಿಕೆ ರದ್ದುಮಾಡು..."
+
+#: ytx/itemframes.py:716
+msgid "Search in this channel..."
+msgstr "ಈ ಚಾನೆಲ್‌ನಲ್ಲಿ ಹುಡುಕು..."
+
+#: ytx/itemframes.py:717 ytx/mainframe.py:213 ytx/mainframe.py:221
+msgid "Open the channel in the browser"
+msgstr "ಚಾನೆಲ್ ಅನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆ"
+
+#: ytx/itemframes.py:719 ytx/mainframe.py:215
+msgid "Copy the channel link"
+msgstr "ಚಾನೆಲ್ ಕೊಂಡಿ ನಕಲಿಸು"
+
+#: ytx/itemframes.py:734
+msgid "Channel: {name}"
+msgstr "ಚಾನೆಲ್: {name}"
+
+#: ytx/itemframes.py:746 ytx/mainframe.py:429 ytx/mainframe.py:531
+msgid "Subscribed."
+msgstr "ಚಂದಾದಾರರಾಗಿದ್ದೀರಿ."
+
+#: ytx/itemframes.py:750
+msgid "Unsubscribe from this channel?"
+msgstr "ಈ ಚಾನೆಲ್‌ನ ಚಂದಾದಾರಿಕೆ ರದ್ದುಮಾಡುವುದೇ?"
+
+#: ytx/itemframes.py:759 ytx/mainframe.py:435
+msgid "Unsubscribed."
+msgstr "ಚಂದಾದಾರಿಕೆ ರದ್ದಾಗಿದೆ."
+
+#: ytx/itemframes.py:760
+msgid "You are not subscribed to this channel."
+msgstr "ನೀವು ಈ ಚಾನೆಲ್‌ಗೆ ಚಂದಾದಾರರಾಗಿಲ್ಲ."
+
+#: ytx/itemframes.py:763
+msgid "Search the videos of this channel for"
+msgstr "ಈ ಚಾನೆಲ್‌ನ ವೀಡಿಯೊಗಳಲ್ಲಿ ಹುಡುಕಬೇಕಾದದ್ದು"
+
+#: ytx/itemframes.py:763
+msgid "Search in this channel"
+msgstr "ಈ ಚಾನೆಲ್‌ನಲ್ಲಿ ಹುಡುಕು"
+
+#: ytx/itemframes.py:778
+msgid "Comment and replies"
+msgstr "ಕಾಮೆಂಟ್ ಮತ್ತು ಉತ್ತರಗಳು"
+
+#: ytx/itemframes.py:778 ytx/mainframe.py:68
+msgid "Co&mment"
+msgstr "ಕಾಮೆಂಟ್ (&M)"
+
+#: ytx/itemframes.py:780
+msgid "Comment from {who}"
+msgstr "{who} ಅವರ ಕಾಮೆಂಟ್"
+
+#: ytx/mainframe.py:59
+msgid "My videos"
+msgstr "ನನ್ನ ವೀಡಿಯೊಗಳು"
+
+#: ytx/mainframe.py:61
+msgid "No videos yet. Ctrl+U uploads one."
+msgstr "ಇನ್ನೂ ವೀಡಿಯೊಗಳಿಲ್ಲ. Ctrl+U ಒಂದನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ."
+
+#: ytx/mainframe.py:62
+msgid "Uploads"
+msgstr "ಅಪ್‌ಲೋಡ್‌ಗಳು"
+
+#: ytx/mainframe.py:64
+msgid "No uploads. Ctrl+U chooses video files to upload."
+msgstr "ಅಪ್‌ಲೋಡ್‌ಗಳಿಲ್ಲ. ಅಪ್‌ಲೋಡ್ ಮಾಡಲು Ctrl+U ವೀಡಿಯೊ ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡುತ್ತದೆ."
+
+#: ytx/mainframe.py:67
+msgid "No playlists. Ctrl+N makes one."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳಿಲ್ಲ. Ctrl+N ಒಂದನ್ನು ರಚಿಸುತ್ತದೆ."
+
+#: ytx/mainframe.py:70
+msgid "No comments."
+msgstr "ಕಾಮೆಂಟ್‌ಗಳಿಲ್ಲ."
+
+#: ytx/mainframe.py:71
+msgid "Subscriptions"
+msgstr "ಚಂದಾದಾರಿಕೆಗಳು"
+
+#: ytx/mainframe.py:71
+msgid "&Subscription"
+msgstr "ಚಂದಾದಾರಿಕೆ (&S)"
+
+#: ytx/mainframe.py:75
+msgid "You subscribe to no channels."
+msgstr "ನೀವು ಯಾವ ಚಾನೆಲ್‌ಗೂ ಚಂದಾದಾರರಾಗಿಲ್ಲ."
+
+#: ytx/mainframe.py:76
+msgid "Subscribers"
+msgstr "ಚಂದಾದಾರರು"
+
+#: ytx/mainframe.py:76
+msgid "Su&bscriber"
+msgstr "ಚಂದಾದಾರ (&B)"
+
+#: ytx/mainframe.py:80
+msgid "No public subscribers to show."
+msgstr "ತೋರಿಸಲು ಸಾರ್ವಜನಿಕ ಚಂದಾದಾರರಿಲ್ಲ."
+
+#: ytx/mainframe.py:81
+msgid "Liked videos"
+msgstr "ಮೆಚ್ಚಿದ ವೀಡಿಯೊಗಳು"
+
+#: ytx/mainframe.py:81
+msgid "&Liked video"
+msgstr "ಮೆಚ್ಚಿದ ವೀಡಿಯೊ (&L)"
+
+#: ytx/mainframe.py:83
+msgid "No liked videos."
+msgstr "ಮೆಚ್ಚಿದ ವೀಡಿಯೊಗಳಿಲ್ಲ."
+
+#: ytx/mainframe.py:84
+msgid "Search results"
+msgstr "ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು"
+
+#: ytx/mainframe.py:84
+msgid "&Result"
+msgstr "ಫಲಿತಾಂಶ (&R)"
+
+#: ytx/mainframe.py:86
+msgid "Search YouTube with Ctrl+K."
+msgstr "Ctrl+K ಮೂಲಕ YouTube ನಲ್ಲಿ ಹುಡುಕಿ."
+
+#: ytx/mainframe.py:87
+msgid "Live streams"
+msgstr "ನೇರಪ್ರಸಾರಗಳು"
+
+#: ytx/mainframe.py:87
+msgid "&Live"
+msgstr "ನೇರಪ್ರಸಾರ (&L)"
+
+#: ytx/mainframe.py:90
+msgid "No live streams. Ctrl+N schedules one."
+msgstr "ನೇರಪ್ರಸಾರಗಳಿಲ್ಲ. Ctrl+N ಒಂದನ್ನು ನಿಗದಿಪಡಿಸುತ್ತದೆ."
+
+#: ytx/mainframe.py:91
+msgid "Reports"
+msgstr "ವರದಿಗಳು"
+
+#: ytx/mainframe.py:91
+msgid "&Report"
+msgstr "ವರದಿ (&R)"
+
+#: ytx/mainframe.py:93
+msgid "No data for this period."
+msgstr "ಈ ಅವಧಿಗೆ ಮಾಹಿತಿ ಇಲ್ಲ."
+
+#: ytx/mainframe.py:97 ytx/mainframe.py:177
+msgid "Upload videos..."
+msgstr "ವೀಡಿಯೊಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡು..."
+
+#: ytx/mainframe.py:98
+msgid "Search YouTube..."
+msgstr "YouTube ನಲ್ಲಿ ಹುಡುಕು..."
+
+#: ytx/mainframe.py:100
+msgid "Open a video by link..."
+msgstr "ಕೊಂಡಿಯಿಂದ ವೀಡಿಯೊ ತೆರೆ..."
+
+#: ytx/mainframe.py:101
+msgid "Open a playlist by link..."
+msgstr "ಕೊಂಡಿಯಿಂದ ಪ್ಲೇಲಿಸ್ಟ್ ತೆರೆ..."
+
+#: ytx/mainframe.py:102
+msgid "Open a channel by link or handle..."
+msgstr "ಕೊಂಡಿ ಅಥವಾ ಹ್ಯಾಂಡಲ್‌ನಿಂದ ಚಾನೆಲ್ ತೆರೆ..."
+
+#: ytx/mainframe.py:105 ytx/mainframe.py:652
+msgid "Channel details"
+msgstr "ಚಾನೆಲ್ ವಿವರಗಳು"
+
+#: ytx/mainframe.py:106
+msgid "Edit the description and keywords..."
+msgstr "ವಿವರಣೆ ಮತ್ತು ಕೀವರ್ಡ್‌ಗಳನ್ನು ತಿದ್ದು..."
+
+#: ytx/mainframe.py:108
+msgid "Open my channel in the browser"
+msgstr "ನನ್ನ ಚಾನೆಲ್ ಅನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆ"
+
+#: ytx/mainframe.py:109
+msgid "Open YouTube Studio"
+msgstr "YouTube Studio ತೆರೆ"
+
+#: ytx/mainframe.py:111
+msgid "Open Studio: customisation (banner, picture, watermark)"
+msgstr "Studio ತೆರೆ: ಕಸ್ಟಮೈಸೇಶನ್ (ಬ್ಯಾನರ್, ಚಿತ್ರ, ವಾಟರ್‌ಮಾರ್ಕ್)"
+
+#: ytx/mainframe.py:113
+msgid "Open Studio: monetisation"
+msgstr "Studio ತೆರೆ: ಹಣಗಳಿಕೆ"
+
+#: ytx/mainframe.py:115
+msgid "Copy my channel link"
+msgstr "ನನ್ನ ಚಾನೆಲ್ ಕೊಂಡಿ ನಕಲಿಸು"
+
+#: ytx/mainframe.py:117
+msgid "&Account"
+msgstr "ಖಾತೆ (&A)"
+
+#: ytx/mainframe.py:118
+msgid "Sign in..."
+msgstr "ಸೈನ್ ಇನ್..."
+
+#: ytx/mainframe.py:119
+msgid "Switch channel..."
+msgstr "ಚಾನೆಲ್ ಬದಲಿಸು..."
+
+#: ytx/mainframe.py:120
+msgid "Sign out..."
+msgstr "ಸೈನ್ ಔಟ್..."
+
+#: ytx/mainframe.py:123
+msgid "Set up the Google client..."
+msgstr "Google ಕ್ಲೈಂಟ್ ಹೊಂದಿಸು..."
+
+#: ytx/mainframe.py:124 ytx/mainframe.py:135
+msgid "How to make the Google client"
+msgstr "Google ಕ್ಲೈಂಟ್ ಮಾಡುವುದು ಹೇಗೆ"
+
+#: ytx/mainframe.py:127
+msgid "&Tools"
+msgstr "ಉಪಕರಣಗಳು (&T)"
+
+#: ytx/mainframe.py:128
+msgid "Settings..."
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು..."
+
+#: ytx/mainframe.py:129
+msgid "Open the data folder"
+msgstr "ಡೇಟಾ ಫೋಲ್ಡರ್ ತೆರೆ"
+
+#: ytx/mainframe.py:130
+msgid "Open the error log"
+msgstr "ದೋಷಗಳ ದಾಖಲೆ ತೆರೆ"
+
+#: ytx/mainframe.py:131 ytx/mainframe.py:781
+msgid "About the daily quota"
+msgstr "ದಿನದ ಕೋಟಾ ಕುರಿತು"
+
+#: ytx/mainframe.py:134 ytx/mainframe.py:785
+msgid "Keys"
+msgstr "ಕೀಗಳು"
+
+#: ytx/mainframe.py:136
+msgid "About YouTube Explorer"
+msgstr "YouTube Explorer ಕುರಿತು"
+
+#: ytx/mainframe.py:136
+msgid ""
+"{name} {version}\n"
+"Manage your YouTube channel with menus and lists.\n"
+"Licence: GNU General Public License version 3."
+msgstr ""
+"{name} {version}\n"
+"ಮೆನುಗಳು ಮತ್ತು ಪಟ್ಟಿಗಳ ಮೂಲಕ ನಿಮ್ಮ YouTube ಚಾನೆಲ್ ನಿರ್ವಹಿಸಿ.\n"
+"ಪರವಾನಗಿ: GNU General Public License ಆವೃತ್ತಿ 3."
+
+#: ytx/mainframe.py:140
+msgid "E&xit\tAlt+F4"
+msgstr "ನಿರ್ಗಮಿಸು (&X)\tAlt+F4"
+
+#: ytx/mainframe.py:154
+msgid "Not signed in. Account menu, Sign in (Ctrl+Shift+I)."
+msgstr "ಸೈನ್ ಇನ್ ಆಗಿಲ್ಲ. ಖಾತೆ ಮೆನು, ಸೈನ್ ಇನ್ (Ctrl+Shift+I)."
+
+#: ytx/mainframe.py:172
+msgid "Welcome to YouTube Explorer. Sign in to your YouTube channel now?"
+msgstr "YouTube Explorer ಗೆ ಸ್ವಾಗತ. ಈಗ ನಿಮ್ಮ YouTube ಚಾನೆಲ್‌ಗೆ ಸೈನ್ ಇನ್ ಮಾಡುವುದೇ?"
+
+#: ytx/mainframe.py:180
+msgid "Add videos to upload..."
+msgstr "ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ವೀಡಿಯೊಗಳನ್ನು ಸೇರಿಸು..."
+
+#: ytx/mainframe.py:181
+msgid "Continue or retry"
+msgstr "ಮುಂದುವರಿಸು ಅಥವಾ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸು"
+
+#: ytx/mainframe.py:183
+msgid "Stop uploading (can be continued)"
+msgstr "ಅಪ್‌ಲೋಡ್ ನಿಲ್ಲಿಸು (ಮುಂದುವರಿಸಬಹುದು)"
+
+#: ytx/mainframe.py:185
+msgid "Edit before upload..."
+msgstr "ಅಪ್‌ಲೋಡ್‌ಗೆ ಮುನ್ನ ತಿದ್ದು..."
+
+#: ytx/mainframe.py:187
+msgid "Copy the video link"
+msgstr "ವೀಡಿಯೊ ಕೊಂಡಿ ನಕಲಿಸು"
+
+#: ytx/mainframe.py:188
+msgid "Not uploaded yet."
+msgstr "ಇನ್ನೂ ಅಪ್‌ಲೋಡ್ ಆಗಿಲ್ಲ."
+
+#: ytx/mainframe.py:190
+msgid "Remove from the list"
+msgstr "ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕು"
+
+#: ytx/mainframe.py:191
+msgid "Remove all finished"
+msgstr "ಮುಗಿದವನ್ನೆಲ್ಲ ತೆಗೆದುಹಾಕು"
+
+#: ytx/mainframe.py:195
+msgid "Edit..."
+msgstr "ತಿದ್ದು..."
+
+#: ytx/mainframe.py:204
+msgid "Show"
+msgstr "ತೋರಿಸು"
+
+#: ytx/mainframe.py:205 ytx/mainframe.py:402
+msgid "Published comments"
+msgstr "ಪ್ರಕಟವಾದ ಕಾಮೆಂಟ್‌ಗಳು"
+
+#: ytx/mainframe.py:206 ytx/mainframe.py:402
+msgid "Held for review"
+msgstr "ಪರಿಶೀಲನೆಗೆ ತಡೆಹಿಡಿದವು"
+
+#: ytx/mainframe.py:207 ytx/mainframe.py:403
+msgid "Likely spam"
+msgstr "ಸ್ಪ್ಯಾಮ್ ಆಗಿರಬಹುದಾದವು"
+
+#: ytx/mainframe.py:208
+msgid "Search comments..."
+msgstr "ಕಾಮೆಂಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕು..."
+
+#: ytx/mainframe.py:212
+msgid "Subscribe to a channel..."
+msgstr "ಚಾನೆಲ್‌ಗೆ ಚಂದಾದಾರರಾಗು..."
+
+#: ytx/mainframe.py:228
+msgid "New search..."
+msgstr "ಹೊಸ ಹುಡುಕಾಟ..."
+
+#: ytx/mainframe.py:231
+msgid "Subscribe to the channel"
+msgstr "ಚಾನೆಲ್‌ಗೆ ಚಂದಾದಾರರಾಗು"
+
+#: ytx/mainframe.py:237
+msgid "Schedule a live stream..."
+msgstr "ನೇರಪ್ರಸಾರವನ್ನು ನಿಗದಿಪಡಿಸು..."
+
+#: ytx/mainframe.py:238
+msgid "Stream key and server address..."
+msgstr "ಸ್ಟ್ರೀಮ್ ಕೀ ಮತ್ತು ಸರ್ವರ್ ವಿಳಾಸ..."
+
+#: ytx/mainframe.py:239
+msgid "Start the test (preview)"
+msgstr "ಪರೀಕ್ಷೆ ಆರಂಭಿಸು (ಮುನ್ನೋಟ)"
+
+#: ytx/mainframe.py:240
+msgid "Go live"
+msgstr "ನೇರಪ್ರಸಾರ ಆರಂಭಿಸು"
+
+#: ytx/mainframe.py:241
+msgid "End the stream..."
+msgstr "ಸ್ಟ್ರೀಮ್ ಮುಗಿಸು..."
+
+#: ytx/mainframe.py:242
+msgid "Open live control room"
+msgstr "ನೇರಪ್ರಸಾರ ನಿಯಂತ್ರಣ ಕೋಣೆ ತೆರೆ"
+
+#: ytx/mainframe.py:244
+msgid "Copy the watch link"
+msgstr "ವೀಕ್ಷಣೆ ಕೊಂಡಿ ನಕಲಿಸು"
+
+#: ytx/mainframe.py:246
+msgid "Delete..."
+msgstr "ಅಳಿಸು..."
+
+#: ytx/mainframe.py:249
+msgid "Report"
+msgstr "ವರದಿ"
+
+#: ytx/mainframe.py:251
+msgid "Period"
+msgstr "ಅವಧಿ"
+
+#: ytx/mainframe.py:251
+msgid "Last {n} days"
+msgstr "ಕಳೆದ {n} ದಿನಗಳು"
+
+#: ytx/mainframe.py:254
+msgid "This line is not a video."
+msgstr "ಈ ಸಾಲು ವೀಡಿಯೊ ಅಲ್ಲ."
+
+#: ytx/mainframe.py:255
+msgid "Copy the whole report"
+msgstr "ಇಡೀ ವರದಿಯನ್ನು ನಕಲಿಸು"
+
+#: ytx/mainframe.py:283
+msgid "Choose the videos to upload (several can be chosen)"
+msgstr "ಅಪ್‌ಲೋಡ್ ಮಾಡಬೇಕಾದ ವೀಡಿಯೊಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ (ಹಲವನ್ನು ಆಯ್ಕೆಮಾಡಬಹುದು)"
+
+#: ytx/mainframe.py:295
+msgid "{n} added to the uploads. Each uses 1600 of the 10,000 daily quota units."
+msgstr "{n} ಅಪ್‌ಲೋಡ್‌ಗಳಿಗೆ ಸೇರಿಸಲಾಗಿದೆ. ಪ್ರತಿಯೊಂದೂ ದಿನದ 10,000 ಕೋಟಾ ಘಟಕಗಳಲ್ಲಿ 1600 ಬಳಸುತ್ತದೆ."
+
+#: ytx/mainframe.py:312
+msgid "File: {v}"
+msgstr "ಫೈಲ್: {v}"
+
+#: ytx/mainframe.py:313
+msgid "Size: {v} MB"
+msgstr "ಗಾತ್ರ: {v} MB"
+
+#: ytx/mainframe.py:320
+msgid "Problem: {v}"
+msgstr "ತೊಂದರೆ: {v}"
+
+#: ytx/mainframe.py:322
+msgid "Note: {v}"
+msgstr "ಟಿಪ್ಪಣಿ: {v}"
+
+#: ytx/mainframe.py:334
+msgid "Upload continues."
+msgstr "ಅಪ್‌ಲೋಡ್ ಮುಂದುವರಿಯುತ್ತಿದೆ."
+
+#: ytx/mainframe.py:338
+msgid "The upload stops after the current part."
+msgstr "ಈಗಿನ ಭಾಗದ ನಂತರ ಅಪ್‌ಲೋಡ್ ನಿಲ್ಲುತ್ತದೆ."
+
+#: ytx/mainframe.py:355
+msgid "Stop the upload first."
+msgstr "ಮೊದಲು ಅಪ್‌ಲೋಡ್ ನಿಲ್ಲಿಸಿ."
+
+#: ytx/mainframe.py:359
+msgid "Removed from the list. The file itself is not touched."
+msgstr "ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ. ಫೈಲ್‌ಗೆ ಏನೂ ಮಾಡಿಲ್ಲ."
+
+#: ytx/mainframe.py:364
+msgid "Finished uploads removed from the list."
+msgstr "ಮುಗಿದ ಅಪ್‌ಲೋಡ್‌ಗಳನ್ನು ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+
+#: ytx/mainframe.py:368
+msgid "{n} upload(s) did not finish last time. Continue them now?"
+msgstr "ಕಳೆದ ಬಾರಿ {n} ಅಪ್‌ಲೋಡ್(ಗಳು) ಮುಗಿಯಲಿಲ್ಲ. ಈಗ ಮುಂದುವರಿಸುವುದೇ?"
+
+#: ytx/mainframe.py:381
+msgid "Playlist made."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ರಚಿಸಲಾಗಿದೆ."
+
+#: ytx/mainframe.py:392
+msgid "Delete the playlist {name}? The videos themselves are not deleted."
+msgstr "{name} ಪ್ಲೇಲಿಸ್ಟ್ ಅಳಿಸುವುದೇ? ವೀಡಿಯೊಗಳನ್ನು ಅಳಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: ytx/mainframe.py:406
+msgid "Show comments that contain (empty: all)"
+msgstr "ಇದನ್ನು ಹೊಂದಿರುವ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ತೋರಿಸು (ಖಾಲಿ: ಎಲ್ಲವೂ)"
+
+#: ytx/mainframe.py:406
+msgid "Search comments"
+msgstr "ಕಾಮೆಂಟ್‌ಗಳಲ್ಲಿ ಹುಡುಕು"
+
+#: ytx/mainframe.py:413
+msgid "published"
+msgstr "ಪ್ರಕಟವಾದವು"
+
+#: ytx/mainframe.py:413
+msgid "held for review"
+msgstr "ಪರಿಶೀಲನೆಗೆ ತಡೆಹಿಡಿದವು"
+
+#: ytx/mainframe.py:414
+msgid "likely spam"
+msgstr "ಸ್ಪ್ಯಾಮ್ ಆಗಿರಬಹುದಾದವು"
+
+#: ytx/mainframe.py:415
+msgid "{n} comments ({which})"
+msgstr "{n} ಕಾಮೆಂಟ್‌ಗಳು ({which})"
+
+#: ytx/mainframe.py:417
+msgid "containing {words}"
+msgstr "{words} ಹೊಂದಿರುವ"
+
+#: ytx/mainframe.py:423
+msgid "Subscribe to a channel"
+msgstr "ಚಾನೆಲ್‌ಗೆ ಚಂದಾದಾರರಾಗು"
+
+#: ytx/mainframe.py:433
+msgid "Unsubscribe from {name}?"
+msgstr "{name} ಚಂದಾದಾರಿಕೆ ರದ್ದುಮಾಡುವುದೇ?"
+
+#: ytx/mainframe.py:445
+msgid "Search YouTube"
+msgstr "YouTube ನಲ್ಲಿ ಹುಡುಕು"
+
+#: ytx/mainframe.py:446
+msgid "&Search for"
+msgstr "ಹುಡುಕಬೇಕಾದದ್ದು (&S)"
+
+#: ytx/mainframe.py:447
+msgid "&Find"
+msgstr "ಹುಡುಕು (&F)"
+
+#: ytx/mainframe.py:447
+msgid "Channels"
+msgstr "ಚಾನೆಲ್‌ಗಳು"
+
+#: ytx/mainframe.py:448
+msgid "&Order"
+msgstr "ಕ್ರಮ (&O)"
+
+#: ytx/mainframe.py:449
+msgid "Relevance"
+msgstr "ಸಂಬಂಧ"
+
+#: ytx/mainframe.py:449
+msgid "Newest first"
+msgstr "ಹೊಸದು ಮೊದಲು"
+
+#: ytx/mainframe.py:449
+msgid "Most viewed"
+msgstr "ಹೆಚ್ಚು ವೀಕ್ಷಿಸಿದ್ದು"
+
+#: ytx/mainframe.py:449
+msgid "Highest rated"
+msgstr "ಹೆಚ್ಚು ರೇಟಿಂಗ್ ಪಡೆದದ್ದು"
+
+#: ytx/mainframe.py:450
+msgid "Only videos with &captions"
+msgstr "ಉಪಶೀರ್ಷಿಕೆಗಳಿರುವ ವೀಡಿಯೊಗಳು ಮಾತ್ರ (&C)"
+
+#: ytx/mainframe.py:451
+msgid "A search uses 100 of the 10,000 daily quota units."
+msgstr "ಒಂದು ಹುಡುಕಾಟ ದಿನದ 10,000 ಕೋಟಾ ಘಟಕಗಳಲ್ಲಿ 100 ಬಳಸುತ್ತದೆ."
+
+#: ytx/mainframe.py:452
+msgid "&Search"
+msgstr "ಹುಡುಕು (&S)"
+
+#: ytx/mainframe.py:452
+msgid "Type what to search for."
+msgstr "ಏನನ್ನು ಹುಡುಕಬೇಕೆಂದು ಟೈಪ್ ಮಾಡಿ."
+
+#: ytx/mainframe.py:502
+msgid "Playlist"
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್"
+
+#: ytx/mainframe.py:542 ytx/mainframe.py:558
+msgid "YouTube Explorer stream"
+msgstr "YouTube Explorer ಸ್ಟ್ರೀಮ್"
+
+#: ytx/mainframe.py:545
+msgid "Live stream scheduled. Use Stream key to set up your streaming program."
+msgstr "ನೇರಪ್ರಸಾರ ನಿಗದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಸ್ಟ್ರೀಮಿಂಗ್ ಪ್ರೋಗ್ರಾಂ ಹೊಂದಿಸಲು ಸ್ಟ್ರೀಮ್ ಕೀ ಬಳಸಿ."
+
+#: ytx/mainframe.py:569
+msgid "Stream key"
+msgstr "ಸ್ಟ್ರೀಮ್ ಕೀ"
+
+#: ytx/mainframe.py:570
+msgid "&Server address (RTMP)"
+msgstr "ಸರ್ವರ್ ವಿಳಾಸ (RTMP) (&S)"
+
+#: ytx/mainframe.py:571
+msgid "&Backup server"
+msgstr "ಬದಲಿ ಸರ್ವರ್ (&B)"
+
+#: ytx/mainframe.py:572
+msgid "Stream &key (secret: whoever has it can stream to your channel)"
+msgstr "ಸ್ಟ್ರೀಮ್ ಕೀ (ಗೋಪ್ಯ: ಇದು ಯಾರ ಬಳಿ ಇದೆಯೋ ಅವರು ನಿಮ್ಮ ಚಾನೆಲ್‌ಗೆ ಸ್ಟ್ರೀಮ್ ಮಾಡಬಹುದು) (&K)"
+
+#: ytx/mainframe.py:574
+msgid "Stream state"
+msgstr "ಸ್ಟ್ರೀಮ್ ಸ್ಥಿತಿ"
+
+#: ytx/mainframe.py:575
+msgid "Close"
+msgstr "ಮುಚ್ಚು"
+
+#: ytx/mainframe.py:583
+msgid "End the live stream {name} now?"
+msgstr "{name} ನೇರಪ್ರಸಾರವನ್ನು ಈಗ ಮುಗಿಸುವುದೇ?"
+
+#: ytx/mainframe.py:586
+msgid "Test started. Check it in the live control room."
+msgstr "ಪರೀಕ್ಷೆ ಆರಂಭವಾಗಿದೆ. ನೇರಪ್ರಸಾರ ನಿಯಂತ್ರಣ ಕೋಣೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+
+#: ytx/mainframe.py:586
+msgid "You are live."
+msgstr "ನೀವು ನೇರಪ್ರಸಾರದಲ್ಲಿದ್ದೀರಿ."
+
+#: ytx/mainframe.py:587
+msgid "Stream ended."
+msgstr "ಸ್ಟ್ರೀಮ್ ಮುಗಿದಿದೆ."
+
+#: ytx/mainframe.py:593
+msgid "Delete the live stream {name}?"
+msgstr "{name} ನೇರಪ್ರಸಾರವನ್ನು ಅಳಿಸುವುದೇ?"
+
+#: ytx/mainframe.py:595
+msgid "Deleted."
+msgstr "ಅಳಿಸಲಾಗಿದೆ."
+
+#: ytx/mainframe.py:606
+msgid "{report}, last {n} days: {count} lines"
+msgstr "{report}, ಕಳೆದ {n} ದಿನಗಳು: {count} ಸಾಲುಗಳು"
+
+#: ytx/mainframe.py:614
+msgid "Minutes watched"
+msgstr "ವೀಕ್ಷಿಸಿದ ನಿಮಿಷಗಳು"
+
+#: ytx/mainframe.py:615
+msgid "Average view length (seconds)"
+msgstr "ಸರಾಸರಿ ವೀಕ್ಷಣೆ ಅವಧಿ (ಸೆಕೆಂಡುಗಳು)"
+
+#: ytx/mainframe.py:616
+msgid "Dislikes"
+msgstr "ಮೆಚ್ಚಿಲ್ಲಗಳು"
+
+#: ytx/mainframe.py:616
+msgid "Shares"
+msgstr "ಹಂಚಿಕೆಗಳು"
+
+#: ytx/mainframe.py:617
+msgid "Subscribers gained"
+msgstr "ಹೊಸ ಚಂದಾದಾರರು"
+
+#: ytx/mainframe.py:617
+msgid "Subscribers lost"
+msgstr "ಕಳೆದುಕೊಂಡ ಚಂದಾದಾರರು"
+
+#: ytx/mainframe.py:618
+msgid "Percent of viewers"
+msgstr "ವೀಕ್ಷಕರ ಶೇಕಡಾ"
+
+#: ytx/mainframe.py:626
+msgid "From {s} to {e}"
+msgstr "{s} ರಿಂದ {e} ವರೆಗೆ"
+
+#: ytx/mainframe.py:631
+msgid "{title}: {views} views, {minutes} minutes, {likes} likes, {comments} comments"
+msgstr "{title}: {views} ವೀಕ್ಷಣೆಗಳು, {minutes} ನಿಮಿಷಗಳು, {likes} ಮೆಚ್ಚುಗೆಗಳು, {comments} ಕಾಮೆಂಟ್‌ಗಳು"
+
+#: ytx/mainframe.py:636
+msgid "{day}: {views} views, {minutes} minutes, {subs} new subscribers"
+msgstr "{day}: {views} ವೀಕ್ಷಣೆಗಳು, {minutes} ನಿಮಿಷಗಳು, {subs} ಹೊಸ ಚಂದಾದಾರರು"
+
+#: ytx/mainframe.py:664
+msgid "Edit the channel"
+msgstr "ಚಾನೆಲ್ ತಿದ್ದು"
+
+#: ytx/mainframe.py:665
+msgid "&Description (up to 1000 characters)"
+msgstr "ವಿವರಣೆ (1000 ಅಕ್ಷರಗಳವರೆಗೆ) (&D)"
+
+#: ytx/mainframe.py:666
+msgid "&Keywords (separated by spaces; put several words in quotes)"
+msgstr "ಕೀವರ್ಡ್‌ಗಳು (ಸ್ಪೇಸ್‌ನಿಂದ ಬೇರ್ಪಡಿಸಿ; ಹಲವು ಪದಗಳನ್ನು ಉದ್ಧರಣ ಚಿಹ್ನೆಯಲ್ಲಿ ಇಡಿ) (&K)"
+
+#: ytx/mainframe.py:668
+msgid "&Country code (for example IN)"
+msgstr "ದೇಶದ ಕೋಡ್ (ಉದಾಹರಣೆಗೆ IN) (&C)"
+
+#: ytx/mainframe.py:669
+msgid "Channel &language code (for example kn)"
+msgstr "ಚಾನೆಲ್ ಭಾಷೆಯ ಕೋಡ್ (ಉದಾಹರಣೆಗೆ kn) (&L)"
+
+#: ytx/mainframe.py:670
+msgid "&Trailer for visitors who are not subscribed (video link or ID)"
+msgstr "ಚಂದಾದಾರರಲ್ಲದ ಸಂದರ್ಶಕರಿಗೆ ಟ್ರೇಲರ್ (ವೀಡಿಯೊ ಕೊಂಡಿ ಅಥವಾ ID) (&T)"
+
+#: ytx/mainframe.py:672
+msgid "The description is too long."
+msgstr "ವಿವರಣೆ ತುಂಬಾ ಉದ್ದವಿದೆ."
+
+#: ytx/mainframe.py:682
+msgid "Channel saved."
+msgstr "ಚಾನೆಲ್ ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/mainframe.py:708
+msgid "Sign in to another channel..."
+msgstr "ಇನ್ನೊಂದು ಚಾನೆಲ್‌ಗೆ ಸೈನ್ ಇನ್..."
+
+#: ytx/mainframe.py:711
+msgid "Which channel?"
+msgstr "ಯಾವ ಚಾನೆಲ್?"
+
+#: ytx/mainframe.py:719
+msgid "Now working with {name}."
+msgstr "ಈಗ {name} ಜೊತೆ ಕೆಲಸ ಮಾಡಲಾಗುತ್ತಿದೆ."
+
+#: ytx/mainframe.py:723
+msgid "Sign out of {name}? The sign-in is also removed at Google."
+msgstr "{name} ನಿಂದ ಸೈನ್ ಔಟ್ ಆಗುವುದೇ? Google ನಲ್ಲೂ ಸೈನ್-ಇನ್ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ."
+
+#: ytx/mainframe.py:727
+msgid "Signed out."
+msgstr "ಸೈನ್ ಔಟ್ ಆಗಿದೆ."
+
+#: ytx/mainframe.py:744
+msgid "Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+#: ytx/mainframe.py:745
+msgid "Program &language (after a restart)"
+msgstr "ಪ್ರೋಗ್ರಾಂ ಭಾಷೆ (ಮರುಪ್ರಾರಂಭದ ನಂತರ) (&L)"
+
+#: ytx/mainframe.py:747
+msgid "Default &visibility of uploads"
+msgstr "ಅಪ್‌ಲೋಡ್‌ಗಳ ಪೂರ್ವನಿಯೋಜಿತ ಗೋಚರತೆ (&V)"
+
+#: ytx/mainframe.py:750
+msgid "Default video l&anguage code"
+msgstr "ಪೂರ್ವನಿಯೋಜಿತ ವೀಡಿಯೊ ಭಾಷೆಯ ಕೋಡ್ (&A)"
+
+#: ytx/mainframe.py:751
+msgid "&Region code for categories (for example IN)"
+msgstr "ವರ್ಗಗಳಿಗಾಗಿ ಪ್ರದೇಶದ ಕೋಡ್ (ಉದಾಹರಣೆಗೆ IN) (&R)"
+
+#: ytx/mainframe.py:752
+msgid "&Notify subscribers about new uploads"
+msgstr "ಹೊಸ ಅಪ್‌ಲೋಡ್‌ಗಳ ಬಗ್ಗೆ ಚಂದಾದಾರರಿಗೆ ತಿಳಿಸು (&N)"
+
+#: ytx/mainframe.py:753
+msgid "My videos are made for &kids"
+msgstr "ನನ್ನ ವೀಡಿಯೊಗಳು ಮಕ್ಕಳಿಗಾಗಿ ಮಾಡಿದವು (&K)"
+
+#: ytx/mainframe.py:754
+msgid "Speak upload &progress every 10 percent"
+msgstr "ಅಪ್‌ಲೋಡ್ ಪ್ರಗತಿಯನ್ನು ಪ್ರತಿ ಶೇಕಡಾ 10 ಕ್ಕೆ ಹೇಳು (&P)"
+
+#: ytx/mainframe.py:755
+msgid "Text added to the &description of each upload (links, credits)"
+msgstr "ಪ್ರತಿ ಅಪ್‌ಲೋಡ್‌ನ ವಿವರಣೆಗೆ ಸೇರಿಸುವ ಪಠ್ಯ (ಕೊಂಡಿಗಳು, ಕೃತಜ್ಞತೆಗಳು) (&D)"
+
+#: ytx/mainframe.py:757
+msgid "&Folder for downloaded captions (empty: ask)"
+msgstr "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಉಪಶೀರ್ಷಿಕೆಗಳ ಫೋಲ್ಡರ್ (ಖಾಲಿ: ಕೇಳು) (&F)"
+
+#: ytx/mainframe.py:767
+msgid "Settings saved."
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/mainframe.py:774
+msgid "The error log is empty."
+msgstr "ದೋಷಗಳ ದಾಖಲೆ ಖಾಲಿಯಾಗಿದೆ."
+
+#: ytx/mainframe.py:777
+msgid ""
+"Your Google project may use 10,000 units a day (it starts again at midnight Pacific time).\n"
+"Reading a list: 1 unit. A change (edit, comment, playlist): 50. Captions: 400.\n"
+"A search: 100. A video upload: 1600 (so about 6 uploads a day).\n"
+"More quota can be asked for in Google Cloud Console, YouTube Data API, Quotas."
+msgstr ""
+"ನಿಮ್ಮ Google ಪ್ರಾಜೆಕ್ಟ್ ದಿನಕ್ಕೆ 10,000 ಘಟಕಗಳನ್ನು ಬಳಸಬಹುದು (ಪೆಸಿಫಿಕ್ ಸಮಯದ ಮಧ್ಯರಾತ್ರಿ ಮತ್ತೆ ಆರಂಭವಾಗುತ್ತದೆ).\n"
+"ಪಟ್ಟಿಯನ್ನು ಓದುವುದು: 1 ಘಟಕ. ಬದಲಾವಣೆ (ತಿದ್ದುವಿಕೆ, ಕಾಮೆಂಟ್, ಪ್ಲೇಲಿಸ್ಟ್): 50. ಉಪಶೀರ್ಷಿಕೆಗಳು: 400.\n"
+"ಹುಡುಕಾಟ: 100. ವೀಡಿಯೊ ಅಪ್‌ಲೋಡ್: 1600 (ಅಂದರೆ ದಿನಕ್ಕೆ ಸುಮಾರು 6 ಅಪ್‌ಲೋಡ್‌ಗಳು).\n"
+"ಹೆಚ್ಚು ಕೋಟಾವನ್ನು Google Cloud Console, YouTube Data API, Quotas ನಲ್ಲಿ ಕೇಳಬಹುದು."
+
+#: ytx/mainframe.py:785
+msgid ""
+"Main window parts: Ctrl+1 My videos, Ctrl+2 Uploads, Ctrl+3 Playlists, Ctrl+4 Comments, Ctrl+5 Subscriptions, Ctrl+6 Subscribers, Ctrl+7 Liked videos, Ctrl+8 Search results, Ctrl+9 Live streams, Ctrl+0 Reports. Ctrl+Page Down / Page Up: next or previous part.\n"
+"Enter: open. Applications key: everything for the selected item.\n"
+"Ctrl+U upload, Ctrl+K search, Ctrl+L open a video link, F5 refresh, Ctrl+Shift+M load more.\n"
+"Ctrl+E edit, Ctrl+T thumbnail, Ctrl+P add to a playlist, Del delete, Ctrl+R reply.\n"
+"Ctrl+Shift+B open in the browser, Ctrl+Shift+L copy the link.\n"
+"Ctrl+F filter the list, Escape clear the filter, F4 read the details in a window.\n"
+"Ctrl+Tab next window, Ctrl+W close a window, Alt+F4 exit."
+msgstr ""
+"ಮುಖ್ಯ ಕಿಟಕಿಯ ಭಾಗಗಳು: Ctrl+1 ನನ್ನ ವೀಡಿಯೊಗಳು, Ctrl+2 ಅಪ್‌ಲೋಡ್‌ಗಳು, Ctrl+3 ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳು, Ctrl+4 ಕಾಮೆಂಟ್‌ಗಳು, Ctrl+5 ಚಂದಾದಾರಿಕೆಗಳು, Ctrl+6 ಚಂದಾದಾರರು, Ctrl+7 ಮೆಚ್ಚಿದ ವೀಡಿಯೊಗಳು, Ctrl+8 ಹುಡುಕಾಟದ ಫಲಿತಾಂಶಗಳು, Ctrl+9 ನೇರಪ್ರಸಾರಗಳು, Ctrl+0 ವರದಿಗಳು. Ctrl+Page Down / Page Up: ಮುಂದಿನ ಅಥವಾ ಹಿಂದಿನ ಭಾಗ.\n"
+"Enter: ತೆರೆ. Applications ಕೀ: ಆಯ್ದ ಐಟಂಗೆ ಎಲ್ಲಾ ಆಯ್ಕೆಗಳು.\n"
+"Ctrl+U ಅಪ್‌ಲೋಡ್, Ctrl+K ಹುಡುಕು, Ctrl+L ವೀಡಿಯೊ ಕೊಂಡಿ ತೆರೆ, F5 ರಿಫ್ರೆಶ್, Ctrl+Shift+M ಇನ್ನಷ್ಟು ತರು.\n"
+"Ctrl+E ತಿದ್ದು, Ctrl+T ಥಂಬ್‌ನೇಲ್, Ctrl+P ಪ್ಲೇಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸು, Del ಅಳಿಸು, Ctrl+R ಉತ್ತರಿಸು.\n"
+"Ctrl+Shift+B ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆ, Ctrl+Shift+L ಕೊಂಡಿ ನಕಲಿಸು.\n"
+"Ctrl+F ಪಟ್ಟಿಯನ್ನು ಸೋಸು, Escape ಸೋಸುವಿಕೆ ತೆರವುಗೊಳಿಸು, F4 ವಿವರಗಳನ್ನು ಕಿಟಕಿಯಲ್ಲಿ ಓದು.\n"
+"Ctrl+Tab ಮುಂದಿನ ಕಿಟಕಿ, Ctrl+W ಕಿಟಕಿ ಮುಚ್ಚು, Alt+F4 ನಿರ್ಗಮಿಸು."
+
+#: ytx/mainframe.py:797
+msgid "An upload is running. Stop it and exit? It can be continued at the next start."
+msgstr "ಅಪ್‌ಲೋಡ್ ನಡೆಯುತ್ತಿದೆ. ಅದನ್ನು ನಿಲ್ಲಿಸಿ ನಿರ್ಗಮಿಸುವುದೇ? ಮುಂದಿನ ಬಾರಿ ಪ್ರಾರಂಭಿಸಿದಾಗ ಮುಂದುವರಿಸಬಹುದು."
+
+#: ytx/oauth.py:46
+msgid "This is not a Google client file (it is not JSON)."
+msgstr "ಇದು Google ಕ್ಲೈಂಟ್ ಫೈಲ್ ಅಲ್ಲ (ಇದು JSON ಅಲ್ಲ)."
+
+#: ytx/oauth.py:50
+msgid "No Google OAuth client ID was found in this file. Download the JSON of a \"Desktop app\" client from Google Cloud Console, Credentials."
+msgstr "ಈ ಫೈಲ್‌ನಲ್ಲಿ Google OAuth ಕ್ಲೈಂಟ್ ID ಸಿಗಲಿಲ್ಲ. Google Cloud Console, Credentials ನಿಂದ \"Desktop app\" ಕ್ಲೈಂಟ್‌ನ JSON ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ."
+
+#: ytx/oauth.py:146
+msgid "Sign-in was cancelled."
+msgstr "ಸೈನ್ ಇನ್ ರದ್ದುಗೊಂಡಿದೆ."
+
+#: ytx/oauth.py:148
+msgid "Google did not answer in time. Try signing in again."
+msgstr "Google ಸಮಯಕ್ಕೆ ಉತ್ತರಿಸಲಿಲ್ಲ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ."
+
+#: ytx/oauth.py:150
+msgid "Google refused the sign-in: {err}"
+msgstr "Google ಸೈನ್ ಇನ್ ನಿರಾಕರಿಸಿತು: {err}"
+
+#: ytx/oauth.py:152
+msgid "The answer from the browser did not belong to this sign-in. Try again."
+msgstr "ಬ್ರೌಸರ್‌ನಿಂದ ಬಂದ ಉತ್ತರ ಈ ಸೈನ್ ಇನ್‌ಗೆ ಸೇರಿದ್ದಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+
+#: ytx/oauth.py:169
+msgid "Google no longer accepts this sign-in ({reason}). Sign in again."
+msgstr "Google ಈ ಸೈನ್ ಇನ್ ಅನ್ನು ಇನ್ನು ಒಪ್ಪುವುದಿಲ್ಲ ({reason}). ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: ytx/oauth.py:171
+msgid "Google sign-in failed: {reason}"
+msgstr "Google ಸೈನ್ ಇನ್ ವಿಫಲವಾಯಿತು: {reason}"
+
+#: ytx/oauth.py:173
+msgid "Google could not be reached: {reason}"
+msgstr "Google ತಲುಪಲಾಗಲಿಲ್ಲ: {reason}"
+
+#: ytx/oauth.py:182
+msgid "Google sent no access key."
+msgstr "Google ಪ್ರವೇಶ ಕೀಲಿಯನ್ನು ಕಳುಹಿಸಲಿಲ್ಲ."
+
+#: ytx/signin.py:57
+msgid "Sign in to Google Cloud"
+msgstr "Google Cloud ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+
+#: ytx/signin.py:58
+msgid "Open the page and sign in with the Google account of your YouTube channel. If Google asks you to accept its terms, accept them. Then come back here and choose Next."
+msgstr "ಪುಟವನ್ನು ತೆರೆದು ನಿಮ್ಮ YouTube ಚಾನೆಲ್‌ನ Google ಖಾತೆಯಿಂದ ಸೈನ್ ಇನ್ ಮಾಡಿ. Google ತನ್ನ ನಿಯಮಗಳನ್ನು ಒಪ್ಪಲು ಕೇಳಿದರೆ ಒಪ್ಪಿ. ನಂತರ ಇಲ್ಲಿಗೆ ಬಂದು ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:60
+msgid "Make a project"
+msgstr "ಪ್ರಾಜೆಕ್ಟ್ ರಚಿಸಿ"
+
+#: ytx/signin.py:61
+msgid "Open the page. In Project name type YouTube Explorer, then press Create. Wait a few seconds until the project is made. Then choose Next here."
+msgstr "ಪುಟವನ್ನು ತೆರೆಯಿರಿ. Project name ನಲ್ಲಿ YouTube Explorer ಎಂದು ಟೈಪ್ ಮಾಡಿ Create ಒತ್ತಿ. ಪ್ರಾಜೆಕ್ಟ್ ರಚನೆಯಾಗುವವರೆಗೆ ಕೆಲವು ಸೆಕೆಂಡು ಕಾಯಿರಿ. ನಂತರ ಇಲ್ಲಿ ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:63
+msgid "Turn on the YouTube Data API"
+msgstr "YouTube Data API ಆನ್ ಮಾಡಿ"
+
+#: ytx/signin.py:64
+msgid "Open the page. Check that your new project is the selected one at the top, then press Enable. Then choose Next here."
+msgstr "ಪುಟವನ್ನು ತೆರೆಯಿರಿ. ಮೇಲ್ಭಾಗದಲ್ಲಿ ನಿಮ್ಮ ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ಆಯ್ಕೆಯಾಗಿದೆಯೇ ಎಂದು ನೋಡಿ, ನಂತರ Enable ಒತ್ತಿ. ನಂತರ ಇಲ್ಲಿ ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:66
+msgid "Turn on the YouTube Analytics API"
+msgstr "YouTube Analytics API ಆನ್ ಮಾಡಿ"
+
+#: ytx/signin.py:68
+msgid "Open the page and press Enable (needed only for Reports). Then choose Next here."
+msgstr "ಪುಟವನ್ನು ತೆರೆದು Enable ಒತ್ತಿ (ವರದಿಗಳಿಗೆ ಮಾತ್ರ ಬೇಕು). ನಂತರ ಇಲ್ಲಿ ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:69
+msgid "Describe the app"
+msgstr "ಆ್ಯಪ್ ವಿವರಿಸಿ"
+
+#: ytx/signin.py:70
+msgid "Open the page and press Get started if it is there. App name: YouTube Explorer. User support e-mail: your address. Next. Audience: External. Next. Contact e-mail: your address. Next. Tick the agreement, Continue, Create. Leave logo, home page and domains empty: they are not needed. Then choose Next here."
+msgstr "ಪುಟವನ್ನು ತೆರೆದು, ಇದ್ದರೆ Get started ಒತ್ತಿ. App name: YouTube Explorer. User support e-mail: ನಿಮ್ಮ ವಿಳಾಸ. Next. Audience: External. Next. Contact e-mail: ನಿಮ್ಮ ವಿಳಾಸ. Next. ಒಪ್ಪಂದವನ್ನು ಗುರುತಿಸಿ, Continue, Create. ಲೋಗೋ, ಮುಖಪುಟ ಮತ್ತು ಡೊಮೇನ್‌ಗಳನ್ನು ಖಾಲಿ ಬಿಡಿ: ಅವು ಬೇಕಿಲ್ಲ. ನಂತರ ಇಲ್ಲಿ ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:74
+msgid "Add yourself as a test user"
+msgstr "ನಿಮ್ಮನ್ನು ಪರೀಕ್ಷಾ ಬಳಕೆದಾರರಾಗಿ ಸೇರಿಸಿ"
+
+#: ytx/signin.py:75
+msgid "Open the page. The app stays in Testing; do NOT press Publish app (that needs a logo, a domain and Google's checks). Under Test users press Add users, type the Gmail address of your channel, Save. In Testing, Google asks you to sign in again every 7 days; YouTube Explorer then offers it with one Yes. Then choose Next here."
+msgstr "ಪುಟವನ್ನು ತೆರೆಯಿರಿ. ಆ್ಯಪ್ Testing ನಲ್ಲೇ ಇರುತ್ತದೆ; Publish app ಒತ್ತಬೇಡಿ (ಅದಕ್ಕೆ ಲೋಗೋ, ಡೊಮೇನ್ ಮತ್ತು Google ನ ಪರಿಶೀಲನೆ ಬೇಕು). Test users ಅಡಿಯಲ್ಲಿ Add users ಒತ್ತಿ, ನಿಮ್ಮ ಚಾನೆಲ್‌ನ Gmail ವಿಳಾಸ ಟೈಪ್ ಮಾಡಿ, Save. Testing ನಲ್ಲಿ Google 7 ದಿನಕ್ಕೊಮ್ಮೆ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಕೇಳುತ್ತದೆ; ಆಗ YouTube Explorer ಒಂದು ಹೌದು ಮೂಲಕ ಅದನ್ನು ನೀಡುತ್ತದೆ. ನಂತರ ಇಲ್ಲಿ ಮುಂದೆ ಆಯ್ಕೆಮಾಡಿ."
+
+#: ytx/signin.py:79
+msgid "Make the client and download it"
+msgstr "ಕ್ಲೈಂಟ್ ರಚಿಸಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: ytx/signin.py:80
+msgid "Open the page. Application type: Desktop app. Name: YouTube Explorer. Press Create. In the window that opens press Download JSON. YouTube Explorer finds the downloaded file by itself in your Downloads folder and takes it; this window then closes. You can also copy the file's text, or choose Pick the file."
+msgstr "ಪುಟವನ್ನು ತೆರೆಯಿರಿ. Application type: Desktop app. Name: YouTube Explorer. Create ಒತ್ತಿ. ತೆರೆಯುವ ಕಿಟಕಿಯಲ್ಲಿ Download JSON ಒತ್ತಿ. YouTube Explorer ನಿಮ್ಮ Downloads ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಆದ ಫೈಲ್ ಅನ್ನು ತಾನಾಗಿ ಹುಡುಕಿ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ; ಆಗ ಈ ಕಿಟಕಿ ಮುಚ್ಚುತ್ತದೆ. ಫೈಲ್‌ನ ಪಠ್ಯವನ್ನು ನಕಲಿಸಲೂಬಹುದು, ಅಥವಾ ಫೈಲ್ ಆಯ್ಕೆಮಾಡು ಆರಿಸಬಹುದು."
+
+#: ytx/signin.py:96 ytx/signin.py:187 ytx/signin.py:244
+msgid "Set up the Google client"
+msgstr "Google ಕ್ಲೈಂಟ್ ಹೊಂದಿಸಿ"
+
+#: ytx/signin.py:106
+msgid "&Open the page"
+msgstr "ಪುಟ ತೆರೆ (&O)"
+
+#: ytx/signin.py:107
+msgid "&Back"
+msgstr "ಹಿಂದೆ (&B)"
+
+#: ytx/signin.py:108
+msgid "&Next"
+msgstr "ಮುಂದೆ (&N)"
+
+#: ytx/signin.py:109
+msgid "&Pick the file..."
+msgstr "ಫೈಲ್ ಆಯ್ಕೆಮಾಡು... (&P)"
+
+#: ytx/signin.py:133
+msgid "Step {n} of {total}: {title}"
+msgstr "ಹಂತ {n} / {total}: {title}"
+
+#: ytx/signin.py:155
+msgid "Choose the client file you downloaded"
+msgstr "ನೀವು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಕ್ಲೈಂಟ್ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/signin.py:156 ytx/signin.py:196
+msgid "JSON files (*.json)|*.json|All files|*.*"
+msgstr "JSON ಫೈಲ್‌ಗಳು (*.json)|*.json|ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು|*.*"
+
+#: ytx/signin.py:171
+msgid "Google client found and saved."
+msgstr "Google ಕ್ಲೈಂಟ್ ಸಿಕ್ಕಿತು, ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/signin.py:183
+msgid "Guided setup: opens each Google page, then finds the downloaded file (recommended)"
+msgstr "ಮಾರ್ಗದರ್ಶಿತ ಹೊಂದಿಕೆ: ಪ್ರತಿ Google ಪುಟವನ್ನು ತೆರೆಯುತ್ತದೆ, ನಂತರ ಡೌನ್‌ಲೋಡ್ ಆದ ಫೈಲ್ ಹುಡುಕುತ್ತದೆ (ಶಿಫಾರಸು)"
+
+#: ytx/signin.py:184
+msgid "Import the client file (client_secret...json)..."
+msgstr "ಕ್ಲೈಂಟ್ ಫೈಲ್ ಆಮದು ಮಾಡು (client_secret...json)..."
+
+#: ytx/signin.py:184
+msgid "Paste the file's text from the clipboard"
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಫೈಲ್‌ನ ಪಠ್ಯ ಅಂಟಿಸು"
+
+#: ytx/signin.py:185
+msgid "Type the client ID and secret"
+msgstr "ಕ್ಲೈಂಟ್ ID ಮತ್ತು ಸೀಕ್ರೆಟ್ ಟೈಪ್ ಮಾಡು"
+
+#: ytx/signin.py:186
+msgid "How do you want to give the Google client?"
+msgstr "Google ಕ್ಲೈಂಟ್ ಅನ್ನು ಹೇಗೆ ನೀಡಲು ಬಯಸುತ್ತೀರಿ?"
+
+#: ytx/signin.py:195
+msgid "Choose the client file from Google Cloud Console"
+msgstr "Google Cloud Console ನಿಂದ ಬಂದ ಕ್ಲೈಂಟ್ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ"
+
+#: ytx/signin.py:206
+msgid "Google client"
+msgstr "Google ಕ್ಲೈಂಟ್"
+
+#: ytx/signin.py:207
+msgid "Client &ID (ends with .apps.googleusercontent.com)"
+msgstr "ಕ್ಲೈಂಟ್ ID (.apps.googleusercontent.com ನಲ್ಲಿ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ) (&I)"
+
+#: ytx/signin.py:208
+msgid "Client &secret"
+msgstr "ಕ್ಲೈಂಟ್ ಸೀಕ್ರೆಟ್ (&S)"
+
+#: ytx/signin.py:219
+msgid "Google client saved. Now sign in."
+msgstr "Google ಕ್ಲೈಂಟ್ ಉಳಿಸಲಾಗಿದೆ. ಈಗ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+
+#: ytx/signin.py:228
+msgid "A Google client file was found: {name}. Use it?"
+msgstr "Google ಕ್ಲೈಂಟ್ ಫೈಲ್ ಸಿಕ್ಕಿದೆ: {name}. ಅದನ್ನು ಬಳಸುವುದೇ?"
+
+#: ytx/signin.py:234
+msgid "Google client taken from the clipboard."
+msgstr "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ Google ಕ್ಲೈಂಟ್ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ."
+
+#: ytx/signin.py:236
+msgid "YouTube Explorer needs your own free Google client, made once in about five minutes. The guided setup opens each Google page and tells you what to press."
+msgstr "YouTube Explorer ಗೆ ನಿಮ್ಮದೇ ಉಚಿತ Google ಕ್ಲೈಂಟ್ ಬೇಕು; ಸುಮಾರು ಐದು ನಿಮಿಷದಲ್ಲಿ ಒಮ್ಮೆ ಮಾಡಿದರೆ ಸಾಕು. ಮಾರ್ಗದರ್ಶಿತ ಹೊಂದಿಕೆ ಪ್ರತಿ Google ಪುಟವನ್ನು ತೆರೆದು ಏನು ಒತ್ತಬೇಕೆಂದು ಹೇಳುತ್ತದೆ."
+
+#: ytx/signin.py:238 ytx/signin.py:250
+msgid "Sign in to YouTube"
+msgstr "YouTube ಗೆ ಸೈನ್ ಇನ್"
+
+#: ytx/signin.py:254
+msgid "&What to do"
+msgstr "ಏನು ಮಾಡಬೇಕು (&W)"
+
+#: ytx/signin.py:255
+msgid ""
+"Your browser shows Google's sign-in page now. Choose the account of your channel, then the channel, and allow access. Then come back here: this window closes by itself.\n"
+"If the browser did not open, copy this address (Ctrl+Shift+C here) into the browser:\n"
+"{url}"
+msgstr ""
+"ನಿಮ್ಮ ಬ್ರೌಸರ್ ಈಗ Google ನ ಸೈನ್ ಇನ್ ಪುಟವನ್ನು ತೋರಿಸುತ್ತಿದೆ. ನಿಮ್ಮ ಚಾನೆಲ್‌ನ ಖಾತೆಯನ್ನು, ನಂತರ ಚಾನೆಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಪ್ರವೇಶಕ್ಕೆ ಅನುಮತಿ ನೀಡಿ. ನಂತರ ಇಲ್ಲಿಗೆ ಬನ್ನಿ: ಈ ಕಿಟಕಿ ತಾನಾಗಿ ಮುಚ್ಚುತ್ತದೆ.\n"
+"ಬ್ರೌಸರ್ ತೆರೆಯದಿದ್ದರೆ, ಈ ವಿಳಾಸವನ್ನು (ಇಲ್ಲಿ Ctrl+Shift+C) ಬ್ರೌಸರ್‌ಗೆ ನಕಲಿಸಿ:\n"
+"{url}"
+
+#: ytx/signin.py:311
+msgid "Could not wait for Google's answer: {err}"
+msgstr "Google ನ ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯಲಾಗಲಿಲ್ಲ: {err}"
+
+#: ytx/signin.py:325
+msgid "Signed in as {name}."
+msgstr "{name} ಆಗಿ ಸೈನ್ ಇನ್ ಆಗಿದೆ."
+
+#: ytx/textwin.py:24
+msgid "Save as text file...\tCtrl+S"
+msgstr "ಪಠ್ಯ ಫೈಲ್ ಆಗಿ ಉಳಿಸು...\tCtrl+S"
+
+#: ytx/textwin.py:26
+msgid "Copy all\tCtrl+Shift+C"
+msgstr "ಎಲ್ಲವನ್ನೂ ನಕಲಿಸು\tCtrl+Shift+C"
+
+#: ytx/textwin.py:27
+msgid "Find...\tCtrl+F"
+msgstr "ಹುಡುಕು...\tCtrl+F"
+
+#: ytx/textwin.py:27
+msgid "Find next\tF3"
+msgstr "ಮುಂದಿನದನ್ನು ಹುಡುಕು\tF3"
+
+#: ytx/textwin.py:28
+msgid "Go to line...\tCtrl+G"
+msgstr "ಸಾಲಿಗೆ ಹೋಗು...\tCtrl+G"
+
+#: ytx/textwin.py:46
+msgid "Text to find"
+msgstr "ಹುಡುಕಬೇಕಾದ ಪಠ್ಯ"
+
+#: ytx/textwin.py:46
+msgid "Find"
+msgstr "ಹುಡುಕು"
+
+#: ytx/textwin.py:60
+msgid "{text} not found."
+msgstr "{text} ಸಿಗಲಿಲ್ಲ."
+
+#: ytx/textwin.py:70
+msgid "Line number (1 to {n})"
+msgstr "ಸಾಲಿನ ಸಂಖ್ಯೆ (1 ರಿಂದ {n})"
+
+#: ytx/textwin.py:70
+msgid "Go to line"
+msgstr "ಸಾಲಿಗೆ ಹೋಗು"
+
+#: ytx/textwin.py:74
+msgid "blank"
+msgstr "ಖಾಲಿ"
+
+#: ytx/textwin.py:77
+msgid "Save as"
+msgstr "ಹೀಗೆ ಉಳಿಸು"
+
+#: ytx/textwin.py:77
+msgid "Text files (*.txt)|*.txt|All files|*.*"
+msgstr "ಪಠ್ಯ ಫೈಲ್‌ಗಳು (*.txt)|*.txt|ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು|*.*"
+
+#: ytx/textwin.py:84
+msgid "Saved."
+msgstr "ಉಳಿಸಲಾಗಿದೆ."
+
+#: ytx/youtubeApi.py:54
+msgid "The daily YouTube quota of your Google project is used up. It starts again at midnight Pacific time."
+msgstr "ನಿಮ್ಮ Google ಪ್ರಾಜೆಕ್ಟ್‌ನ ದಿನದ YouTube ಕೋಟಾ ಮುಗಿದಿದೆ. ಪೆಸಿಫಿಕ್ ಸಮಯದ ಮಧ್ಯರಾತ್ರಿ ಮತ್ತೆ ಆರಂಭವಾಗುತ್ತದೆ."
+
+#: ytx/youtubeApi.py:57
+msgid "YouTube does not accept more uploads from this channel today."
+msgstr "ಇಂದು ಈ ಚಾನೆಲ್‌ನಿಂದ YouTube ಇನ್ನು ಅಪ್‌ಲೋಡ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ."
+
+#: ytx/youtubeApi.py:59 ytx/youtubeApi.py:138
+msgid "This Google account has no YouTube channel yet. Make one on youtube.com first."
+msgstr "ಈ Google ಖಾತೆಗೆ ಇನ್ನೂ YouTube ಚಾನೆಲ್ ಇಲ್ಲ. ಮೊದಲು youtube.com ನಲ್ಲಿ ಒಂದನ್ನು ರಚಿಸಿ."
+
+#: ytx/youtubeApi.py:61
+msgid "Google no longer accepts your sign-in. Sign in again (Account menu)."
+msgstr "Google ಇನ್ನು ನಿಮ್ಮ ಸೈನ್ ಇನ್ ಅನ್ನು ಒಪ್ಪುವುದಿಲ್ಲ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ (ಖಾತೆ ಮೆನು)."
+
+#: ytx/youtubeApi.py:63
+msgid "This is not allowed for your account."
+msgstr "ನಿಮ್ಮ ಖಾತೆಗೆ ಇದಕ್ಕೆ ಅನುಮತಿ ಇಲ್ಲ."
+
+#: ytx/youtubeApi.py:65
+msgid "Not found. It may have been deleted."
+msgstr "ಸಿಗಲಿಲ್ಲ. ಅಳಿಸಿರಬಹುದು."
+
+#: ytx/youtubeApi.py:66
+msgid "YouTube answered with error {status}."
+msgstr "YouTube ದೋಷ {status} ನೊಂದಿಗೆ ಉತ್ತರಿಸಿತು."
+
+#: ytx/youtubeApi.py:109
+msgid "YouTube could not be reached: {reason}"
+msgstr "YouTube ತಲುಪಲಾಗಲಿಲ್ಲ: {reason}"
+
+#: ytx/youtubeApi.py:147
+msgid "Channel not found."
+msgstr "ಚಾನೆಲ್ ಸಿಗಲಿಲ್ಲ."
+
+#: ytx/youtubeApi.py:206
+msgid "Video not found. It may be private or deleted."
+msgstr "ವೀಡಿಯೊ ಸಿಗಲಿಲ್ಲ. ಅದು ಖಾಸಗಿ ಅಥವಾ ಅಳಿಸಿದ್ದಾಗಿರಬಹುದು."
+
+#: ytx/youtubeApi.py:269
+msgid "A thumbnail may be at most 2 MB."
+msgstr "ಥಂಬ್‌ನೇಲ್ ಗರಿಷ್ಠ 2 MB ಇರಬಹುದು."
+
+#: ytx/youtubeApi.py:292
+msgid "YouTube gave no upload address."
+msgstr "YouTube ಅಪ್‌ಲೋಡ್ ವಿಳಾಸ ನೀಡಲಿಲ್ಲ."
+
+#: ytx/youtubeApi.py:315
+msgid "Upload stopped. It can be continued later (Upload queue)."
+msgstr "ಅಪ್‌ಲೋಡ್ ನಿಂತಿದೆ. ನಂತರ ಮುಂದುವರಿಸಬಹುದು (ಅಪ್‌ಲೋಡ್ ಸರದಿ)."
+
+#: ytx/youtubeApi.py:340
+msgid "The upload broke off. It can be continued later (Upload queue)."
+msgstr "ಅಪ್‌ಲೋಡ್ ಮಧ್ಯದಲ್ಲಿ ತುಂಡಾಯಿತು. ನಂತರ ಮುಂದುವರಿಸಬಹುದು (ಅಪ್‌ಲೋಡ್ ಸರದಿ)."
+
+#: ytx/youtubeApi.py:404
+msgid "Playlist not found."
+msgstr "ಪ್ಲೇಲಿಸ್ಟ್ ಸಿಗಲಿಲ್ಲ."

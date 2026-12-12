@@ -1,0 +1,2461 @@
+# YouTube Explorer translation template
+msgid ""
+msgstr ""
+"Project-Id-Version: YouTube Explorer\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ytx/appstate.py:151
+msgid "Google sent no refresh key. Remove YouTube Explorer from your Google account's third-party access and sign in again."
+msgstr ""
+
+#: ytx/browser.py:166 ytx/textwin.py:25
+msgid "&Close\tCtrl+W"
+msgstr ""
+
+#: ytx/browser.py:181 ytx/itemframes.py:365
+msgid "Details"
+msgstr ""
+
+#: ytx/browser.py:249
+msgid "Only this window is open."
+msgstr ""
+
+#: ytx/browser.py:255
+msgid "Next window (Ctrl+Tab)"
+msgstr ""
+
+#: ytx/browser.py:256
+msgid "Previous window (Ctrl+Shift+Tab)"
+msgstr ""
+
+#: ytx/browser.py:257
+msgid "The main window"
+msgstr ""
+
+#: ytx/browser.py:312 ytx/textwin.py:24
+msgid "&File"
+msgstr ""
+
+#: ytx/browser.py:314
+msgid "Filter the list..."
+msgstr ""
+
+#: ytx/browser.py:315
+msgid "Clear the filter"
+msgstr ""
+
+#: ytx/browser.py:317 ytx/browser.py:411
+msgid "Copy the selected line"
+msgstr ""
+
+#: ytx/browser.py:318 ytx/browser.py:412
+msgid "Copy the details"
+msgstr ""
+
+#: ytx/browser.py:320 ytx/browser.py:413
+msgid "Read the details in a window"
+msgstr ""
+
+#: ytx/browser.py:321 ytx/textwin.py:26
+msgid "&Edit"
+msgstr ""
+
+#: ytx/browser.py:334
+msgid "Next part (Ctrl+Page Down)"
+msgstr ""
+
+#: ytx/browser.py:336
+msgid "Previous part (Ctrl+Page Up)"
+msgstr ""
+
+#: ytx/browser.py:338 ytx/browser.py:414
+msgid "Refresh"
+msgstr ""
+
+#: ytx/browser.py:339
+msgid "Load more"
+msgstr ""
+
+#: ytx/browser.py:342
+msgid "&View"
+msgstr ""
+
+#: ytx/browser.py:344
+msgid "&Item"
+msgstr ""
+
+#: ytx/browser.py:348
+msgid "&Window"
+msgstr ""
+
+#: ytx/browser.py:350
+msgid "&Help"
+msgstr ""
+
+#: ytx/browser.py:382 ytx/browser.py:462
+msgid "Select an item first."
+msgstr ""
+
+#: ytx/browser.py:385 ytx/browser.py:552
+msgid "Not available here."
+msgstr ""
+
+#: ytx/browser.py:395 ytx/common.py:47
+msgid "Unexpected error: {err}"
+msgstr ""
+
+#: ytx/browser.py:401
+msgid "Open (Enter)"
+msgstr ""
+
+#: ytx/browser.py:517
+msgid "loading..."
+msgstr ""
+
+#: ytx/browser.py:518 ytx/browser.py:555 ytx/browser.py:633
+msgid "Loading..."
+msgstr ""
+
+#: ytx/browser.py:563
+msgid "No more items."
+msgstr ""
+
+#: ytx/browser.py:574
+msgid "{count} more loaded."
+msgstr ""
+
+#: ytx/browser.py:612
+msgid "{count} item(s)"
+msgstr ""
+
+#: ytx/browser.py:614
+msgid "Nothing to show."
+msgstr ""
+
+#: ytx/browser.py:616
+msgid "(filter {words}: {count} shown)"
+msgstr ""
+
+#: ytx/browser.py:644
+msgid "Show only lines that contain all these words"
+msgstr ""
+
+#: ytx/browser.py:644
+msgid "Filter the list"
+msgstr ""
+
+#: ytx/browser.py:654
+msgid "{count} shown."
+msgstr ""
+
+#: ytx/browser.py:654
+msgid "Filter cleared."
+msgstr ""
+
+#: ytx/common.py:77
+msgid "No web address is known for this item."
+msgstr ""
+
+#: ytx/common.py:92
+msgid "Copied."
+msgstr ""
+
+#: ytx/common.py:112
+msgid "Sign in to YouTube first: Account menu, Sign in."
+msgstr ""
+
+#: ytx/describe.py:21
+msgid "until {time}"
+msgstr ""
+
+#: ytx/describe.py:24
+msgid "upload {state}"
+msgstr ""
+
+#: ytx/describe.py:26
+msgid "{n} views"
+msgstr ""
+
+#: ytx/describe.py:38 ytx/describe.py:80 ytx/describe.py:170 ytx/mainframe.py:315
+msgid "Title: {v}"
+msgstr ""
+
+#: ytx/describe.py:39 ytx/describe.py:81
+msgid "Channel: {v}"
+msgstr ""
+
+#: ytx/describe.py:40 ytx/describe.py:82 ytx/describe.py:172 ytx/mainframe.py:316
+msgid "Visibility: {v}"
+msgstr ""
+
+#: ytx/describe.py:43
+msgid "Publishes at: {v}"
+msgstr ""
+
+#: ytx/describe.py:45
+msgid "Published: {v}"
+msgstr ""
+
+#: ytx/describe.py:46
+msgid "Length: {v}"
+msgstr ""
+
+#: ytx/describe.py:47
+msgid "Views: {v}, likes: {l}, comments: {c}"
+msgstr ""
+
+#: ytx/describe.py:50
+msgid "Category: {v}"
+msgstr ""
+
+#: ytx/describe.py:51
+msgid "Tags: {v}"
+msgstr ""
+
+#: ytx/describe.py:51 ytx/describe.py:58 ytx/describe.py:86 ytx/itemframes.py:414 ytx/itemframes.py:421
+msgid "none"
+msgstr ""
+
+#: ytx/describe.py:52
+msgid "Made for kids: {v}"
+msgstr ""
+
+#: ytx/describe.py:52 ytx/describe.py:53 ytx/describe.py:176 ytx/itemframes.py:415 ytx/itemframes.py:417
+msgid "yes"
+msgstr ""
+
+#: ytx/describe.py:52 ytx/describe.py:53 ytx/describe.py:176 ytx/itemframes.py:415 ytx/itemframes.py:417
+msgid "no"
+msgstr ""
+
+#: ytx/describe.py:53
+msgid "Captions: {v}"
+msgstr ""
+
+#: ytx/describe.py:54
+msgid "Quality: {v}"
+msgstr ""
+
+#: ytx/describe.py:55 ytx/describe.py:85 ytx/describe.py:177 ytx/mainframe.py:318
+msgid "Link: {v}"
+msgstr ""
+
+#: ytx/describe.py:57 ytx/describe.py:86
+msgid "Description:"
+msgstr ""
+
+#: ytx/describe.py:62
+msgid "Processing: {v}"
+msgstr ""
+
+#: ytx/describe.py:73
+msgid "{n} videos"
+msgstr ""
+
+#: ytx/describe.py:83
+msgid "Videos: {v}"
+msgstr ""
+
+#: ytx/describe.py:84
+msgid "Made: {v}"
+msgstr ""
+
+#: ytx/describe.py:97
+msgid "{n} replies"
+msgstr ""
+
+#: ytx/describe.py:99
+msgid "{n} likes"
+msgstr ""
+
+#: ytx/describe.py:109
+msgid "From: {v}"
+msgstr ""
+
+#: ytx/describe.py:110
+msgid "Written: {v}"
+msgstr ""
+
+#: ytx/describe.py:112
+msgid "Edited: {v}"
+msgstr ""
+
+#: ytx/describe.py:115
+msgid "Video: {v}"
+msgstr ""
+
+#: ytx/describe.py:116
+msgid "Likes: {v}"
+msgstr ""
+
+#: ytx/describe.py:119
+msgid "Reply from {who}:"
+msgstr ""
+
+#: ytx/describe.py:130
+msgid "{n} subscribers"
+msgstr ""
+
+#: ytx/describe.py:132
+msgid "{n} new"
+msgstr ""
+
+#: ytx/describe.py:139
+msgid "Name: {v}"
+msgstr ""
+
+#: ytx/describe.py:141
+msgid "Handle: {v}"
+msgstr ""
+
+#: ytx/describe.py:143
+msgid "Subscribers: {s}, videos: {v}, views: {w}"
+msgstr ""
+
+#: ytx/describe.py:144
+msgid "hidden"
+msgstr ""
+
+#: ytx/describe.py:147
+msgid "Country: {v}"
+msgstr ""
+
+#: ytx/describe.py:149
+msgid "Since: {v}"
+msgstr ""
+
+#: ytx/describe.py:152
+msgid "Keywords: {v}"
+msgstr ""
+
+#: ytx/describe.py:153
+msgid "No description."
+msgstr ""
+
+#: ytx/describe.py:159
+msgid "scheduled"
+msgstr ""
+
+#: ytx/describe.py:159
+msgid "ready"
+msgstr ""
+
+#: ytx/describe.py:159
+msgid "testing"
+msgstr ""
+
+#: ytx/describe.py:159
+msgid "LIVE"
+msgstr ""
+
+#: ytx/describe.py:160
+msgid "finished"
+msgstr ""
+
+#: ytx/describe.py:160
+msgid "removed"
+msgstr ""
+
+#: ytx/describe.py:160
+msgid "test starting"
+msgstr ""
+
+#: ytx/describe.py:161
+msgid "starting"
+msgstr ""
+
+#: ytx/describe.py:171 ytx/mainframe.py:314
+msgid "State: {v}"
+msgstr ""
+
+#: ytx/describe.py:173
+msgid "Scheduled start: {v}"
+msgstr ""
+
+#: ytx/describe.py:174
+msgid "Started: {v}"
+msgstr ""
+
+#: ytx/describe.py:174 ytx/describe.py:175
+msgid "not yet"
+msgstr ""
+
+#: ytx/describe.py:175
+msgid "Ended: {v}"
+msgstr ""
+
+#: ytx/describe.py:176
+msgid "Stream connected: {v}"
+msgstr ""
+
+#: ytx/describe.py:184
+msgid "(no name)"
+msgstr ""
+
+#: ytx/describe.py:186
+msgid "automatic"
+msgstr ""
+
+#: ytx/describe.py:188
+msgid "draft"
+msgstr ""
+
+#: ytx/flows.py:24
+msgid "Video files|*.mp4;*.mov;*.mkv;*.avi;*.wmv;*.flv;*.webm;*.mpg;*.mpeg;*.m4v;*.3gp;*.ts|All files|*.*"
+msgstr ""
+
+#: ytx/flows.py:25
+msgid "Caption files|*.srt;*.vtt;*.sbv;*.sub;*.ttml;*.scc;*.txt|All files|*.*"
+msgstr ""
+
+#: ytx/flows.py:26
+msgid "Images (JPEG, PNG)|*.jpg;*.jpeg;*.png|All files|*.*"
+msgstr ""
+
+#: ytx/flows.py:30
+msgid "Public"
+msgstr ""
+
+#: ytx/flows.py:30
+msgid "Unlisted"
+msgstr ""
+
+#: ytx/flows.py:30
+msgid "Private"
+msgstr ""
+
+#: ytx/flows.py:38
+msgid "Standard YouTube licence"
+msgstr ""
+
+#: ytx/flows.py:38
+msgid "Creative Commons (Attribution)"
+msgstr ""
+
+#: ytx/flows.py:88
+msgid "Write the time as year-month-day hours:minutes, for example 2026-12-31 18:30."
+msgstr ""
+
+#: ytx/flows.py:114
+msgid "&Title (up to 100 characters)"
+msgstr ""
+
+#: ytx/flows.py:115
+msgid "&Description (up to 5000 characters)"
+msgstr ""
+
+#: ytx/flows.py:116
+msgid "Ta&gs, separated by commas"
+msgstr ""
+
+#: ytx/flows.py:117
+msgid "&Category"
+msgstr ""
+
+#: ytx/flows.py:119 ytx/flows.py:265 ytx/flows.py:298
+msgid "&Visibility"
+msgstr ""
+
+#: ytx/flows.py:121
+msgid "&Publish at (local time, for example 2026-12-31 18:30; needs Private; empty: no schedule)"
+msgstr ""
+
+#: ytx/flows.py:123 ytx/flows.py:299
+msgid "Made for &kids"
+msgstr ""
+
+#: ytx/flows.py:124
+msgid "Contains realistic altered or s&ynthetic content"
+msgstr ""
+
+#: ytx/flows.py:126
+msgid "Allow &embedding on other sites"
+msgstr ""
+
+#: ytx/flows.py:127
+msgid "Show the number of &likes publicly"
+msgstr ""
+
+#: ytx/flows.py:128
+msgid "&Licence"
+msgstr ""
+
+#: ytx/flows.py:130
+msgid "Video lan&guage (code, for example kn or en)"
+msgstr ""
+
+#: ytx/flows.py:132
+msgid "&Audio language (code)"
+msgstr ""
+
+#: ytx/flows.py:136
+msgid "&Notify subscribers"
+msgstr ""
+
+#: ytx/flows.py:142 ytx/flows.py:268 ytx/flows.py:305
+msgid "The title cannot be empty."
+msgstr ""
+
+#: ytx/flows.py:144
+msgid "The title is {n} characters long; YouTube allows 100."
+msgstr ""
+
+#: ytx/flows.py:146
+msgid "YouTube does not allow < or > in the title."
+msgstr ""
+
+#: ytx/flows.py:148
+msgid "The description is {n} characters long; YouTube allows 5000."
+msgstr ""
+
+#: ytx/flows.py:154
+msgid "A publish time works only with Private visibility: YouTube makes the video public at that time."
+msgstr ""
+
+#: ytx/flows.py:157
+msgid "The tags are longer than YouTube's 500 characters."
+msgstr ""
+
+#: ytx/flows.py:190
+msgid "Edit video: {title}"
+msgstr ""
+
+#: ytx/flows.py:191 ytx/mainframe.py:672
+msgid "&Save"
+msgstr ""
+
+#: ytx/flows.py:203
+msgid "&Title ({name} is replaced by each file's name)"
+msgstr ""
+
+#: ytx/flows.py:205
+msgid "T&humbnail image (optional, JPEG or PNG up to 2 MB; Ctrl+O in this field to choose)"
+msgstr ""
+
+#: ytx/flows.py:207
+msgid "Caption fi&le (optional, .srt or .vtt; Ctrl+O to choose)"
+msgstr ""
+
+#: ytx/flows.py:208
+msgid "Add to playlist (optional; its link or ID)"
+msgstr ""
+
+#: ytx/flows.py:210
+msgid "Upload {name}"
+msgstr ""
+
+#: ytx/flows.py:211
+msgid "Upload {count} videos"
+msgstr ""
+
+#: ytx/flows.py:221
+msgid "File not found: {path}"
+msgstr ""
+
+#: ytx/flows.py:224 ytx/mainframe.py:62
+msgid "&Upload"
+msgstr ""
+
+#: ytx/flows.py:250
+msgid "Choose a file"
+msgstr ""
+
+#: ytx/flows.py:263 ytx/flows.py:295
+msgid "&Title"
+msgstr ""
+
+#: ytx/flows.py:264 ytx/flows.py:296
+msgid "&Description"
+msgstr ""
+
+#: ytx/flows.py:267
+msgid "Edit playlist"
+msgstr ""
+
+#: ytx/flows.py:267
+msgid "New playlist"
+msgstr ""
+
+#: ytx/flows.py:276
+msgid "Choose the caption file"
+msgstr ""
+
+#: ytx/flows.py:281
+msgid "&Language (code, for example kn, en, hi)"
+msgstr ""
+
+#: ytx/flows.py:283
+msgid "&Name of the track (optional)"
+msgstr ""
+
+#: ytx/flows.py:284
+msgid "Keep as &draft (not shown to viewers)"
+msgstr ""
+
+#: ytx/flows.py:285
+msgid "Add captions"
+msgstr ""
+
+#: ytx/flows.py:286
+msgid "Give the language code."
+msgstr ""
+
+#: ytx/flows.py:297
+msgid "&Start time (local, for example 2026-12-31 18:30)"
+msgstr ""
+
+#: ytx/flows.py:300
+msgid "Start &automatically when the stream begins"
+msgstr ""
+
+#: ytx/flows.py:301
+msgid "Stop automatically when the stream &ends"
+msgstr ""
+
+#: ytx/flows.py:308
+msgid "Give the start time."
+msgstr ""
+
+#: ytx/flows.py:313
+msgid "Schedule a live stream"
+msgstr ""
+
+#: ytx/flows.py:420 ytx/mainframe.py:690
+msgid "Not signed in."
+msgstr ""
+
+#: ytx/flows.py:430
+msgid "Uploaded: {title}"
+msgstr ""
+
+#: ytx/flows.py:434 ytx/flows.py:437 ytx/flows.py:441
+msgid "Upload of {title}: {err}"
+msgstr ""
+
+#: ytx/flows.py:449
+msgid "The file is no longer there: {path}"
+msgstr ""
+
+#: ytx/flows.py:469
+msgid "Upload {percent} percent"
+msgstr ""
+
+#: ytx/flows.py:479
+msgid "thumbnail: {err}"
+msgstr ""
+
+#: ytx/flows.py:484
+msgid "captions: {err}"
+msgstr ""
+
+#: ytx/flows.py:490
+msgid "playlist: {err}"
+msgstr ""
+
+#: ytx/flows.py:496
+msgid "waiting"
+msgstr ""
+
+#: ytx/flows.py:496
+msgid "uploading"
+msgstr ""
+
+#: ytx/flows.py:496
+msgid "done"
+msgstr ""
+
+#: ytx/flows.py:496
+msgid "failed"
+msgstr ""
+
+#: ytx/flows.py:497
+msgid "stopped, can be continued"
+msgstr ""
+
+#. Translators: the words that end the messages asking to sign in again; must be the same words as there
+#: ytx/forms.py:98
+msgid "Sign in again"
+msgstr ""
+
+#: ytx/forms.py:107
+msgid "Google asks you to sign in again (this happens every 7 days while your Google app is in Testing). Sign in now? It takes a few seconds in the browser."
+msgstr ""
+
+#: ytx/forms.py:107 ytx/forms.py:125 ytx/forms.py:130 ytx/forms.py:135 ytx/forms.py:174
+msgid "YouTube Explorer"
+msgstr ""
+
+#: ytx/forms.py:197
+msgid "Choose the folder to save into"
+msgstr ""
+
+#: ytx/forms.py:215
+msgid "Ctrl+O adds files, Ctrl+Shift+O adds folders, Delete removes the selected one, Enter starts. The Applications key opens the same choices."
+msgstr ""
+
+#: ytx/forms.py:217
+msgid "Ctrl+O adds files, Delete removes the selected one, Enter starts."
+msgstr ""
+
+#: ytx/forms.py:219 ytx/forms.py:278
+msgid "&Chosen files and folders: none yet"
+msgstr ""
+
+#: ytx/forms.py:226 ytx/forms.py:408 ytx/forms.py:483 ytx/signin.py:110 ytx/signin.py:262
+msgid "Cancel"
+msgstr ""
+
+#: ytx/forms.py:255
+msgid "Add files...\tCtrl+O"
+msgstr ""
+
+#: ytx/forms.py:257
+msgid "Add folders...\tCtrl+Shift+O"
+msgstr ""
+
+#: ytx/forms.py:258
+msgid "Remove the selected entry\tDel"
+msgstr ""
+
+#: ytx/forms.py:271
+msgid "{n} added, {total} chosen."
+msgstr ""
+
+#: ytx/forms.py:275
+msgid "Folder: {path}"
+msgstr ""
+
+#: ytx/forms.py:275
+msgid "File: {path}"
+msgstr ""
+
+#: ytx/forms.py:277
+msgid "&Chosen files and folders: {n}"
+msgstr ""
+
+#: ytx/forms.py:281
+msgid "Choose files"
+msgstr ""
+
+#: ytx/forms.py:287
+msgid "Choose folders (several can be selected)"
+msgstr ""
+
+#: ytx/forms.py:300
+msgid "Removed."
+msgstr ""
+
+#: ytx/forms.py:304
+msgid "Add files or folders first."
+msgstr ""
+
+#: ytx/forms.py:339
+msgid "{what} {percent} percent"
+msgstr ""
+
+#: ytx/forms.py:405
+msgid "OK"
+msgstr ""
+
+#: ytx/forms.py:472
+msgid "Warning"
+msgstr ""
+
+#: ytx/forms.py:475
+msgid "&Type {text} to confirm"
+msgstr ""
+
+#: ytx/itemframes.py:50
+msgid "Not signed in. Account menu, Sign in."
+msgstr ""
+
+#: ytx/itemframes.py:75
+msgid "Video saved."
+msgstr ""
+
+#: ytx/itemframes.py:81
+msgid "Choose the thumbnail image (JPEG or PNG, up to 2 MB, 1280 by 720 is best)"
+msgstr ""
+
+#: ytx/itemframes.py:86
+msgid "Sending the thumbnail..."
+msgstr ""
+
+#: ytx/itemframes.py:87
+msgid "Thumbnail set."
+msgstr ""
+
+#: ytx/itemframes.py:94
+msgid "This video is scheduled. Make it public now and drop the schedule?"
+msgstr ""
+
+#: ytx/itemframes.py:101
+msgid "Visibility changed."
+msgstr ""
+
+#: ytx/itemframes.py:106
+msgid "Liked."
+msgstr ""
+
+#: ytx/itemframes.py:106
+msgid "Disliked."
+msgstr ""
+
+#: ytx/itemframes.py:106
+msgid "Rating removed."
+msgstr ""
+
+#: ytx/itemframes.py:114
+msgid "Delete the video {title} from YouTube for ever? Its views and comments are lost. This cannot be undone."
+msgstr ""
+
+#: ytx/itemframes.py:123
+msgid "Video deleted."
+msgstr ""
+
+#: ytx/itemframes.py:126
+msgid "Edit details..."
+msgstr ""
+
+#: ytx/itemframes.py:127
+msgid "Set the thumbnail..."
+msgstr ""
+
+#: ytx/itemframes.py:128 ytx/mainframe.py:229
+msgid "Add to a playlist..."
+msgstr ""
+
+#: ytx/itemframes.py:129 ytx/itemframes.py:407
+msgid "Visibility"
+msgstr ""
+
+#: ytx/itemframes.py:130
+msgid "Make public"
+msgstr ""
+
+#: ytx/itemframes.py:131
+msgid "Make unlisted"
+msgstr ""
+
+#: ytx/itemframes.py:132
+msgid "Make private"
+msgstr ""
+
+#: ytx/itemframes.py:134
+msgid "Rating"
+msgstr ""
+
+#: ytx/itemframes.py:135
+msgid "Like"
+msgstr ""
+
+#: ytx/itemframes.py:136
+msgid "Dislike"
+msgstr ""
+
+#: ytx/itemframes.py:137
+msgid "Remove my rating"
+msgstr ""
+
+#: ytx/itemframes.py:142 ytx/itemframes.py:370
+msgid "Captions"
+msgstr ""
+
+#: ytx/itemframes.py:143 ytx/itemframes.py:375 ytx/itemframes.py:411 ytx/mainframe.py:68 ytx/mainframe.py:616
+msgid "Comments"
+msgstr ""
+
+#: ytx/itemframes.py:147 ytx/itemframes.py:706 ytx/mainframe.py:196 ytx/mainframe.py:233
+msgid "Open in the browser"
+msgstr ""
+
+#: ytx/itemframes.py:148
+msgid "Open in YouTube Studio"
+msgstr ""
+
+#: ytx/itemframes.py:149 ytx/itemframes.py:708 ytx/mainframe.py:198 ytx/mainframe.py:234
+msgid "Copy the link"
+msgstr ""
+
+#: ytx/itemframes.py:150
+msgid "Copy the short link"
+msgstr ""
+
+#: ytx/itemframes.py:151
+msgid "Copy the embed code"
+msgstr ""
+
+#: ytx/itemframes.py:156
+msgid "Copy the video ID"
+msgstr ""
+
+#: ytx/itemframes.py:158
+msgid "Delete the video..."
+msgstr ""
+
+#: ytx/itemframes.py:173 ytx/mainframe.py:194
+msgid "New playlist..."
+msgstr ""
+
+#: ytx/itemframes.py:174
+msgid "Add to which playlist?"
+msgstr ""
+
+#: ytx/itemframes.py:194
+msgid "Added to {name}."
+msgstr ""
+
+#: ytx/itemframes.py:212
+msgid "No channel is known for this item."
+msgstr ""
+
+#: ytx/itemframes.py:228
+msgid "Link or ID of the video"
+msgstr ""
+
+#: ytx/itemframes.py:228
+msgid "Open a video"
+msgstr ""
+
+#: ytx/itemframes.py:233
+msgid "No video was found in this text."
+msgstr ""
+
+#: ytx/itemframes.py:239
+msgid "Link or ID of the playlist"
+msgstr ""
+
+#: ytx/itemframes.py:239
+msgid "Open a playlist"
+msgstr ""
+
+#: ytx/itemframes.py:248 ytx/mainframe.py:423
+msgid "Channel link, handle (@name) or channel ID"
+msgstr ""
+
+#: ytx/itemframes.py:248
+msgid "Open a channel"
+msgstr ""
+
+#: ytx/itemframes.py:272
+msgid "No channel was found for {text}."
+msgstr ""
+
+#: ytx/itemframes.py:294
+msgid "Your reply to {who}"
+msgstr ""
+
+#: ytx/itemframes.py:295
+msgid "Reply"
+msgstr ""
+
+#: ytx/itemframes.py:297
+msgid "Reply sent."
+msgstr ""
+
+#: ytx/itemframes.py:304
+msgid "Comment text"
+msgstr ""
+
+#: ytx/itemframes.py:304
+msgid "Edit comment"
+msgstr ""
+
+#: ytx/itemframes.py:308
+msgid "Comment changed."
+msgstr ""
+
+#: ytx/itemframes.py:314
+msgid "Hide this comment and ban its author from commenting on your channel?"
+msgstr ""
+
+#: ytx/itemframes.py:316
+msgid "Comment published."
+msgstr ""
+
+#: ytx/itemframes.py:316
+msgid "Comment held for review."
+msgstr ""
+
+#: ytx/itemframes.py:317
+msgid "Comment hidden."
+msgstr ""
+
+#: ytx/itemframes.py:322
+msgid "Delete this comment for ever?"
+msgstr ""
+
+#: ytx/itemframes.py:323
+msgid "Comment deleted."
+msgstr ""
+
+#: ytx/itemframes.py:334
+msgid "Reply..."
+msgstr ""
+
+#: ytx/itemframes.py:335
+msgid "Edit my comment..."
+msgstr ""
+
+#: ytx/itemframes.py:338
+msgid "Moderation"
+msgstr ""
+
+#: ytx/itemframes.py:339
+msgid "Publish (approve)"
+msgstr ""
+
+#: ytx/itemframes.py:340
+msgid "Hold for review"
+msgstr ""
+
+#: ytx/itemframes.py:341
+msgid "Hide (reject)"
+msgstr ""
+
+#: ytx/itemframes.py:342
+msgid "Hide and ban the author..."
+msgstr ""
+
+#: ytx/itemframes.py:345 ytx/mainframe.py:253
+msgid "Open the video"
+msgstr ""
+
+#: ytx/itemframes.py:346
+msgid "This comment is about the channel, not a video."
+msgstr ""
+
+#: ytx/itemframes.py:347
+msgid "Open the author's channel"
+msgstr ""
+
+#: ytx/itemframes.py:349
+msgid "Copy the comment text"
+msgstr ""
+
+#: ytx/itemframes.py:352
+msgid "Delete my comment..."
+msgstr ""
+
+#: ytx/itemframes.py:365 ytx/itemframes.py:539 ytx/itemframes.py:702 ytx/mainframe.py:59
+msgid "Vi&deo"
+msgstr ""
+
+#: ytx/itemframes.py:370
+msgid "&Captions"
+msgstr ""
+
+#: ytx/itemframes.py:371
+msgid "Last changed: {v}"
+msgstr ""
+
+#: ytx/itemframes.py:373
+msgid "No captions. Ctrl+N adds a caption file."
+msgstr ""
+
+#: ytx/itemframes.py:375
+msgid "Co&mments"
+msgstr ""
+
+#: ytx/itemframes.py:376
+msgid "Add a comment..."
+msgstr ""
+
+#: ytx/itemframes.py:379
+msgid "No comments, or comments are turned off."
+msgstr ""
+
+#: ytx/itemframes.py:382
+msgid "Video {id}"
+msgstr ""
+
+#: ytx/itemframes.py:406
+msgid "Title"
+msgstr ""
+
+#: ytx/itemframes.py:408
+msgid "Publish at"
+msgstr ""
+
+#: ytx/itemframes.py:408
+msgid "not scheduled"
+msgstr ""
+
+#: ytx/itemframes.py:409 ytx/mainframe.py:614
+msgid "Views"
+msgstr ""
+
+#: ytx/itemframes.py:410 ytx/mainframe.py:615
+msgid "Likes"
+msgstr ""
+
+#: ytx/itemframes.py:412
+msgid "Length"
+msgstr ""
+
+#: ytx/itemframes.py:413
+msgid "Category"
+msgstr ""
+
+#: ytx/itemframes.py:414
+msgid "Tags"
+msgstr ""
+
+#: ytx/itemframes.py:415
+msgid "Made for kids"
+msgstr ""
+
+#: ytx/itemframes.py:416
+msgid "Licence"
+msgstr ""
+
+#: ytx/itemframes.py:417
+msgid "Embedding allowed"
+msgstr ""
+
+#: ytx/itemframes.py:418
+msgid "Language"
+msgstr ""
+
+#: ytx/itemframes.py:418
+msgid "not set"
+msgstr ""
+
+#: ytx/itemframes.py:419
+msgid "Published"
+msgstr ""
+
+#: ytx/itemframes.py:420 ytx/mainframe.py:502
+msgid "Channel"
+msgstr ""
+
+#: ytx/itemframes.py:421
+msgid "Description"
+msgstr ""
+
+#: ytx/itemframes.py:422
+msgid "Link"
+msgstr ""
+
+#: ytx/itemframes.py:427
+msgid "Video: {title}"
+msgstr ""
+
+#: ytx/itemframes.py:449
+msgid "Add a caption file..."
+msgstr ""
+
+#: ytx/itemframes.py:451
+msgid "Download as SRT..."
+msgstr ""
+
+#: ytx/itemframes.py:452
+msgid "Download as WebVTT..."
+msgstr ""
+
+#: ytx/itemframes.py:453
+msgid "Download as plain text (SBV)..."
+msgstr ""
+
+#: ytx/itemframes.py:455
+msgid "Replace the file..."
+msgstr ""
+
+#: ytx/itemframes.py:456
+msgid "Publish (no longer a draft)"
+msgstr ""
+
+#: ytx/itemframes.py:457
+msgid "Make a draft (hide from viewers)"
+msgstr ""
+
+#: ytx/itemframes.py:459
+msgid "Delete the captions..."
+msgstr ""
+
+#: ytx/itemframes.py:470
+msgid "Sending the captions..."
+msgstr ""
+
+#: ytx/itemframes.py:472
+msgid "Captions added. YouTube may need a few minutes to process them."
+msgstr ""
+
+#: ytx/itemframes.py:481
+msgid "Save the captions as"
+msgstr ""
+
+#: ytx/itemframes.py:482
+msgid "All files"
+msgstr ""
+
+#: ytx/itemframes.py:494
+msgid "Saved {name}."
+msgstr ""
+
+#: ytx/itemframes.py:500
+msgid "Choose the new caption file"
+msgstr ""
+
+#: ytx/itemframes.py:505
+msgid "Caption file replaced."
+msgstr ""
+
+#: ytx/itemframes.py:513
+msgid "Captions are a draft now."
+msgstr ""
+
+#: ytx/itemframes.py:513
+msgid "Captions are published."
+msgstr ""
+
+#: ytx/itemframes.py:518
+msgid "Delete the captions {name}?"
+msgstr ""
+
+#: ytx/itemframes.py:520
+msgid "Captions deleted."
+msgstr ""
+
+#: ytx/itemframes.py:526
+msgid "Your comment"
+msgstr ""
+
+#: ytx/itemframes.py:526
+msgid "Add a comment"
+msgstr ""
+
+#: ytx/itemframes.py:529
+msgid "Comment sent."
+msgstr ""
+
+#: ytx/itemframes.py:539 ytx/itemframes.py:702 ytx/mainframe.py:447
+msgid "Videos"
+msgstr ""
+
+#: ytx/itemframes.py:541
+msgid "This playlist is empty. Ctrl+N adds a video."
+msgstr ""
+
+#: ytx/itemframes.py:542
+msgid "Playlist {id}"
+msgstr ""
+
+#: ytx/itemframes.py:543 ytx/itemframes.py:704 ytx/mainframe.py:65
+msgid "&Playlist"
+msgstr ""
+
+#: ytx/itemframes.py:544
+msgid "Edit the playlist..."
+msgstr ""
+
+#: ytx/itemframes.py:546
+msgid "Play all in the browser"
+msgstr ""
+
+#: ytx/itemframes.py:548
+msgid "Copy the playlist link"
+msgstr ""
+
+#: ytx/itemframes.py:550 ytx/mainframe.py:232
+msgid "Open the channel"
+msgstr ""
+
+#: ytx/itemframes.py:553 ytx/mainframe.py:201
+msgid "Delete the playlist..."
+msgstr ""
+
+#: ytx/itemframes.py:556
+msgid "Add a video by link..."
+msgstr ""
+
+#: ytx/itemframes.py:558
+msgid "Add from my videos..."
+msgstr ""
+
+#: ytx/itemframes.py:560
+msgid "Move up"
+msgstr ""
+
+#: ytx/itemframes.py:561
+msgid "Move down"
+msgstr ""
+
+#: ytx/itemframes.py:562
+msgid "Move to position..."
+msgstr ""
+
+#: ytx/itemframes.py:563
+msgid "Remove from the playlist"
+msgstr ""
+
+#: ytx/itemframes.py:578
+msgid "Playlist: {title}"
+msgstr ""
+
+#: ytx/itemframes.py:595 ytx/mainframe.py:388
+msgid "Playlist saved."
+msgstr ""
+
+#: ytx/itemframes.py:599
+msgid "Delete this playlist? The videos themselves are not deleted."
+msgstr ""
+
+#: ytx/itemframes.py:601 ytx/mainframe.py:395
+msgid "Playlist deleted."
+msgstr ""
+
+#: ytx/itemframes.py:607
+msgid "Links or IDs of the videos (one per line)"
+msgstr ""
+
+#: ytx/itemframes.py:607
+msgid "Add videos"
+msgstr ""
+
+#: ytx/itemframes.py:617 ytx/itemframes.py:641
+msgid "{n} added."
+msgstr ""
+
+#: ytx/itemframes.py:629
+msgid "Tick the videos to add (Space ticks)"
+msgstr ""
+
+#: ytx/itemframes.py:629
+msgid "Add from my videos"
+msgstr ""
+
+#: ytx/itemframes.py:656
+msgid "Already at the top."
+msgstr ""
+
+#: ytx/itemframes.py:656
+msgid "Already at the bottom."
+msgstr ""
+
+#: ytx/itemframes.py:661
+msgid "New position (1 to {n})"
+msgstr ""
+
+#: ytx/itemframes.py:661
+msgid "Move to position"
+msgstr ""
+
+#: ytx/itemframes.py:677
+msgid "Position {n}."
+msgstr ""
+
+#: ytx/itemframes.py:691
+msgid "Removed from the playlist."
+msgstr ""
+
+#: ytx/itemframes.py:704 ytx/mainframe.py:65 ytx/mainframe.py:447
+msgid "Playlists"
+msgstr ""
+
+#: ytx/itemframes.py:710 ytx/mainframe.py:451
+msgid "About"
+msgstr ""
+
+#: ytx/itemframes.py:710
+msgid "&About"
+msgstr ""
+
+#: ytx/itemframes.py:712
+msgid "Channel {id}"
+msgstr ""
+
+#: ytx/itemframes.py:713 ytx/mainframe.py:104
+msgid "&Channel"
+msgstr ""
+
+#: ytx/itemframes.py:714
+msgid "Subscribe"
+msgstr ""
+
+#: ytx/itemframes.py:715 ytx/mainframe.py:218
+msgid "Unsubscribe..."
+msgstr ""
+
+#: ytx/itemframes.py:716
+msgid "Search in this channel..."
+msgstr ""
+
+#: ytx/itemframes.py:717 ytx/mainframe.py:213 ytx/mainframe.py:221
+msgid "Open the channel in the browser"
+msgstr ""
+
+#: ytx/itemframes.py:719 ytx/mainframe.py:215
+msgid "Copy the channel link"
+msgstr ""
+
+#: ytx/itemframes.py:734
+msgid "Channel: {name}"
+msgstr ""
+
+#: ytx/itemframes.py:746 ytx/mainframe.py:429 ytx/mainframe.py:531
+msgid "Subscribed."
+msgstr ""
+
+#: ytx/itemframes.py:750
+msgid "Unsubscribe from this channel?"
+msgstr ""
+
+#: ytx/itemframes.py:759 ytx/mainframe.py:435
+msgid "Unsubscribed."
+msgstr ""
+
+#: ytx/itemframes.py:760
+msgid "You are not subscribed to this channel."
+msgstr ""
+
+#: ytx/itemframes.py:763
+msgid "Search the videos of this channel for"
+msgstr ""
+
+#: ytx/itemframes.py:763
+msgid "Search in this channel"
+msgstr ""
+
+#: ytx/itemframes.py:778
+msgid "Comment and replies"
+msgstr ""
+
+#: ytx/itemframes.py:778 ytx/mainframe.py:68
+msgid "Co&mment"
+msgstr ""
+
+#: ytx/itemframes.py:780
+msgid "Comment from {who}"
+msgstr ""
+
+#: ytx/mainframe.py:59
+msgid "My videos"
+msgstr ""
+
+#: ytx/mainframe.py:61
+msgid "No videos yet. Ctrl+U uploads one."
+msgstr ""
+
+#: ytx/mainframe.py:62
+msgid "Uploads"
+msgstr ""
+
+#: ytx/mainframe.py:64
+msgid "No uploads. Ctrl+U chooses video files to upload."
+msgstr ""
+
+#: ytx/mainframe.py:67
+msgid "No playlists. Ctrl+N makes one."
+msgstr ""
+
+#: ytx/mainframe.py:70
+msgid "No comments."
+msgstr ""
+
+#: ytx/mainframe.py:71
+msgid "Subscriptions"
+msgstr ""
+
+#: ytx/mainframe.py:71
+msgid "&Subscription"
+msgstr ""
+
+#: ytx/mainframe.py:75
+msgid "You subscribe to no channels."
+msgstr ""
+
+#: ytx/mainframe.py:76
+msgid "Subscribers"
+msgstr ""
+
+#: ytx/mainframe.py:76
+msgid "Su&bscriber"
+msgstr ""
+
+#: ytx/mainframe.py:80
+msgid "No public subscribers to show."
+msgstr ""
+
+#: ytx/mainframe.py:81
+msgid "Liked videos"
+msgstr ""
+
+#: ytx/mainframe.py:81
+msgid "&Liked video"
+msgstr ""
+
+#: ytx/mainframe.py:83
+msgid "No liked videos."
+msgstr ""
+
+#: ytx/mainframe.py:84
+msgid "Search results"
+msgstr ""
+
+#: ytx/mainframe.py:84
+msgid "&Result"
+msgstr ""
+
+#: ytx/mainframe.py:86
+msgid "Search YouTube with Ctrl+K."
+msgstr ""
+
+#: ytx/mainframe.py:87
+msgid "Live streams"
+msgstr ""
+
+#: ytx/mainframe.py:87
+msgid "&Live"
+msgstr ""
+
+#: ytx/mainframe.py:90
+msgid "No live streams. Ctrl+N schedules one."
+msgstr ""
+
+#: ytx/mainframe.py:91
+msgid "Reports"
+msgstr ""
+
+#: ytx/mainframe.py:91
+msgid "&Report"
+msgstr ""
+
+#: ytx/mainframe.py:93
+msgid "No data for this period."
+msgstr ""
+
+#: ytx/mainframe.py:97 ytx/mainframe.py:177
+msgid "Upload videos..."
+msgstr ""
+
+#: ytx/mainframe.py:98
+msgid "Search YouTube..."
+msgstr ""
+
+#: ytx/mainframe.py:100
+msgid "Open a video by link..."
+msgstr ""
+
+#: ytx/mainframe.py:101
+msgid "Open a playlist by link..."
+msgstr ""
+
+#: ytx/mainframe.py:102
+msgid "Open a channel by link or handle..."
+msgstr ""
+
+#: ytx/mainframe.py:105 ytx/mainframe.py:652
+msgid "Channel details"
+msgstr ""
+
+#: ytx/mainframe.py:106
+msgid "Edit the description and keywords..."
+msgstr ""
+
+#: ytx/mainframe.py:108
+msgid "Open my channel in the browser"
+msgstr ""
+
+#: ytx/mainframe.py:109
+msgid "Open YouTube Studio"
+msgstr ""
+
+#: ytx/mainframe.py:111
+msgid "Open Studio: customisation (banner, picture, watermark)"
+msgstr ""
+
+#: ytx/mainframe.py:113
+msgid "Open Studio: monetisation"
+msgstr ""
+
+#: ytx/mainframe.py:115
+msgid "Copy my channel link"
+msgstr ""
+
+#: ytx/mainframe.py:117
+msgid "&Account"
+msgstr ""
+
+#: ytx/mainframe.py:118
+msgid "Sign in..."
+msgstr ""
+
+#: ytx/mainframe.py:119
+msgid "Switch channel..."
+msgstr ""
+
+#: ytx/mainframe.py:120
+msgid "Sign out..."
+msgstr ""
+
+#: ytx/mainframe.py:123
+msgid "Set up the Google client..."
+msgstr ""
+
+#: ytx/mainframe.py:124 ytx/mainframe.py:135
+msgid "How to make the Google client"
+msgstr ""
+
+#: ytx/mainframe.py:127
+msgid "&Tools"
+msgstr ""
+
+#: ytx/mainframe.py:128
+msgid "Settings..."
+msgstr ""
+
+#: ytx/mainframe.py:129
+msgid "Open the data folder"
+msgstr ""
+
+#: ytx/mainframe.py:130
+msgid "Open the error log"
+msgstr ""
+
+#: ytx/mainframe.py:131 ytx/mainframe.py:781
+msgid "About the daily quota"
+msgstr ""
+
+#: ytx/mainframe.py:134 ytx/mainframe.py:785
+msgid "Keys"
+msgstr ""
+
+#: ytx/mainframe.py:136
+msgid "About YouTube Explorer"
+msgstr ""
+
+#: ytx/mainframe.py:136
+msgid ""
+"{name} {version}\n"
+"Manage your YouTube channel with menus and lists.\n"
+"Licence: GNU General Public License version 3."
+msgstr ""
+
+#: ytx/mainframe.py:140
+msgid "E&xit\tAlt+F4"
+msgstr ""
+
+#: ytx/mainframe.py:154
+msgid "Not signed in. Account menu, Sign in (Ctrl+Shift+I)."
+msgstr ""
+
+#: ytx/mainframe.py:172
+msgid "Welcome to YouTube Explorer. Sign in to your YouTube channel now?"
+msgstr ""
+
+#: ytx/mainframe.py:180
+msgid "Add videos to upload..."
+msgstr ""
+
+#: ytx/mainframe.py:181
+msgid "Continue or retry"
+msgstr ""
+
+#: ytx/mainframe.py:183
+msgid "Stop uploading (can be continued)"
+msgstr ""
+
+#: ytx/mainframe.py:185
+msgid "Edit before upload..."
+msgstr ""
+
+#: ytx/mainframe.py:187
+msgid "Copy the video link"
+msgstr ""
+
+#: ytx/mainframe.py:188
+msgid "Not uploaded yet."
+msgstr ""
+
+#: ytx/mainframe.py:190
+msgid "Remove from the list"
+msgstr ""
+
+#: ytx/mainframe.py:191
+msgid "Remove all finished"
+msgstr ""
+
+#: ytx/mainframe.py:195
+msgid "Edit..."
+msgstr ""
+
+#: ytx/mainframe.py:204
+msgid "Show"
+msgstr ""
+
+#: ytx/mainframe.py:205 ytx/mainframe.py:402
+msgid "Published comments"
+msgstr ""
+
+#: ytx/mainframe.py:206 ytx/mainframe.py:402
+msgid "Held for review"
+msgstr ""
+
+#: ytx/mainframe.py:207 ytx/mainframe.py:403
+msgid "Likely spam"
+msgstr ""
+
+#: ytx/mainframe.py:208
+msgid "Search comments..."
+msgstr ""
+
+#: ytx/mainframe.py:212
+msgid "Subscribe to a channel..."
+msgstr ""
+
+#: ytx/mainframe.py:228
+msgid "New search..."
+msgstr ""
+
+#: ytx/mainframe.py:231
+msgid "Subscribe to the channel"
+msgstr ""
+
+#: ytx/mainframe.py:237
+msgid "Schedule a live stream..."
+msgstr ""
+
+#: ytx/mainframe.py:238
+msgid "Stream key and server address..."
+msgstr ""
+
+#: ytx/mainframe.py:239
+msgid "Start the test (preview)"
+msgstr ""
+
+#: ytx/mainframe.py:240
+msgid "Go live"
+msgstr ""
+
+#: ytx/mainframe.py:241
+msgid "End the stream..."
+msgstr ""
+
+#: ytx/mainframe.py:242
+msgid "Open live control room"
+msgstr ""
+
+#: ytx/mainframe.py:244
+msgid "Copy the watch link"
+msgstr ""
+
+#: ytx/mainframe.py:246
+msgid "Delete..."
+msgstr ""
+
+#: ytx/mainframe.py:249
+msgid "Report"
+msgstr ""
+
+#: ytx/mainframe.py:251
+msgid "Period"
+msgstr ""
+
+#: ytx/mainframe.py:251
+msgid "Last {n} days"
+msgstr ""
+
+#: ytx/mainframe.py:254
+msgid "This line is not a video."
+msgstr ""
+
+#: ytx/mainframe.py:255
+msgid "Copy the whole report"
+msgstr ""
+
+#: ytx/mainframe.py:283
+msgid "Choose the videos to upload (several can be chosen)"
+msgstr ""
+
+#: ytx/mainframe.py:295
+msgid "{n} added to the uploads. Each uses 1600 of the 10,000 daily quota units."
+msgstr ""
+
+#: ytx/mainframe.py:312
+msgid "File: {v}"
+msgstr ""
+
+#: ytx/mainframe.py:313
+msgid "Size: {v} MB"
+msgstr ""
+
+#: ytx/mainframe.py:320
+msgid "Problem: {v}"
+msgstr ""
+
+#: ytx/mainframe.py:322
+msgid "Note: {v}"
+msgstr ""
+
+#: ytx/mainframe.py:334
+msgid "Upload continues."
+msgstr ""
+
+#: ytx/mainframe.py:338
+msgid "The upload stops after the current part."
+msgstr ""
+
+#: ytx/mainframe.py:355
+msgid "Stop the upload first."
+msgstr ""
+
+#: ytx/mainframe.py:359
+msgid "Removed from the list. The file itself is not touched."
+msgstr ""
+
+#: ytx/mainframe.py:364
+msgid "Finished uploads removed from the list."
+msgstr ""
+
+#: ytx/mainframe.py:368
+msgid "{n} upload(s) did not finish last time. Continue them now?"
+msgstr ""
+
+#: ytx/mainframe.py:381
+msgid "Playlist made."
+msgstr ""
+
+#: ytx/mainframe.py:392
+msgid "Delete the playlist {name}? The videos themselves are not deleted."
+msgstr ""
+
+#: ytx/mainframe.py:406
+msgid "Show comments that contain (empty: all)"
+msgstr ""
+
+#: ytx/mainframe.py:406
+msgid "Search comments"
+msgstr ""
+
+#: ytx/mainframe.py:413
+msgid "published"
+msgstr ""
+
+#: ytx/mainframe.py:413
+msgid "held for review"
+msgstr ""
+
+#: ytx/mainframe.py:414
+msgid "likely spam"
+msgstr ""
+
+#: ytx/mainframe.py:415
+msgid "{n} comments ({which})"
+msgstr ""
+
+#: ytx/mainframe.py:417
+msgid "containing {words}"
+msgstr ""
+
+#: ytx/mainframe.py:423
+msgid "Subscribe to a channel"
+msgstr ""
+
+#: ytx/mainframe.py:433
+msgid "Unsubscribe from {name}?"
+msgstr ""
+
+#: ytx/mainframe.py:445
+msgid "Search YouTube"
+msgstr ""
+
+#: ytx/mainframe.py:446
+msgid "&Search for"
+msgstr ""
+
+#: ytx/mainframe.py:447
+msgid "&Find"
+msgstr ""
+
+#: ytx/mainframe.py:447
+msgid "Channels"
+msgstr ""
+
+#: ytx/mainframe.py:448
+msgid "&Order"
+msgstr ""
+
+#: ytx/mainframe.py:449
+msgid "Relevance"
+msgstr ""
+
+#: ytx/mainframe.py:449
+msgid "Newest first"
+msgstr ""
+
+#: ytx/mainframe.py:449
+msgid "Most viewed"
+msgstr ""
+
+#: ytx/mainframe.py:449
+msgid "Highest rated"
+msgstr ""
+
+#: ytx/mainframe.py:450
+msgid "Only videos with &captions"
+msgstr ""
+
+#: ytx/mainframe.py:451
+msgid "A search uses 100 of the 10,000 daily quota units."
+msgstr ""
+
+#: ytx/mainframe.py:452
+msgid "&Search"
+msgstr ""
+
+#: ytx/mainframe.py:452
+msgid "Type what to search for."
+msgstr ""
+
+#: ytx/mainframe.py:502
+msgid "Playlist"
+msgstr ""
+
+#: ytx/mainframe.py:542 ytx/mainframe.py:558
+msgid "YouTube Explorer stream"
+msgstr ""
+
+#: ytx/mainframe.py:545
+msgid "Live stream scheduled. Use Stream key to set up your streaming program."
+msgstr ""
+
+#: ytx/mainframe.py:569
+msgid "Stream key"
+msgstr ""
+
+#: ytx/mainframe.py:570
+msgid "&Server address (RTMP)"
+msgstr ""
+
+#: ytx/mainframe.py:571
+msgid "&Backup server"
+msgstr ""
+
+#: ytx/mainframe.py:572
+msgid "Stream &key (secret: whoever has it can stream to your channel)"
+msgstr ""
+
+#: ytx/mainframe.py:574
+msgid "Stream state"
+msgstr ""
+
+#: ytx/mainframe.py:575
+msgid "Close"
+msgstr ""
+
+#: ytx/mainframe.py:583
+msgid "End the live stream {name} now?"
+msgstr ""
+
+#: ytx/mainframe.py:586
+msgid "Test started. Check it in the live control room."
+msgstr ""
+
+#: ytx/mainframe.py:586
+msgid "You are live."
+msgstr ""
+
+#: ytx/mainframe.py:587
+msgid "Stream ended."
+msgstr ""
+
+#: ytx/mainframe.py:593
+msgid "Delete the live stream {name}?"
+msgstr ""
+
+#: ytx/mainframe.py:595
+msgid "Deleted."
+msgstr ""
+
+#: ytx/mainframe.py:606
+msgid "{report}, last {n} days: {count} lines"
+msgstr ""
+
+#: ytx/mainframe.py:614
+msgid "Minutes watched"
+msgstr ""
+
+#: ytx/mainframe.py:615
+msgid "Average view length (seconds)"
+msgstr ""
+
+#: ytx/mainframe.py:616
+msgid "Dislikes"
+msgstr ""
+
+#: ytx/mainframe.py:616
+msgid "Shares"
+msgstr ""
+
+#: ytx/mainframe.py:617
+msgid "Subscribers gained"
+msgstr ""
+
+#: ytx/mainframe.py:617
+msgid "Subscribers lost"
+msgstr ""
+
+#: ytx/mainframe.py:618
+msgid "Percent of viewers"
+msgstr ""
+
+#: ytx/mainframe.py:626
+msgid "From {s} to {e}"
+msgstr ""
+
+#: ytx/mainframe.py:631
+msgid "{title}: {views} views, {minutes} minutes, {likes} likes, {comments} comments"
+msgstr ""
+
+#: ytx/mainframe.py:636
+msgid "{day}: {views} views, {minutes} minutes, {subs} new subscribers"
+msgstr ""
+
+#: ytx/mainframe.py:664
+msgid "Edit the channel"
+msgstr ""
+
+#: ytx/mainframe.py:665
+msgid "&Description (up to 1000 characters)"
+msgstr ""
+
+#: ytx/mainframe.py:666
+msgid "&Keywords (separated by spaces; put several words in quotes)"
+msgstr ""
+
+#: ytx/mainframe.py:668
+msgid "&Country code (for example IN)"
+msgstr ""
+
+#: ytx/mainframe.py:669
+msgid "Channel &language code (for example kn)"
+msgstr ""
+
+#: ytx/mainframe.py:670
+msgid "&Trailer for visitors who are not subscribed (video link or ID)"
+msgstr ""
+
+#: ytx/mainframe.py:672
+msgid "The description is too long."
+msgstr ""
+
+#: ytx/mainframe.py:682
+msgid "Channel saved."
+msgstr ""
+
+#: ytx/mainframe.py:708
+msgid "Sign in to another channel..."
+msgstr ""
+
+#: ytx/mainframe.py:711
+msgid "Which channel?"
+msgstr ""
+
+#: ytx/mainframe.py:719
+msgid "Now working with {name}."
+msgstr ""
+
+#: ytx/mainframe.py:723
+msgid "Sign out of {name}? The sign-in is also removed at Google."
+msgstr ""
+
+#: ytx/mainframe.py:727
+msgid "Signed out."
+msgstr ""
+
+#: ytx/mainframe.py:744
+msgid "Settings"
+msgstr ""
+
+#: ytx/mainframe.py:745
+msgid "Program &language (after a restart)"
+msgstr ""
+
+#: ytx/mainframe.py:747
+msgid "Default &visibility of uploads"
+msgstr ""
+
+#: ytx/mainframe.py:750
+msgid "Default video l&anguage code"
+msgstr ""
+
+#: ytx/mainframe.py:751
+msgid "&Region code for categories (for example IN)"
+msgstr ""
+
+#: ytx/mainframe.py:752
+msgid "&Notify subscribers about new uploads"
+msgstr ""
+
+#: ytx/mainframe.py:753
+msgid "My videos are made for &kids"
+msgstr ""
+
+#: ytx/mainframe.py:754
+msgid "Speak upload &progress every 10 percent"
+msgstr ""
+
+#: ytx/mainframe.py:755
+msgid "Text added to the &description of each upload (links, credits)"
+msgstr ""
+
+#: ytx/mainframe.py:757
+msgid "&Folder for downloaded captions (empty: ask)"
+msgstr ""
+
+#: ytx/mainframe.py:767
+msgid "Settings saved."
+msgstr ""
+
+#: ytx/mainframe.py:774
+msgid "The error log is empty."
+msgstr ""
+
+#: ytx/mainframe.py:777
+msgid ""
+"Your Google project may use 10,000 units a day (it starts again at midnight Pacific time).\n"
+"Reading a list: 1 unit. A change (edit, comment, playlist): 50. Captions: 400.\n"
+"A search: 100. A video upload: 1600 (so about 6 uploads a day).\n"
+"More quota can be asked for in Google Cloud Console, YouTube Data API, Quotas."
+msgstr ""
+
+#: ytx/mainframe.py:785
+msgid ""
+"Main window parts: Ctrl+1 My videos, Ctrl+2 Uploads, Ctrl+3 Playlists, Ctrl+4 Comments, Ctrl+5 Subscriptions, Ctrl+6 Subscribers, Ctrl+7 Liked videos, Ctrl+8 Search results, Ctrl+9 Live streams, Ctrl+0 Reports. Ctrl+Page Down / Page Up: next or previous part.\n"
+"Enter: open. Applications key: everything for the selected item.\n"
+"Ctrl+U upload, Ctrl+K search, Ctrl+L open a video link, F5 refresh, Ctrl+Shift+M load more.\n"
+"Ctrl+E edit, Ctrl+T thumbnail, Ctrl+P add to a playlist, Del delete, Ctrl+R reply.\n"
+"Ctrl+Shift+B open in the browser, Ctrl+Shift+L copy the link.\n"
+"Ctrl+F filter the list, Escape clear the filter, F4 read the details in a window.\n"
+"Ctrl+Tab next window, Ctrl+W close a window, Alt+F4 exit."
+msgstr ""
+
+#: ytx/mainframe.py:797
+msgid "An upload is running. Stop it and exit? It can be continued at the next start."
+msgstr ""
+
+#: ytx/oauth.py:46
+msgid "This is not a Google client file (it is not JSON)."
+msgstr ""
+
+#: ytx/oauth.py:50
+msgid "No Google OAuth client ID was found in this file. Download the JSON of a \"Desktop app\" client from Google Cloud Console, Credentials."
+msgstr ""
+
+#: ytx/oauth.py:146
+msgid "Sign-in was cancelled."
+msgstr ""
+
+#: ytx/oauth.py:148
+msgid "Google did not answer in time. Try signing in again."
+msgstr ""
+
+#: ytx/oauth.py:150
+msgid "Google refused the sign-in: {err}"
+msgstr ""
+
+#: ytx/oauth.py:152
+msgid "The answer from the browser did not belong to this sign-in. Try again."
+msgstr ""
+
+#: ytx/oauth.py:169
+msgid "Google no longer accepts this sign-in ({reason}). Sign in again."
+msgstr ""
+
+#: ytx/oauth.py:171
+msgid "Google sign-in failed: {reason}"
+msgstr ""
+
+#: ytx/oauth.py:173
+msgid "Google could not be reached: {reason}"
+msgstr ""
+
+#: ytx/oauth.py:182
+msgid "Google sent no access key."
+msgstr ""
+
+#: ytx/signin.py:57
+msgid "Sign in to Google Cloud"
+msgstr ""
+
+#: ytx/signin.py:58
+msgid "Open the page and sign in with the Google account of your YouTube channel. If Google asks you to accept its terms, accept them. Then come back here and choose Next."
+msgstr ""
+
+#: ytx/signin.py:60
+msgid "Make a project"
+msgstr ""
+
+#: ytx/signin.py:61
+msgid "Open the page. In Project name type YouTube Explorer, then press Create. Wait a few seconds until the project is made. Then choose Next here."
+msgstr ""
+
+#: ytx/signin.py:63
+msgid "Turn on the YouTube Data API"
+msgstr ""
+
+#: ytx/signin.py:64
+msgid "Open the page. Check that your new project is the selected one at the top, then press Enable. Then choose Next here."
+msgstr ""
+
+#: ytx/signin.py:66
+msgid "Turn on the YouTube Analytics API"
+msgstr ""
+
+#: ytx/signin.py:68
+msgid "Open the page and press Enable (needed only for Reports). Then choose Next here."
+msgstr ""
+
+#: ytx/signin.py:69
+msgid "Describe the app"
+msgstr ""
+
+#: ytx/signin.py:70
+msgid "Open the page and press Get started if it is there. App name: YouTube Explorer. User support e-mail: your address. Next. Audience: External. Next. Contact e-mail: your address. Next. Tick the agreement, Continue, Create. Leave logo, home page and domains empty: they are not needed. Then choose Next here."
+msgstr ""
+
+#: ytx/signin.py:74
+msgid "Add yourself as a test user"
+msgstr ""
+
+#: ytx/signin.py:75
+msgid "Open the page. The app stays in Testing; do NOT press Publish app (that needs a logo, a domain and Google's checks). Under Test users press Add users, type the Gmail address of your channel, Save. In Testing, Google asks you to sign in again every 7 days; YouTube Explorer then offers it with one Yes. Then choose Next here."
+msgstr ""
+
+#: ytx/signin.py:79
+msgid "Make the client and download it"
+msgstr ""
+
+#: ytx/signin.py:80
+msgid "Open the page. Application type: Desktop app. Name: YouTube Explorer. Press Create. In the window that opens press Download JSON. YouTube Explorer finds the downloaded file by itself in your Downloads folder and takes it; this window then closes. You can also copy the file's text, or choose Pick the file."
+msgstr ""
+
+#: ytx/signin.py:96 ytx/signin.py:187 ytx/signin.py:244
+msgid "Set up the Google client"
+msgstr ""
+
+#: ytx/signin.py:106
+msgid "&Open the page"
+msgstr ""
+
+#: ytx/signin.py:107
+msgid "&Back"
+msgstr ""
+
+#: ytx/signin.py:108
+msgid "&Next"
+msgstr ""
+
+#: ytx/signin.py:109
+msgid "&Pick the file..."
+msgstr ""
+
+#: ytx/signin.py:133
+msgid "Step {n} of {total}: {title}"
+msgstr ""
+
+#: ytx/signin.py:155
+msgid "Choose the client file you downloaded"
+msgstr ""
+
+#: ytx/signin.py:156 ytx/signin.py:196
+msgid "JSON files (*.json)|*.json|All files|*.*"
+msgstr ""
+
+#: ytx/signin.py:171
+msgid "Google client found and saved."
+msgstr ""
+
+#: ytx/signin.py:183
+msgid "Guided setup: opens each Google page, then finds the downloaded file (recommended)"
+msgstr ""
+
+#: ytx/signin.py:184
+msgid "Import the client file (client_secret...json)..."
+msgstr ""
+
+#: ytx/signin.py:184
+msgid "Paste the file's text from the clipboard"
+msgstr ""
+
+#: ytx/signin.py:185
+msgid "Type the client ID and secret"
+msgstr ""
+
+#: ytx/signin.py:186
+msgid "How do you want to give the Google client?"
+msgstr ""
+
+#: ytx/signin.py:195
+msgid "Choose the client file from Google Cloud Console"
+msgstr ""
+
+#: ytx/signin.py:206
+msgid "Google client"
+msgstr ""
+
+#: ytx/signin.py:207
+msgid "Client &ID (ends with .apps.googleusercontent.com)"
+msgstr ""
+
+#: ytx/signin.py:208
+msgid "Client &secret"
+msgstr ""
+
+#: ytx/signin.py:219
+msgid "Google client saved. Now sign in."
+msgstr ""
+
+#: ytx/signin.py:228
+msgid "A Google client file was found: {name}. Use it?"
+msgstr ""
+
+#: ytx/signin.py:234
+msgid "Google client taken from the clipboard."
+msgstr ""
+
+#: ytx/signin.py:236
+msgid "YouTube Explorer needs your own free Google client, made once in about five minutes. The guided setup opens each Google page and tells you what to press."
+msgstr ""
+
+#: ytx/signin.py:238 ytx/signin.py:250
+msgid "Sign in to YouTube"
+msgstr ""
+
+#: ytx/signin.py:254
+msgid "&What to do"
+msgstr ""
+
+#: ytx/signin.py:255
+msgid ""
+"Your browser shows Google's sign-in page now. Choose the account of your channel, then the channel, and allow access. Then come back here: this window closes by itself.\n"
+"If the browser did not open, copy this address (Ctrl+Shift+C here) into the browser:\n"
+"{url}"
+msgstr ""
+
+#: ytx/signin.py:311
+msgid "Could not wait for Google's answer: {err}"
+msgstr ""
+
+#: ytx/signin.py:325
+msgid "Signed in as {name}."
+msgstr ""
+
+#: ytx/textwin.py:24
+msgid "Save as text file...\tCtrl+S"
+msgstr ""
+
+#: ytx/textwin.py:26
+msgid "Copy all\tCtrl+Shift+C"
+msgstr ""
+
+#: ytx/textwin.py:27
+msgid "Find...\tCtrl+F"
+msgstr ""
+
+#: ytx/textwin.py:27
+msgid "Find next\tF3"
+msgstr ""
+
+#: ytx/textwin.py:28
+msgid "Go to line...\tCtrl+G"
+msgstr ""
+
+#: ytx/textwin.py:46
+msgid "Text to find"
+msgstr ""
+
+#: ytx/textwin.py:46
+msgid "Find"
+msgstr ""
+
+#: ytx/textwin.py:60
+msgid "{text} not found."
+msgstr ""
+
+#: ytx/textwin.py:70
+msgid "Line number (1 to {n})"
+msgstr ""
+
+#: ytx/textwin.py:70
+msgid "Go to line"
+msgstr ""
+
+#: ytx/textwin.py:74
+msgid "blank"
+msgstr ""
+
+#: ytx/textwin.py:77
+msgid "Save as"
+msgstr ""
+
+#: ytx/textwin.py:77
+msgid "Text files (*.txt)|*.txt|All files|*.*"
+msgstr ""
+
+#: ytx/textwin.py:84
+msgid "Saved."
+msgstr ""
+
+#: ytx/youtubeApi.py:54
+msgid "The daily YouTube quota of your Google project is used up. It starts again at midnight Pacific time."
+msgstr ""
+
+#: ytx/youtubeApi.py:57
+msgid "YouTube does not accept more uploads from this channel today."
+msgstr ""
+
+#: ytx/youtubeApi.py:59 ytx/youtubeApi.py:138
+msgid "This Google account has no YouTube channel yet. Make one on youtube.com first."
+msgstr ""
+
+#: ytx/youtubeApi.py:61
+msgid "Google no longer accepts your sign-in. Sign in again (Account menu)."
+msgstr ""
+
+#: ytx/youtubeApi.py:63
+msgid "This is not allowed for your account."
+msgstr ""
+
+#: ytx/youtubeApi.py:65
+msgid "Not found. It may have been deleted."
+msgstr ""
+
+#: ytx/youtubeApi.py:66
+msgid "YouTube answered with error {status}."
+msgstr ""
+
+#: ytx/youtubeApi.py:109
+msgid "YouTube could not be reached: {reason}"
+msgstr ""
+
+#: ytx/youtubeApi.py:147
+msgid "Channel not found."
+msgstr ""
+
+#: ytx/youtubeApi.py:206
+msgid "Video not found. It may be private or deleted."
+msgstr ""
+
+#: ytx/youtubeApi.py:269
+msgid "A thumbnail may be at most 2 MB."
+msgstr ""
+
+#: ytx/youtubeApi.py:292
+msgid "YouTube gave no upload address."
+msgstr ""
+
+#: ytx/youtubeApi.py:315
+msgid "Upload stopped. It can be continued later (Upload queue)."
+msgstr ""
+
+#: ytx/youtubeApi.py:340
+msgid "The upload broke off. It can be continued later (Upload queue)."
+msgstr ""
+
+#: ytx/youtubeApi.py:404
+msgid "Playlist not found."
+msgstr ""

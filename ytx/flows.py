@@ -41,15 +41,30 @@ def licenseNames():
 _categoryCache = {}
 
 
+_categoryLoading = set()
+
+
 def categories(api):
-    """Assignable categories for the region in the settings (cached); a built-in list when YouTube is not reached."""
+    """Assignable categories for the region in the settings (cached); the built-in list until they arrive.
+
+    They are fetched in the background: asked on the UI thread (the details of every video in a list),
+    a slow or missing connection made the window stop answering for up to two minutes.
+    """
     region = appstate.settings.option("region") or "IN"
-    if region not in _categoryCache:
-        try:
-            _categoryCache[region] = api.categories(region) or CATEGORIES
-        except ApiError:
-            return CATEGORIES
-    return _categoryCache[region]
+    if region in _categoryCache:
+        return _categoryCache[region]
+    if api is not None and region not in _categoryLoading:
+        _categoryLoading.add(region)
+
+        def fetch():
+            try:
+                _categoryCache[region] = api.categories(region) or CATEGORIES
+            except Exception as error:  # ApiError, OSError: keep the built-in list, try again next time
+                logError(f"Video categories not loaded: {error}")
+            finally:
+                _categoryLoading.discard(region)
+        threading.Thread(target=fetch, daemon=True).start()
+    return CATEGORIES
 
 
 def categoryName(api, categoryId):
@@ -320,13 +335,21 @@ class UploadQueue:
         self.onChange = onChange
         self._thread = None
         self._stop = threading.Event()
+        self._lock = threading.Lock()
+        self._running = False
+        self._again = False
         self.current = None
 
     def save(self):
-        try:
-            appstate.saveQueue(self.jobs)
-        except OSError as error:
-            logError(f"Upload queue not saved: {error}")
+        for attempt in range(3):
+            try:
+                appstate.saveQueue(self.jobs)
+                return
+            except RuntimeError:  # a job changed while it was written (the other thread): write again
+                continue
+            except (OSError, ValueError) as error:
+                logError(f"Upload queue not saved: {error}")
+                return
 
     def add(self, jobs):
         self.jobs += jobs
@@ -334,17 +357,35 @@ class UploadQueue:
         self.start()
 
     def start(self):
-        if self._thread and self._thread.is_alive():
-            return
-        self._stop.clear()
-        self._thread = threading.Thread(target=self._run, daemon=True)
-        self._thread.start()
+        with self._lock:
+            if self._running:
+                # still finishing after Stop: go on with the waiting uploads instead of leaving them waiting
+                self._again = self._stop.is_set()
+                return
+            self._running = True
+            self._stop.clear()
+            self._thread = threading.Thread(target=self._loop, daemon=True)
+            self._thread.start()
 
     def stop(self):
-        self._stop.set()
+        with self._lock:
+            self._again = False
+            self._stop.set()
 
     def busy(self):
-        return bool(self._thread and self._thread.is_alive())
+        return self._running
+
+    def _loop(self):
+        while True:
+            try:
+                self._run()
+            finally:
+                with self._lock:
+                    if not self._again:
+                        self._running = False
+                        return
+                    self._again = False
+                    self._stop.clear()
 
     def retry(self, job):
         job["state"], job["error"] = "waiting", ""
@@ -397,6 +438,7 @@ class UploadQueue:
             except Exception as error:  # never lose the queue
                 job["state"], job["error"] = "failed", str(error)
                 logError(f"Upload failed: {error}", withTrace=True)
+                self._say(_("Upload of {title}: {err}").format(title=job["snippet"]["title"], err=error))
             finally:
                 self.current = None
                 self.save()
