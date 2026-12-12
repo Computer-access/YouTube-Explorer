@@ -211,7 +211,13 @@ def loadQueue():
         return []
 
 
+_queueLock = threading.Lock()
+
+
 def saveQueue(items):
-    temp = queuePath().with_suffix(".tmp")
-    temp.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
-    temp.replace(queuePath())
+    # the window and the upload thread both save; one at a time, or the two writes break each other
+    with _queueLock:
+        text = json.dumps(list(items), ensure_ascii=False, indent=2)
+        temp = queuePath().with_suffix(".tmp")
+        temp.write_text(text, encoding="utf-8")
+        temp.replace(queuePath())
