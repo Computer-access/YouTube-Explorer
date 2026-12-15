@@ -11,3 +11,4 @@ HANDOFF.md
 # Google clients are never part of the program: everyone makes their own
 google_client.json
 client_secret*.json
+test_output.txt
