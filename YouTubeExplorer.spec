@@ -60,7 +60,7 @@ for folder in ("locale",):
     target = os.path.join(dist, folder)
     if os.path.isdir(target):
         shutil.rmtree(target)
-    shutil.copytree(os.path.join(root, folder), target, ignore=shutil.ignore_patterns("*.po"))
+    shutil.copytree(os.path.join(root, folder), target, ignore=shutil.ignore_patterns("*.po", "*.pot", ".gitkeep"))
 for name in ("README.md", "LICENSE"):  # never a Google client: everyone makes their own
     if os.path.exists(os.path.join(root, name)):
         shutil.copy2(os.path.join(root, name), dist)

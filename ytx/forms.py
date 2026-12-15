@@ -7,24 +7,109 @@ Every input has a visible label placed right before it, so NVDA reads the label
 when the input gets focus. Ctrl+Enter accepts a form from any field, Escape cancels.
 """
 
+import sys
+
 import ui
 import wx
 
 _offering = [False]
+_waiting = []  # things to show once the program is in front again
+_state = {"watching": False, "showing": False}
+
+
+def _appActive():
+    app = wx.GetApp()
+    try:
+        return app is None or app.IsActive()
+    except (AttributeError, RuntimeError):
+        return True
+
+
+def _owner(parent):
+    """A visible window to own a message box. A box owned by a hidden window (a page the person left)
+    stays hidden too, while it still blocks every window of the program."""
+    try:
+        top = wx.GetTopLevelParent(parent) if parent else None
+        if top and not top.IsBeingDeleted() and top.IsShown():
+            return parent
+    except RuntimeError:  # the window is gone
+        pass
+    try:
+        from .browser import currentPage
+        page = currentPage()
+        if page is not None and page.IsShown():
+            return page
+    except (ImportError, RuntimeError):
+        pass
+    return None
+
+
+def whenActive(show, key=None):
+    """Run show() now while the program is in front; otherwise when the person comes back to it.
+
+    A box opened while another program is in front can stay behind it, and the program's windows are
+    disabled until the hidden box is closed, so the program seems stuck. Waiting avoids that.
+    The same key is waiting only once.
+    """
+    if _appActive() and not _state["showing"]:
+        show()
+        return
+    if key is not None and any(k == key for k, f in _waiting):
+        return
+    _waiting.append((key, show))
+    app = wx.GetApp()
+    if app is not None and not _state["watching"]:
+        _state["watching"] = True
+        app.Bind(wx.EVT_ACTIVATE_APP, _onActivateApp)
+    try:
+        page = _owner(None)
+        if page is not None:
+            page.RequestUserAttention()  # the taskbar button flashes
+    except RuntimeError:
+        pass
+
+
+def _onActivateApp(event):
+    event.Skip()
+    if event.GetActive() and _waiting:
+        wx.CallLater(300, _showWaiting)  # after the window has the focus again
+
+
+def _showWaiting():
+    if _state["showing"]:
+        return
+    _state["showing"] = True
+    try:
+        while _waiting and _appActive():
+            key, show = _waiting.pop(0)
+            try:
+                show()
+            except RuntimeError:  # its window closed meanwhile
+                pass
+    finally:
+        _state["showing"] = False
 
 
 def offerSignIn(parent, message):
     """When Google rejects the sign-in: say so once and offer to sign in again right away."""
     from . import appstate
-    if "Sign in again" not in str(message) or _offering[0] or not getattr(appstate, "signInHandler", None):
+    text = str(message)
+    # Translators: the words that end the messages asking to sign in again; must be the same words as there
+    again = _("Sign in again")
+    if ("Sign in again" not in text and again not in text) or _offering[0] or not getattr(appstate, "signInHandler",
+                                                                                            None):
         return False
-    _offering[0] = True
-    try:
-        if wx.MessageBox(_("Google asks you to sign in again (this happens every 7 days while your Google app is in Testing). Sign in now? It takes a few seconds in the browser."), _("YouTube Explorer"),
-                         wx.YES_NO | wx.ICON_QUESTION, parent) == wx.YES:
-            appstate.signInHandler(parent)
-    finally:
-        _offering[0] = False
+
+    def ask():
+        _offering[0] = True
+        try:
+            owner = _owner(parent)
+            if wx.MessageBox(_("Google asks you to sign in again (this happens every 7 days while your Google app is in Testing). Sign in now? It takes a few seconds in the browser."), _("YouTube Explorer"),
+                             wx.YES_NO | wx.ICON_QUESTION, owner) == wx.YES:
+                appstate.signInHandler(owner)
+        finally:
+            _offering[0] = False
+    whenActive(ask, key="signIn")
     return True
 
 
@@ -37,17 +122,50 @@ def showError(parent, message):
     if offerSignIn(parent, message):
         return
     ui.message(message)
-    wx.MessageBox(message, _("YouTube Explorer"), wx.OK | wx.ICON_WARNING, parent)
+    whenActive(lambda: wx.MessageBox(message, _("YouTube Explorer"), wx.OK | wx.ICON_WARNING, _owner(parent)),
+               key=("error", message))
 
 
 def showInfo(parent, message, title=None):
-    wx.MessageBox(message, title or _("YouTube Explorer"), wx.OK | wx.ICON_INFORMATION, parent)
+    whenActive(lambda: wx.MessageBox(message, title or _("YouTube Explorer"), wx.OK | wx.ICON_INFORMATION,
+                                     _owner(parent)), key=("info", message))
 
 
 def confirm(parent, message):
     return wx.MessageBox(message, _("YouTube Explorer"), wx.YES_NO | wx.NO_DEFAULT | wx.ICON_QUESTION,
-                         parent) == wx.YES
+                         _owner(parent)) == wx.YES
 
+
+
+def richText(parent, value="", style=0, size=wx.DefaultSize):
+    """A multiline rich text box that stays fast with Kannada, Hindi and other Indian scripts.
+
+    Windows' rich text box looks for a font by itself for every run of Indian script ("auto font").
+    With long text (a description, a comment thread) that makes it very slow, and while it works the
+    program does not answer and cannot even be closed. Nirmala UI has all Indian scripts, so the box
+    uses it and is told not to look for fonts. The text is set after that.
+    """
+    ctrl = wx.TextCtrl(parent, style=style | wx.TE_MULTILINE | wx.TE_RICH2, size=size)
+    if sys.platform == "win32":
+        try:
+            import ctypes
+            from ctypes import wintypes
+            if wx.FontEnumerator.IsValidFacename("Nirmala UI"):
+                font = ctrl.GetFont()
+                font.SetFaceName("Nirmala UI")
+                ctrl.SetFont(font)
+                send = ctypes.WinDLL("user32").SendMessageW
+                send.argtypes = [wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM]
+                send.restype = ctypes.c_ssize_t
+                EM_SETLANGOPTIONS, EM_GETLANGOPTIONS, IMF_AUTOFONT = 0x0478, 0x0479, 0x0002
+                handle = ctrl.GetHandle()
+                options = send(handle, EM_GETLANGOPTIONS, 0, 0)
+                send(handle, EM_SETLANGOPTIONS, 0, options & ~IMF_AUTOFONT)
+        except Exception:  # an older Windows: the box still works, only slower
+            pass
+    if value:
+        ctrl.ChangeValue(value)
+    return ctrl
 
 def pickOne(parent, prompt, choices, selection=0):
     """Let the user choose one entry. Returns its index, or None when cancelled."""
@@ -252,12 +370,10 @@ class FormDialog(wx.Dialog):
             else:
                 sizer.Add(wx.StaticText(self, label=label), 0, wx.LEFT | wx.RIGHT | wx.TOP, 8)
                 if kind == "multiline":
-                    ctrl = wx.TextCtrl(self, value=default or "", style=wx.TE_MULTILINE | wx.TE_RICH2,
-                                       size=(-1, 150))
+                    ctrl = richText(self, default or "", size=(-1, 150))
                     proportion = 1
                 elif kind == "info":
-                    ctrl = wx.TextCtrl(self, value=default or "",
-                                       style=wx.TE_MULTILINE | wx.TE_READONLY | wx.TE_RICH2, size=(-1, 120))
+                    ctrl = richText(self, default or "", wx.TE_READONLY, size=(-1, 120))
                     proportion = 1
                 elif kind == "choice":
                     ctrl = wx.Choice(self, choices=choices)

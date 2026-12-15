@@ -15,7 +15,7 @@ import ui
 import wx
 
 from .common import KNOWN_ERRORS, copyAndSay, runAsync
-from .forms import askText, showError
+from .forms import askText, richText, showError
 
 
 class Action:
@@ -179,7 +179,7 @@ class BrowserFrame(wx.Frame):
         self._list = wx.ListBox(panel, style=wx.LB_SINGLE | wx.WANTS_CHARS)
         sizer.Add(self._list, 3, wx.EXPAND | wx.ALL, 8)
         sizer.Add(wx.StaticText(panel, label=_("Details")), 0, wx.LEFT, 8)
-        self._text = wx.TextCtrl(panel, style=wx.TE_MULTILINE | wx.TE_READONLY | wx.TE_RICH2)
+        self._text = richText(panel, style=wx.TE_READONLY)
         sizer.Add(self._text, 2, wx.EXPAND | wx.ALL, 8)
         panel.SetSizer(sizer)
         self.CreateStatusBar()
