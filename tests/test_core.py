@@ -219,5 +219,79 @@ found = signin.findDownloadedClient()
 check("downloaded client file found, broken one skipped", found and found[1]["client_id"].startswith("5-dl"))
 check("guide steps have pages", len(signin.GUIDE) == 7 and all(u.startswith("https://") for _t, u, _x in signin.GUIDE))
 
+# ----- upload queue: saving from two threads, Continue while a stopped upload is still ending -----
+import time  # noqa: E402
+jobsList = [{"state": "done", "snippet": {"title": f"V{i}"}, "path": "x"} for i in range(200)]
+errors = []
+
+
+def saver():
+    for _i in range(30):
+        try:
+            appstate.saveQueue(jobsList)
+        except Exception as exc:
+            errors.append(exc)
+
+
+writers = [threading.Thread(target=saver) for _i in range(4)]
+for t in writers:
+    t.start()
+for t in writers:
+    t.join()
+check("queue saved from several threads at once", not errors and len(appstate.loadQueue()) == 200, str(errors[:1]))
+
+queue = flows.UploadQueue()
+queue.jobs = []
+release = threading.Event()
+ran = []
+
+
+def slowRun():
+    ran.append(1)
+    release.wait(5)
+
+
+queue._run = slowRun
+queue.start()
+time.sleep(0.05)
+queue.stop()
+queue.start()  # Continue pressed while the stopped upload is still ending
+release.set()
+deadline = time.time() + 5
+while queue.busy() and time.time() < deadline:
+    time.sleep(0.02)
+check("Continue during Stop runs the queue again", len(ran) == 2 and not queue.busy(), str(ran))
+
+# ----- video categories never wait for YouTube on the window's thread -----
+
+
+class SlowCategories:
+    def categories(self, region):
+        time.sleep(1)
+        return [("99", "Slow")]
+
+
+began = time.time()
+first = flows.categories(SlowCategories())
+check("categories answer at once with the built-in list", time.time() - began < 0.2 and first == flows.CATEGORIES)
+deadline = time.time() + 5
+while flows.categories(None) == flows.CATEGORIES and time.time() < deadline:
+    time.sleep(0.05)
+check("categories from YouTube used once they arrive", flows.categories(None) == [("99", "Slow")])
+
+# ----- translations: Kannada is complete, every {name} kept, the sign-in offer still recognised -----
+sys.path.insert(0, str(ROOT / "tools"))
+import translations  # noqa: E402
+from ytx import i18n  # noqa: E402
+found = translations.extract()
+kn = {k: v for k, v in translations.readPo(ROOT / "locale/kn/LC_MESSAGES/ytexplorer.po").items() if k}
+missing, broken = translations.problems(found, kn)
+check("Kannada translation has every text", not missing, str(missing[:3]))
+check("Kannada translation keeps every {name}", not broken, str(broken[:3]))
+check("Kannada can be chosen", i18n.install("kn") == "kn")
+check("a Kannada sign-in error is still known as one",
+      _("Sign in again") in _("Google no longer accepts your sign-in. Sign in again (Account menu)."))
+i18n.install("en")
+
 print("FAILURES:", len(failures), failures)
 sys.exit(1 if failures else 0)

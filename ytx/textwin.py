@@ -7,7 +7,7 @@ import ui
 import wx
 
 from .common import copyAndSay
-from .forms import askText
+from .forms import askText, richText
 
 
 class TextFrame(wx.Frame):
@@ -17,7 +17,7 @@ class TextFrame(wx.Frame):
         panel = wx.Panel(self)
         sizer = wx.BoxSizer(wx.VERTICAL)
         sizer.Add(wx.StaticText(panel, label=title), 0, wx.ALL, 6)
-        self._text = wx.TextCtrl(panel, value=text, style=wx.TE_MULTILINE | wx.TE_RICH2 | wx.HSCROLL | wx.TE_READONLY)
+        self._text = richText(panel, text, wx.HSCROLL | wx.TE_READONLY)
         sizer.Add(self._text, 1, wx.EXPAND | wx.ALL, 6)
         panel.SetSizer(sizer)
         bar = wx.MenuBar()
