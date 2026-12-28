@@ -13,6 +13,7 @@ import wx  # noqa: E402
 import menuprobe  # noqa: E402
 from fake_youtube import app, browser, forms, itemframes, mainframe  # noqa: E402
 from ytx import textwin  # noqa: E402
+menuprobe.orLeaveOut()
 
 failures = []
 copied = []
