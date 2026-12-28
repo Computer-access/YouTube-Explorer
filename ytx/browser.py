@@ -6,7 +6,8 @@
 A window shows one list and a details box. Everything you can do is in the menu bar:
 - File, Edit and View menus, and the window's own menus;
 - one menu that belongs to the current view (Issue, Release, File and so on). The same
-  items open with the Applications key on the list.
+  items open with the Applications key (Shift+F10, right click) on the list. The details
+  box has such a menu too: copy, read in a window, and the item's menu.
 There are no buttons to tab through: Tab moves only between the list and the details.
 Enter runs the view's main action, F5 refreshes, Ctrl+F filters the list.
 """
@@ -14,6 +15,7 @@ Enter runs the view's main action, F5 refreshes, Ctrl+F filters the list.
 import ui
 import wx
 
+from . import ctxmenu
 from .common import KNOWN_ERRORS, copyAndSay, runAsync
 from .forms import askText, richText, showError
 
@@ -188,6 +190,7 @@ class BrowserFrame(wx.Frame):
         self._list.Bind(wx.EVT_LISTBOX_DCLICK, lambda e: self.activate())
         self._list.Bind(wx.EVT_KEY_DOWN, self._onListKey)
         self._list.Bind(wx.EVT_CONTEXT_MENU, self._onContextMenu)
+        ctxmenu.bind(self._text, self._detailsMenu)
         self.Bind(wx.EVT_MENU_OPEN, self._onMenuOpen)
         self.Bind(wx.EVT_CHAR_HOOK, self._onCharHook)
         self._buildMenus()
@@ -408,19 +411,40 @@ class BrowserFrame(wx.Frame):
         """The right-click / Applications-key menu: the view's menu plus copy and read items."""
         return self.viewMenuActions() + [
             SEPARATOR,
-            Action(_("Copy the selected line"), lambda item: copyAndSay(self.view.describe(item))),
-            Action(_("Copy the details"), lambda item: copyAndSay(self._text.GetValue()), needsItem=False),
-            Action(_("Read the details in a window"), lambda item: self.readDetails(), needsItem=False),
-            Action(_("Refresh"), lambda item: self.reload(announce=True), needsItem=False),
+            Action(_("Copy the selected line"), lambda item: copyAndSay(self.view.describe(item)), "Ctrl+Shift+C"),
+            Action(_("Copy the details"), lambda item: copyAndSay(self._text.GetValue()), "Ctrl+Shift+D",
+                   needsItem=False),
+            Action(_("Read the details in a window"), lambda item: self.readDetails(), "F4", needsItem=False),
+            SEPARATOR,
+            Action(_("Filter the list..."), lambda item: self.askFilter(), "Ctrl+F", needsItem=False),
+            Action(_("Load more"), lambda item: self.loadMore(), "Ctrl+Shift+M", needsItem=False,
+                   enabled=lambda: bool(self.view and self.view.moreLoader)),
+            Action(_("Refresh"), lambda item: self.reload(announce=True), "F5", needsItem=False),
         ]
 
     def _onContextMenu(self, event):
-        if not self.view:
-            return
-        menu = self._fillMenu(wx.Menu(), self.contextActions())
-        self._onMenuOpen(type("E", (), {"GetMenu": lambda s: menu})())
-        self._list.PopupMenu(menu)
-        menu.Destroy()
+        if self.view:
+            ctxmenu.show(self._list, event, lambda: self._menuEntries(self.contextActions()),
+                         onSelect=lambda: self._onUserSelect(None))
+
+    def _menuEntries(self, actions):
+        """Actions as the entries of a menu of the Applications key."""
+        hasItem = self.selectedItem() is not None
+        return [None if action is SEPARATOR else (action[0], self._menuEntries(action[1])) if isinstance(action, tuple)
+                else (action.label + (f"\t{action.key}" if action.key else ""), lambda a=action: self.runAction(a),
+                      (hasItem or not action.needsItem) and (action.enabled() if action.enabled else True))
+                for action in actions]
+
+    def _detailsMenu(self):
+        """The menu of the details box: its text, and the menu of the item it is about."""
+        selected, whole = self._text.GetStringSelection(), self._text.GetValue()
+        entries = [(_("Copy the selected text") + "\tCtrl+C", lambda: copyAndSay(selected), bool(selected)),
+                   (_("Copy the details") + "\tCtrl+Shift+D", lambda: copyAndSay(whole), bool(whole)),
+                   (_("Select all") + "\tCtrl+A", self._text.SelectAll, bool(whole)),
+                   (_("Read the details in a window") + "\tF4", self.readDetails, bool(whole))]
+        if self.view and self.selectedItem() is not None:
+            entries += [None, (self.view.menuTitle, self._menuEntries(self.viewMenuActions()))]
+        return entries
 
     # ----- keys -----
 

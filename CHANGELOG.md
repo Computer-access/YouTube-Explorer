@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 - unreleased
+* The details box and the window that reads the details have a menu for the Applications key, Shift+F10 and
+  right click: copy, select all, read in a window, find, and the menu of the selected video, playlist or
+  comment. Before, only the list had such a menu; the details had the plain Copy of Windows.
+* The menu of the list opens at the selected line, a right click selects the line under the pointer first, and
+  the keys are shown in it. Filter the list and Load more are in it too.
+* The lists to choose from have a menu: choose, copy the line, copy all the lines.
+
 ## 1.1.2 - 2026-12-08
 * The build on GitHub works (version path in YouTubeExplorer.spec fixed).
 

@@ -10,147 +10,155 @@ msgstr ""
 msgid "Google sent no refresh key. Remove YouTube Explorer from your Google account's third-party access and sign in again."
 msgstr ""
 
-#: ytx/browser.py:166 ytx/textwin.py:25
+#: ytx/browser.py:168 ytx/textwin.py:26 ytx/textwin.py:45
 msgid "&Close\tCtrl+W"
 msgstr ""
 
-#: ytx/browser.py:181 ytx/itemframes.py:365
+#: ytx/browser.py:183 ytx/itemframes.py:365
 msgid "Details"
 msgstr ""
 
-#: ytx/browser.py:249
+#: ytx/browser.py:252
 msgid "Only this window is open."
 msgstr ""
 
-#: ytx/browser.py:255
+#: ytx/browser.py:258
 msgid "Next window (Ctrl+Tab)"
 msgstr ""
 
-#: ytx/browser.py:256
+#: ytx/browser.py:259
 msgid "Previous window (Ctrl+Shift+Tab)"
 msgstr ""
 
-#: ytx/browser.py:257
+#: ytx/browser.py:260
 msgid "The main window"
 msgstr ""
 
-#: ytx/browser.py:312 ytx/textwin.py:24
+#: ytx/browser.py:315 ytx/textwin.py:25
 msgid "&File"
 msgstr ""
 
-#: ytx/browser.py:314
+#: ytx/browser.py:317 ytx/browser.py:419
 msgid "Filter the list..."
 msgstr ""
 
-#: ytx/browser.py:315
+#: ytx/browser.py:318
 msgid "Clear the filter"
 msgstr ""
 
-#: ytx/browser.py:317 ytx/browser.py:411
+#: ytx/browser.py:320 ytx/browser.py:414
 msgid "Copy the selected line"
 msgstr ""
 
-#: ytx/browser.py:318 ytx/browser.py:412
+#: ytx/browser.py:321 ytx/browser.py:415 ytx/browser.py:442
 msgid "Copy the details"
 msgstr ""
 
-#: ytx/browser.py:320 ytx/browser.py:413
+#: ytx/browser.py:323 ytx/browser.py:417 ytx/browser.py:444
 msgid "Read the details in a window"
 msgstr ""
 
-#: ytx/browser.py:321 ytx/textwin.py:26
+#: ytx/browser.py:324 ytx/textwin.py:27
 msgid "&Edit"
 msgstr ""
 
-#: ytx/browser.py:334
+#: ytx/browser.py:337
 msgid "Next part (Ctrl+Page Down)"
 msgstr ""
 
-#: ytx/browser.py:336
+#: ytx/browser.py:339
 msgid "Previous part (Ctrl+Page Up)"
 msgstr ""
 
-#: ytx/browser.py:338 ytx/browser.py:414
+#: ytx/browser.py:341 ytx/browser.py:422
 msgid "Refresh"
 msgstr ""
 
-#: ytx/browser.py:339
+#: ytx/browser.py:342 ytx/browser.py:420
 msgid "Load more"
 msgstr ""
 
-#: ytx/browser.py:342
+#: ytx/browser.py:345
 msgid "&View"
 msgstr ""
 
-#: ytx/browser.py:344
+#: ytx/browser.py:347
 msgid "&Item"
 msgstr ""
 
-#: ytx/browser.py:348
+#: ytx/browser.py:351
 msgid "&Window"
 msgstr ""
 
-#: ytx/browser.py:350
+#: ytx/browser.py:353
 msgid "&Help"
 msgstr ""
 
-#: ytx/browser.py:382 ytx/browser.py:462
+#: ytx/browser.py:385 ytx/browser.py:486
 msgid "Select an item first."
 msgstr ""
 
-#: ytx/browser.py:385 ytx/browser.py:552
+#: ytx/browser.py:388 ytx/browser.py:576
 msgid "Not available here."
 msgstr ""
 
-#: ytx/browser.py:395 ytx/common.py:47
+#: ytx/browser.py:398 ytx/common.py:47
 msgid "Unexpected error: {err}"
 msgstr ""
 
-#: ytx/browser.py:401
+#: ytx/browser.py:404
 msgid "Open (Enter)"
 msgstr ""
 
-#: ytx/browser.py:517
+#: ytx/browser.py:441 ytx/textwin.py:40
+msgid "Copy the selected text"
+msgstr ""
+
+#: ytx/browser.py:443 ytx/textwin.py:42
+msgid "Select all"
+msgstr ""
+
+#: ytx/browser.py:541
 msgid "loading..."
 msgstr ""
 
-#: ytx/browser.py:518 ytx/browser.py:555 ytx/browser.py:633
+#: ytx/browser.py:542 ytx/browser.py:579 ytx/browser.py:657
 msgid "Loading..."
 msgstr ""
 
-#: ytx/browser.py:563
+#: ytx/browser.py:587
 msgid "No more items."
 msgstr ""
 
-#: ytx/browser.py:574
+#: ytx/browser.py:598
 msgid "{count} more loaded."
 msgstr ""
 
-#: ytx/browser.py:612
+#: ytx/browser.py:636
 msgid "{count} item(s)"
 msgstr ""
 
-#: ytx/browser.py:614
+#: ytx/browser.py:638
 msgid "Nothing to show."
 msgstr ""
 
-#: ytx/browser.py:616
+#: ytx/browser.py:640
 msgid "(filter {words}: {count} shown)"
 msgstr ""
 
-#: ytx/browser.py:644
+#: ytx/browser.py:668
 msgid "Show only lines that contain all these words"
 msgstr ""
 
-#: ytx/browser.py:644
+#: ytx/browser.py:668
 msgid "Filter the list"
 msgstr ""
 
-#: ytx/browser.py:654
+#: ytx/browser.py:678
 msgid "{count} shown."
 msgstr ""
 
-#: ytx/browser.py:654
+#: ytx/browser.py:678
 msgid "Filter cleared."
 msgstr ""
 
@@ -164,6 +172,18 @@ msgstr ""
 
 #: ytx/common.py:112
 msgid "Sign in to YouTube first: Account menu, Sign in."
+msgstr ""
+
+#: ytx/ctxmenu.py:188
+msgid "&Choose this one"
+msgstr ""
+
+#: ytx/ctxmenu.py:190
+msgid "Copy this &line"
+msgstr ""
+
+#: ytx/ctxmenu.py:191
+msgid "Copy &all the lines"
 msgstr ""
 
 #: ytx/describe.py:21
@@ -675,95 +695,95 @@ msgid "stopped, can be continued"
 msgstr ""
 
 #. Translators: the words that end the messages asking to sign in again; must be the same words as there
-#: ytx/forms.py:98
+#: ytx/forms.py:100
 msgid "Sign in again"
 msgstr ""
 
-#: ytx/forms.py:107
+#: ytx/forms.py:109
 msgid "Google asks you to sign in again (this happens every 7 days while your Google app is in Testing). Sign in now? It takes a few seconds in the browser."
 msgstr ""
 
-#: ytx/forms.py:107 ytx/forms.py:125 ytx/forms.py:130 ytx/forms.py:135 ytx/forms.py:174
+#: ytx/forms.py:109 ytx/forms.py:127 ytx/forms.py:132 ytx/forms.py:137 ytx/forms.py:182
 msgid "YouTube Explorer"
 msgstr ""
 
-#: ytx/forms.py:197
+#: ytx/forms.py:206
 msgid "Choose the folder to save into"
 msgstr ""
 
-#: ytx/forms.py:215
+#: ytx/forms.py:224
 msgid "Ctrl+O adds files, Ctrl+Shift+O adds folders, Delete removes the selected one, Enter starts. The Applications key opens the same choices."
 msgstr ""
 
-#: ytx/forms.py:217
+#: ytx/forms.py:226
 msgid "Ctrl+O adds files, Delete removes the selected one, Enter starts."
 msgstr ""
 
-#: ytx/forms.py:219 ytx/forms.py:278
+#: ytx/forms.py:228 ytx/forms.py:282
 msgid "&Chosen files and folders: none yet"
 msgstr ""
 
-#: ytx/forms.py:226 ytx/forms.py:408 ytx/forms.py:483 ytx/signin.py:110 ytx/signin.py:262
+#: ytx/forms.py:235 ytx/forms.py:412 ytx/forms.py:487 ytx/signin.py:110 ytx/signin.py:262
 msgid "Cancel"
 msgstr ""
 
-#: ytx/forms.py:255
+#: ytx/forms.py:263
 msgid "Add files...\tCtrl+O"
 msgstr ""
 
-#: ytx/forms.py:257
+#: ytx/forms.py:265
 msgid "Add folders...\tCtrl+Shift+O"
 msgstr ""
 
-#: ytx/forms.py:258
+#: ytx/forms.py:266
 msgid "Remove the selected entry\tDel"
 msgstr ""
 
-#: ytx/forms.py:271
+#: ytx/forms.py:275
 msgid "{n} added, {total} chosen."
 msgstr ""
 
-#: ytx/forms.py:275
+#: ytx/forms.py:279
 msgid "Folder: {path}"
 msgstr ""
 
-#: ytx/forms.py:275
+#: ytx/forms.py:279
 msgid "File: {path}"
 msgstr ""
 
-#: ytx/forms.py:277
+#: ytx/forms.py:281
 msgid "&Chosen files and folders: {n}"
 msgstr ""
 
-#: ytx/forms.py:281
+#: ytx/forms.py:285
 msgid "Choose files"
 msgstr ""
 
-#: ytx/forms.py:287
+#: ytx/forms.py:291
 msgid "Choose folders (several can be selected)"
 msgstr ""
 
-#: ytx/forms.py:300
+#: ytx/forms.py:304
 msgid "Removed."
 msgstr ""
 
-#: ytx/forms.py:304
+#: ytx/forms.py:308
 msgid "Add files or folders first."
 msgstr ""
 
-#: ytx/forms.py:339
+#: ytx/forms.py:343
 msgid "{what} {percent} percent"
 msgstr ""
 
-#: ytx/forms.py:405
+#: ytx/forms.py:409
 msgid "OK"
 msgstr ""
 
-#: ytx/forms.py:472
+#: ytx/forms.py:476
 msgid "Warning"
 msgstr ""
 
-#: ytx/forms.py:475
+#: ytx/forms.py:479
 msgid "&Type {text} to confirm"
 msgstr ""
 
@@ -2125,7 +2145,7 @@ msgstr ""
 #: ytx/mainframe.py:785
 msgid ""
 "Main window parts: Ctrl+1 My videos, Ctrl+2 Uploads, Ctrl+3 Playlists, Ctrl+4 Comments, Ctrl+5 Subscriptions, Ctrl+6 Subscribers, Ctrl+7 Liked videos, Ctrl+8 Search results, Ctrl+9 Live streams, Ctrl+0 Reports. Ctrl+Page Down / Page Up: next or previous part.\n"
-"Enter: open. Applications key: everything for the selected item.\n"
+"Enter: open. Applications key, Shift+F10 or a right click: everything for the selected item, also in the details.\n"
 "Ctrl+U upload, Ctrl+K search, Ctrl+L open a video link, F5 refresh, Ctrl+Shift+M load more.\n"
 "Ctrl+E edit, Ctrl+T thumbnail, Ctrl+P add to a playlist, Del delete, Ctrl+R reply.\n"
 "Ctrl+Shift+B open in the browser, Ctrl+Shift+L copy the link.\n"
@@ -2133,7 +2153,7 @@ msgid ""
 "Ctrl+Tab next window, Ctrl+W close a window, Alt+F4 exit."
 msgstr ""
 
-#: ytx/mainframe.py:797
+#: ytx/mainframe.py:798
 msgid "An upload is running. Stop it and exit? It can be continued at the next start."
 msgstr ""
 
@@ -2344,59 +2364,59 @@ msgstr ""
 msgid "Signed in as {name}."
 msgstr ""
 
-#: ytx/textwin.py:24
+#: ytx/textwin.py:25 ytx/textwin.py:45
 msgid "Save as text file...\tCtrl+S"
 msgstr ""
 
-#: ytx/textwin.py:26
+#: ytx/textwin.py:27 ytx/textwin.py:41
 msgid "Copy all\tCtrl+Shift+C"
 msgstr ""
 
-#: ytx/textwin.py:27
+#: ytx/textwin.py:28 ytx/textwin.py:43
 msgid "Find...\tCtrl+F"
 msgstr ""
 
-#: ytx/textwin.py:27
+#: ytx/textwin.py:28 ytx/textwin.py:43
 msgid "Find next\tF3"
 msgstr ""
 
-#: ytx/textwin.py:28
+#: ytx/textwin.py:29 ytx/textwin.py:44
 msgid "Go to line...\tCtrl+G"
 msgstr ""
 
-#: ytx/textwin.py:46
+#: ytx/textwin.py:58
 msgid "Text to find"
 msgstr ""
 
-#: ytx/textwin.py:46
+#: ytx/textwin.py:58
 msgid "Find"
 msgstr ""
 
-#: ytx/textwin.py:60
+#: ytx/textwin.py:72
 msgid "{text} not found."
 msgstr ""
 
-#: ytx/textwin.py:70
+#: ytx/textwin.py:82
 msgid "Line number (1 to {n})"
 msgstr ""
 
-#: ytx/textwin.py:70
+#: ytx/textwin.py:82
 msgid "Go to line"
 msgstr ""
 
-#: ytx/textwin.py:74
+#: ytx/textwin.py:86
 msgid "blank"
 msgstr ""
 
-#: ytx/textwin.py:77
+#: ytx/textwin.py:89
 msgid "Save as"
 msgstr ""
 
-#: ytx/textwin.py:77
+#: ytx/textwin.py:89
 msgid "Text files (*.txt)|*.txt|All files|*.*"
 msgstr ""
 
-#: ytx/textwin.py:84
+#: ytx/textwin.py:96
 msgid "Saved."
 msgstr ""
 
