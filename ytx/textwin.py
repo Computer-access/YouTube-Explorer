@@ -6,6 +6,7 @@
 import ui
 import wx
 
+from . import ctxmenu
 from .common import copyAndSay
 from .forms import askText, richText
 
@@ -27,10 +28,21 @@ class TextFrame(wx.Frame):
                                      (_("Find...\tCtrl+F"), self.findText), (_("Find next\tF3"), self.findNext),
                                      (_("Go to line...\tCtrl+G"), self.goToLine)])
         self.SetMenuBar(bar)
+        ctxmenu.bind(self._text, self._textMenu)
         self.CreateStatusBar()
         self.Show()
         self._text.SetFocus()
         self._text.SetInsertionPoint(0)
+
+    def _textMenu(self):
+        """The menu of the Applications key."""
+        selected = self._text.GetStringSelection()
+        return [(_("Copy the selected text") + "\tCtrl+C", lambda: copyAndSay(selected), bool(selected)),
+                (_("Copy all\tCtrl+Shift+C"), lambda: copyAndSay(self._text.GetValue())),
+                (_("Select all") + "\tCtrl+A", self._text.SelectAll), None,
+                (_("Find...\tCtrl+F"), self.findText), (_("Find next\tF3"), self.findNext),
+                (_("Go to line...\tCtrl+G"), self.goToLine), None,
+                (_("Save as text file...\tCtrl+S"), self._saveAs), (_("&Close\tCtrl+W"), self.Close)]
 
     def _menu(self, bar, title, items):
         menu = wx.Menu()
